@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-29T03:16:09.121710+00:00",
+ "generated": "2026-11-29T12:02:33.472948+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-11-29T03:16:09.121710+00:00",
+  "checked": "2026-11-29T12:02:33.472948+00:00",
   "expected": 1588,
   "seen": 1588,
   "tenders": 586,
@@ -14,35 +14,35 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-10-28-005410-a",
-   "tenderID": "UA-2026-10-28-005410-a",
-   "title": "Катетер урологічний. Код за ДК 021:2015: 33140000-3 — Медичні матеріали (Код за НК 024:2023: 45603 — Уретральний катетер для дренування одноразового використання, за НК 031:2024: U01010502 — Катетери Нелатона)",
+   "amount": 105600,
+   "contractEnd": null,
+   "counts": {
+    "failed": 1,
+    "progress": 0,
+    "signed": 0
+   },
+   "cpv": "33140000-3",
    "date": "2026-11-29T00:00:15.304178+02:00",
    "dateModified": "2026-11-29T00:00:15.304178+02:00",
-   "method": "aboveThreshold",
-   "status": "unsuccessful",
-   "contractEnd": null,
-   "amount": 105600,
    "group": "Матеріали",
-   "cpv": "33140000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-10-28-005410-a",
-   "counts": {
-    "signed": 0,
-    "progress": 0,
-    "failed": 1
-   },
+   "id": "UA-2026-10-28-005410-a",
    "items": [
     {
+     "amount": null,
+     "lot": "1c3befe00d4fc26b3c018dad6f4b3bc4",
      "name": "Катетер урологічний",
      "qty": 720,
-     "unit": "штука",
      "status": "Не відбулось",
      "supplier": null,
-     "amount": null,
-     "unitPrice": 146.67,
-     "lot": "1c3befe00d4fc26b3c018dad6f4b3bc4"
+     "unit": "штука",
+     "unitPrice": 146.67
     }
-   ]
+   ],
+   "method": "aboveThreshold",
+   "status": "unsuccessful",
+   "tenderID": "UA-2026-10-28-005410-a",
+   "title": "Катетер урологічний. Код за ДК 021:2015: 33140000-3 — Медичні матеріали (Код за НК 024:2023: 45603 — Уретральний катетер для дренування одноразового використання, за НК 031:2024: U01010502 — Катетери Нелатона)",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-10-28-005410-a"
   },
   {
    "amount": 62873.2,
