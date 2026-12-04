@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T19:28:40.720427+00:00",
+ "generated": "2026-12-04T10:40:12.994065+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-03T19:28:40.720427+00:00",
-  "expected": 1600,
-  "seen": 1600,
-  "tenders": 597,
+  "checked": "2026-12-04T10:40:12.994065+00:00",
+  "expected": 1602,
+  "seen": 1602,
+  "tenders": 599,
   "errors": 0,
   "dropped": 0,
   "status": "ok",
@@ -14,1284 +14,1356 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-03-017561-a",
-   "tenderID": "UA-2026-12-03-017561-a",
-   "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
+   "id": "UA-2026-12-04-001576-a",
+   "tenderID": "UA-2026-12-04-001576-a",
+   "title": "Суфентаніл",
+   "date": "2026-12-09T09:27:00+02:00",
+   "dateModified": "2026-12-04T09:34:50.471564+02:00",
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 248820.56,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-001576-a",
+   "counts": {
+    "signed": 0,
+    "progress": 2,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Суфентаніл розчин для ін'єкцій 5 мкг/мл",
+     "qty": 300,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Суфентаніл розчин для ін'єкцій 50 мкг/мл",
+     "qty": 400,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-04-000868-a",
+   "tenderID": "UA-2026-12-04-000868-a",
+   "title": "Реміфентаніл",
+   "date": "2026-12-09T08:59:00+02:00",
+   "dateModified": "2026-12-04T09:08:04.739475+02:00",
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 1017900,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-000868-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Реміфентаніл: Класифікація згідно МНН: Remifentanil, Класифікація згідно АТХ: N01AH06, Форма випуску: Порошок для концентрату для розчину для ін'єкцій або інфузій",
+     "qty": 1300,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "amount": 9953263.4,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 28,
+    "signed": 0
+   },
+   "cpv": "33141000-0",
    "date": "2026-12-08T08:30:00+02:00",
    "dateModified": "2026-12-03T16:43:26.355233+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 9953263.4,
    "group": "Матеріали",
-   "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-03-017561-a",
-   "counts": {
-    "signed": 0,
-    "progress": 28,
-    "failed": 0
-   },
+   "id": "UA-2026-12-03-017561-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Краник трьохходовий: Тип з'єднання: Luer lock, Наявність подовжувача -, Стійкість до тиску, бар: 2-5 бар [одиниця тиску], Матеріал: Полікарбонат, Колір: Синій",
      "qty": 30000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 20G, довжина катетера 32 мм, закритого типу, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 200,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 22G, довжина катетера 25 мм, закритого типу, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 400,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 24G, довжина катетера 19 мм, закритого типу, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Канюля закритого типу,24G, довжина 30-35 мм, з кольоровим кодуванням і рентгенкотрастною смужокою, без краника",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Канюля закритого типу,22G, довжина 60-65 мм, з кольоровим кодуванням і рентгенкотрастною смужокою, без краника",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 14G, довжина катетера 50 мм, відкритого типу, з крильцями, без подовжувача, з рентгенкотрастною смужкою, колорове кодування",
      "qty": 2320,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 16G з додатковим ін`єкційним портом, довжина катетера 50 мм, відкритого типу, без подовжувача, з рентгенкотрастною смужкою, колорове кодування",
      "qty": 200,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 20G з додатковим ін`єкційним портом, довжина катетера від 32 мм, відкритого типу, з захисним механізмом голки, без подовжувача, з рентгенкотрастною смужкою",
      "qty": 5000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 18G з додатковим ін`єкційним портом, довжина катетера від 45 мм, відкритого типу, з захисним механізмом голки, без подовжувача, з рентгенкотрастною смужкою",
      "qty": 5000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 1-канальний, катетер 3Fr довжиною  10 см, шприц 3мл , J провідник довжиною 25см, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 4Fr довжиною  8 см, шприц 5мл , J провідник довжиною 50см, дилятатор 5F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 4Fr довжиною  13 см, шприц 5мл , J провідник довжиною 50см, дилятатор 5F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 4Fr довжиною  20 см, шприц 5мл , J провідник довжиною 50см, дилятатор 5F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 5Fr довжиною  13 см, шприц 5мл , J провідник довжиною 50см, дилятатор 6F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 5Fr довжиною  20 см, шприц 5мл , J провідник довжиною 50см, дилятатор 6F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 3-канальний, катетер 5Fr довжиною 13см, шприц 5мл , J провідник довжиною 50см, дилятатор 6F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 7 Fr довжиною  20cм,без шприца, J провідник довжиною 50, дилятатор 8F",
      "qty": 1000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 3-канальний, катетер 7 Fr довжиною 20cм,без шприца, J провідник довжиною 50, дилятатор 8F",
      "qty": 600,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 4-канальний, катетер 8Fr довжиною 20см, шприц 5мл , J провідник довжиною 50см, дилятатор 9F, кабель ЕКГ в комплекті",
      "qty": 10,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 4-канальний, катетер 8Fr довжиною 15см, шприц 5мл , J провідник довжиною 50см, дилятатор 9F, кабель ЕКГ в комплекті",
      "qty": 10,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Інфузійна помпа, Нерегулована, Ємність, мл: 400, стерильна",
      "qty": 300,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Краник трьохходовий, стерильний, одноразовий, з'єднання Luer Lock, з подовжувачем",
      "qty": 4000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 18G з додатковим ін`єкційним портом, довжина катетера 45 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою, кольорове докування",
      "qty": 10000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 20G з додатковим ін`єкційним портом, довжина катетера від 32 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою",
      "qty": 15000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 22G з додатковим ін`єкційним портом, довжина катетера 25 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою",
      "qty": 10000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний, 24G, без додаткового ін`єкційного порту, довжина катетера 19 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 20000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний, 26G, без додаткового ін`єкційного порту, довжина катетера 19 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 10000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
-    }
-   ]
-  },
-  {
-   "id": "UA-2026-11-19-016342-a",
-   "tenderID": "UA-2026-11-19-016342-a",
-   "title": "Дротаверин розчин для ін'єкцій 20 мг/мл, по 2 мл в ампулі",
-   "date": "2026-12-03T15:44:22.406838+02:00",
-   "dateModified": "2026-12-03T15:44:22.406838+02:00",
-   "method": "priceQuotation",
-   "status": "complete",
-   "contractEnd": null,
-   "amount": 427011.32,
-   "group": "Ліки",
-   "cpv": "33610000-9",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-19-016342-a",
-   "counts": {
-    "signed": 1,
-    "progress": 0,
-    "failed": 0
-   },
-   "items": [
-    {
-     "name": "Дротаверин розчин для ін'єкцій 20 мг/мл, по 2 мл в ампулі",
-     "qty": 17800,
      "unit": "штука",
-     "status": "Підписано",
-     "supplier": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"ФАРМАЦЕВТИЧНА ФІРМА \"ДАРНИЦЯ\"",
-     "amount": 427011.32,
-     "unitPrice": 23.99,
-     "lot": null
+     "unitPrice": null
     }
-   ]
-  },
-  {
-   "id": "UA-2026-11-19-008515-a",
-   "tenderID": "UA-2026-11-19-008515-a",
-   "title": "Абсорбент СО2 для анестезіології",
-   "date": "2026-12-03T15:16:02.930601+02:00",
-   "dateModified": "2026-12-03T15:16:02.930601+02:00",
-   "method": "priceQuotation",
-   "status": "complete",
-   "contractEnd": null,
-   "amount": 393225,
-   "group": "Матеріали",
-   "cpv": "33171000-9",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-19-008515-a",
-   "counts": {
-    "signed": 1,
-    "progress": 0,
-    "failed": 0
-   },
-   "items": [
-    {
-     "name": "Абсорбент СО2 для анестезіології",
-     "qty": 300,
-     "unit": "штука",
-     "status": "Підписано",
-     "supplier": "ТОВ \"АЗАРІС ГРУП\"",
-     "amount": 393225,
-     "unitPrice": 1310.75,
-     "lot": null
-    }
-   ]
-  },
-  {
-   "id": "UA-2026-12-03-008133-a",
-   "tenderID": "UA-2026-12-03-008133-a",
-   "title": "Контейнери та пакети для забору матеріалу для аналізів",
-   "date": "2026-12-08T10:00:00+02:00",
-   "dateModified": "2026-12-03T12:21:52.787213+02:00",
+   ],
    "method": "priceQuotation",
    "status": "active.tendering",
+   "tenderID": "UA-2026-12-03-017561-a",
+   "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-03-017561-a"
+  },
+  {
+   "amount": 427011.32,
    "contractEnd": null,
-   "amount": 612760,
-   "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-03-008133-a",
    "counts": {
-    "signed": 0,
-    "progress": 8,
-    "failed": 0
+    "failed": 0,
+    "progress": 0,
+    "signed": 1
    },
+   "cpv": "33610000-9",
+   "date": "2026-12-03T15:44:22.406838+02:00",
+   "dateModified": "2026-12-03T15:44:22.406838+02:00",
+   "group": "Ліки",
+   "id": "UA-2026-11-19-016342-a",
    "items": [
     {
+     "amount": 427011.32,
+     "lot": null,
+     "name": "Дротаверин розчин для ін'єкцій 20 мг/мл, по 2 мл в ампулі",
+     "qty": 17800,
+     "status": "Підписано",
+     "supplier": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"ФАРМАЦЕВТИЧНА ФІРМА \"ДАРНИЦЯ\"",
+     "unit": "штука",
+     "unitPrice": 23.99
+    }
+   ],
+   "method": "priceQuotation",
+   "status": "complete",
+   "tenderID": "UA-2026-11-19-016342-a",
+   "title": "Дротаверин розчин для ін'єкцій 20 мг/мл, по 2 мл в ампулі",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-19-016342-a"
+  },
+  {
+   "amount": 393225,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 1
+   },
+   "cpv": "33171000-9",
+   "date": "2026-12-03T15:16:02.930601+02:00",
+   "dateModified": "2026-12-03T15:16:02.930601+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-11-19-008515-a",
+   "items": [
+    {
+     "amount": 393225,
+     "lot": null,
+     "name": "Абсорбент СО2 для анестезіології",
+     "qty": 300,
+     "status": "Підписано",
+     "supplier": "ТОВ \"АЗАРІС ГРУП\"",
+     "unit": "штука",
+     "unitPrice": 1310.75
+    }
+   ],
+   "method": "priceQuotation",
+   "status": "complete",
+   "tenderID": "UA-2026-11-19-008515-a",
+   "title": "Абсорбент СО2 для анестезіології",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-19-008515-a"
+  },
+  {
+   "amount": 612760,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 8,
+    "signed": 0
+   },
+   "cpv": "33141600-6",
+   "date": "2026-12-08T10:00:00+02:00",
+   "dateModified": "2026-12-03T12:21:52.787213+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-12-03-008133-a",
+   "items": [
+    {
+     "amount": null,
+     "lot": null,
      "name": "Одноразовий тримач для пробірки: одноразовий, нестерильний, матеріал: поліпропілен, основа: пластик",
      "qty": 20000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Сечоприймач активного носіння, педіатричний, одноразовий, стерильний, для дівчаток, 100 мл, №1",
      "qty": 300,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Сечоприймач активного носіння, педіатричний, одноразовий, стерильний, для хлопчиків, 100 мл, №1",
      "qty": 300,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Сечоприймач активного носіння для дорослих, одноразовий, стерильний, універсальний, 2000 мл, №1",
      "qty": 20000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Сечоприймачі: для дорослих, ножний (для активного носіння), одноразовий, універсальний, об’єм 750 мл",
      "qty": 6000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Контейнер для забору сечі стерильний з градуюванням, стійкий до автоклавування, 120 мл, №1",
      "qty": 60000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Контейнер для забору сечі стерильний з градуюванням, стійкий до автоклавування, 60 мл, №1",
      "qty": 5000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Контейнер для забору калу стерильний з градуюванням, стійкий до автоклавування, 30 мл, №1",
      "qty": 1000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-03-008133-a",
+   "title": "Контейнери та пакети для забору матеріалу для аналізів",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-03-008133-a"
   },
   {
-   "id": "UA-2026-11-30-016432-a",
-   "tenderID": "UA-2026-11-30-016432-a",
-   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "amount": 883100,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 13,
+    "signed": 0
+   },
+   "cpv": "33141600-6",
    "date": "2026-12-03T09:15:00+02:00",
    "dateModified": "2026-12-03T10:21:29.458270+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 883100,
    "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016432-a",
-   "counts": {
-    "signed": 0,
-    "progress": 13,
-    "failed": 0
-   },
+   "id": "UA-2026-11-30-016432-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 51-60 мм",
      "qty": 1080,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 31-40 мм",
      "qty": 210,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 41-50 мм",
      "qty": 850,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, закритий (без дренуючого отвору), непрозорий, Ø фланця: 41-50 мм",
      "qty": 810,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Сечоприймачі: для дорослих, приліжковий, одноразовий, універсальний, об’єм 1500 мл",
      "qty": 1000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Сечоприймачі: для дорослих, ножний (для активного носіння), одноразовий, універсальний, об’єм 750 мл",
      "qty": 3000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: уростомний мішок, двокомпонентний, прозорий, Ø фланця: 41-50 мм",
      "qty": 1140,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Засоби догляду за стомою: Абсорбуючий порошок, Вага: 25-29 грам",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Паста герметизуюча, Вага: 60 гр., Паста",
      "qty": 350,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Засоби догляду за стомою: Виріб: Захисний спрей, Об'єм: 50 мілілітр, Форма випуску: Спрей",
      "qty": 150,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Ремінець до ножного сечоприймача",
      "qty": 60,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Нейтралізатор запаху, Об'єм: 240 мл., Дезодорант",
      "qty": 25,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), прозорий, пластина увігнута, Ø отвору для вирізання, до 31–40 мм",
      "qty": 40,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-11-30-016432-a",
+   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016432-a"
   },
   {
-   "id": "UA-2026-11-30-016517-a",
-   "tenderID": "UA-2026-11-30-016517-a",
-   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "amount": 3275830,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 6,
+    "signed": 0
+   },
+   "cpv": "33141600-6",
    "date": "2026-12-03T09:30:00+02:00",
    "dateModified": "2026-12-03T10:19:20.366201+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 3275830,
    "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016517-a",
-   "counts": {
-    "signed": 0,
-    "progress": 6,
-    "failed": 0
-   },
+   "id": "UA-2026-11-30-016517-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), непрозорий, пластина рівна, Ø отвору для вирізання до 61–70 мм",
      "qty": 2460,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), непрозорий, пластина рівна, Ø отвору для вирізання до 71–80 мм, з фільтром",
      "qty": 30000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 41-50 мм",
      "qty": 800,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 51-60 мм",
      "qty": 510,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 51-60 мм",
      "qty": 150,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: уростомний мішок, однокомпонентний, непрозорий, Ø отвору для вирізання 10-70 мм",
      "qty": 360,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-11-30-016517-a",
+   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016517-a"
   },
   {
-   "id": "UA-2026-11-30-016570-a",
-   "tenderID": "UA-2026-11-30-016570-a",
-   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "amount": 308240,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 8,
+    "signed": 0
+   },
+   "cpv": "33141600-6",
    "date": "2026-12-03T10:00:00+02:00",
    "dateModified": "2026-12-03T10:18:32.749278+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 308240,
    "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016570-a",
-   "counts": {
-    "signed": 0,
-    "progress": 8,
-    "failed": 0
-   },
+   "id": "UA-2026-11-30-016570-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 41-50 мм",
      "qty": 810,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, закритий (без дренуючого отвору), непрозорий, Ø фланця: 51-60 мм",
      "qty": 870,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 31-40 мм",
      "qty": 210,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 51-60 мм",
      "qty": 1020,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Паста герметизуюча, Вага: 60 гр., Паста",
      "qty": 17,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Паста герметизуюча, Вага: 60 гр., Паста",
      "qty": 86,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Захисний спрей, Об'єм: 60 мл.",
      "qty": 7,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Очищувач, Об'єм: 50 мл., Спрей",
      "qty": 166,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-11-30-016570-a",
+   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016570-a"
   },
   {
-   "id": "UA-2026-11-30-016199-a",
-   "tenderID": "UA-2026-11-30-016199-a",
-   "title": "Калоприймачі",
+   "amount": 1801000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 11,
+    "signed": 0
+   },
+   "cpv": "33141600-6",
    "date": "2026-12-03T08:10:00+02:00",
    "dateModified": "2026-12-03T08:15:27.489890+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 1801000,
    "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016199-a",
-   "counts": {
-    "signed": 0,
-    "progress": 11,
-    "failed": 0
-   },
+   "id": "UA-2026-11-30-016199-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 31-40 мм",
      "qty": 1260,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), прозорий, Ø фланця: 41-50 мм",
      "qty": 12000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 51-60 мм",
      "qty": 1500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 41-50 мм",
      "qty": 270,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 31-40 мм",
      "qty": 290,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 61-70 мм",
      "qty": 360,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 61-70 мм",
      "qty": 600,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), непрозорий, пластина рівна, Ø отвору для вирізання до 71–80 мм, без фільтра",
      "qty": 900,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), прозорий, пластина рівна, Ø отвору для вирізання до 71–80 мм",
      "qty": 420,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), непрозорий, пластина рівна, Ø отвору для вирізання до 61–70 мм",
      "qty": 1840,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: уростомний мішок, однокомпонентний, непрозорий, Ø отвору для вирізання 10-70 мм",
      "qty": 180,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"МЕДБОКС\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-11-30-016199-a",
+   "title": "Калоприймачі",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016199-a"
   },
   {
-   "id": "UA-2026-11-30-015756-a",
-   "tenderID": "UA-2026-11-30-015756-a",
-   "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
+   "amount": 1133310,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 7,
+    "signed": 0
+   },
+   "cpv": "33141000-0",
    "date": "2026-12-03T08:10:00+02:00",
    "dateModified": "2026-12-03T08:14:36.325462+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 1133310,
    "group": "Матеріали",
-   "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-015756-a",
-   "counts": {
-    "signed": 0,
-    "progress": 7,
-    "failed": 0
-   },
+   "id": "UA-2026-11-30-015756-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Уропрезерватив для чоловіків, без Латексу, тип кріплення Липка пластина, діаметр 25 мм",
      "qty": 1620,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Уропрезерватив для чоловіків, без Латексу, тип кріплення Липка пластина, діаметр 28 мм",
      "qty": 1620,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Уропрезерватив для чоловіків, без Латексу, тип кріплення Липка пластина, діаметр 30 мм",
      "qty": 1920,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Уропрезерватив для чоловіків, без Латексу, тип кріплення Липка пластина, діаметр 35 мм",
      "qty": 1590,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Уропрезерватив для чоловіків, Силікон, тип кріплення Липка стрічка, діаметр 35 мм",
      "qty": 450,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Уропрезерватив для чоловіків, Силікон, тип кріплення Липка пластина, діаметр 29 мм",
      "qty": 2220,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Уропрезерватив для чоловіків, Силікон, тип кріплення Липка пластина, діаметр 32 мм",
      "qty": 450,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
-  },
-  {
-   "id": "UA-2026-11-30-015643-a",
-   "tenderID": "UA-2026-11-30-015643-a",
-   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
-   "date": "2026-12-03T08:00:00+02:00",
-   "dateModified": "2026-12-03T08:13:05.194782+02:00",
+   ],
    "method": "priceQuotation",
    "status": "active.awarded",
-   "contractEnd": null,
+   "tenderID": "UA-2026-11-30-015756-a",
+   "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-015756-a"
+  },
+  {
    "amount": 1507940,
-   "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-015643-a",
+   "contractEnd": null,
    "counts": {
-    "signed": 0,
+    "failed": 0,
     "progress": 24,
-    "failed": 0
+    "signed": 0
    },
+   "cpv": "33141600-6",
+   "date": "2026-12-03T08:00:00+02:00",
+   "dateModified": "2026-12-03T08:13:05.194782+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-11-30-015643-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер ентеральний живлячий одноразовий, стерильний, з мітками Fr 6",
      "qty": 4000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер ентеральний живлячий одноразовий, стерильний, з мітками Fr 8",
      "qty": 5000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер ентеральний живлячий одноразовий, стерильний, з мітками Fr 10",
      "qty": 2000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер ентеральний живлячий одноразовий, стерильний, з мітками Fr 16",
      "qty": 700,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер ентеральний живлячий одноразовий, стерильний, з мітками Fr 18",
      "qty": 5500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер ентеральний живлячий одноразовий, стерильний, з мітками Fr 21",
      "qty": 5000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер ентеральний живлячий одноразовий, стерильний, з мітками Fr 30",
      "qty": 5000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетери аспіраційні: призначення: катетери порожнинні, стерильні, одноразові, розмір: 6 Fr, довжина: 52 мм, тип: з вакуум-контролем (перехідник з двома отворами, одне з яких, скошено під кутом)",
      "qty": 5100,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер аспіраційний, стерильний, одноразовий, Розмір 10 Fr, довжина: 500 мм, Тип: З вакуум-контролем (перехідник з двома отворами, одне з яких, скошено під кутом)",
      "qty": 2000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер аспіраційний, стерильний, одноразовий, Розмір 12 Fr, довжина: 500 мм, Тип: З вакуум-контролем (перехідник з двома отворами, одне з яких, скошено під кутом)",
      "qty": 2000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер аспіраційний, стерильний, одноразовий, Розмір 8 Fr, довжина: 500 мм, Тип: З вакуум-контролем (перехідник з двома отворами, одне з яких, скошено під кутом)",
      "qty": 10500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетери аспіраційні: призначення: катетери порожнинні, стерильні, одноразові, розмір: 14 Fr, довжина: 52 мм, тип: з вакуум-контролем (перехідник з двома отворами, одне з яких, скошено під кутом)",
      "qty": 50000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея: урологічний, двоканальний (2-ходовий), розмір 6 Fr, об’єм балона 3 мл, довжина 250–300 мм, матеріал латекс, одноразовий, стерильний",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея: урологічний, двоканальний (2-ходовий), розмір 8 Fr, об’єм балона 5 мл, довжина 250–300 мм, матеріал латекс, одноразовий, стерильний",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея: урологічний, двоканальний (2-ходовий), розмір 10 Fr, об’єм балона 5 мл, довжина 250–300 мм, матеріал латекс, одноразовий, стерильний",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея: урологічний, двоканальний (2-ходовий), розмір 14 Fr, об’єм балона 30 мл, довжина 400 мм, матеріал латекс, одноразовий, стерильний",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея: урологічний, двоканальний (2-ходовий), розмір 16 Fr, об’єм балона 30 мл, довжина 400 мм, матеріал латекс, одноразовий, стерильний",
      "qty": 2230,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея: урологічний, двоканальний (2-ходовий), розмір 18 Fr, об’єм балона 30 мл, довжина 400 мм, матеріал латекс, одноразовий, стерильний",
      "qty": 9950,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея: урологічний, двоканальний (2-ходовий), розмір 20 Fr, об’єм балона 30 мл, довжина 400 мм, матеріал латекс, одноразовий, стерильний",
      "qty": 1600,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея трьохканальний (3-ходовий), розмір 18 Fr, об’єм балона 30 мл, довжина 400-450 мм, одноразовий, стерильний",
      "qty": 400,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея трьохканальний (3-ходовий), розмір 20 Fr, об’єм балона 30 мл, довжина 400-450 мм, одноразовий, стерильний",
      "qty": 400,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея трьохканальний (3-ходовий), розмір 24 Fr, об’єм балона 30 мл, довжина 400-450 мм, одноразовий, стерильний",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер ентеральний живлячий одноразовий, стерильний, з мітками Fr 12",
      "qty": 2000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Фолея: урологічний, двоканальний (2-ходовий), розмір 12 Fr, об’єм балона 30 мл, довжина 400 мм, матеріал силіколатекс, одноразовий, стерильний",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-11-30-015643-a",
+   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-015643-a"
   },
   {
    "amount": 624642,
@@ -2888,16 +2960,16 @@
     }
    ],
    "method": "aboveThreshold",
-   "status": "unsuccessful",
-   "tenderID": "UA-2026-10-28-005410-a",
-   "title": "Катетер урологічний. Код за ДК 021:2015: 33140000-3 — Медичні матеріали (Код за НК 024:2023: 45603 — Уретральний катетер для дренування одноразового використання, за НК 031:2024: U01010502 — Катетери Нелатона)",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-10-28-005410-a",
    "resolved": {
     "count": 1,
     "of": 1,
     "d": "2026-11-30",
     "t": "UA-2026-11-30-015643-a"
-   }
+   },
+   "status": "unsuccessful",
+   "tenderID": "UA-2026-10-28-005410-a",
+   "title": "Катетер урологічний. Код за ДК 021:2015: 33140000-3 — Медичні матеріали (Код за НК 024:2023: 45603 — Уретральний катетер для дренування одноразового використання, за НК 031:2024: U01010502 — Катетери Нелатона)",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-10-28-005410-a"
   },
   {
    "amount": 62873.2,
@@ -3205,7 +3277,12 @@
      "status": "Скасовано",
      "supplier": null,
      "unit": "штука",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-04",
+      "t": "UA-2026-12-04-001576-a",
+      "k": "pending"
+     }
     },
     {
      "amount": null,
@@ -3215,7 +3292,12 @@
      "status": "Скасовано",
      "supplier": null,
      "unit": "штука",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-04",
+      "t": "UA-2026-12-04-001576-a",
+      "k": "pending"
+     }
     },
     {
      "amount": null,
@@ -3225,7 +3307,12 @@
      "status": "Скасовано",
      "supplier": null,
      "unit": "штука",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-04",
+      "t": "UA-2026-12-04-000868-a",
+      "k": "pending"
+     }
     }
    ],
    "method": "priceQuotation",
