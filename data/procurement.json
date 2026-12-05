@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-04T19:13:29.103553+00:00",
+ "generated": "2026-12-05T01:58:54.940994+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-04T19:13:29.103553+00:00",
+  "checked": "2026-12-05T01:58:54.940994+00:00",
   "expected": 1604,
   "seen": 1604,
   "tenders": 601,
@@ -14,618 +14,618 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-04-009267-a",
-   "tenderID": "UA-2026-12-04-009267-a",
-   "title": "Набори гінекологічні, катетери Нелатона",
+   "amount": 1877625,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 17,
+    "signed": 0
+   },
+   "cpv": "33141000-0",
    "date": "2026-12-09T09:20:00+02:00",
    "dateModified": "2026-12-04T13:03:59.973451+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 1877625,
    "group": "Матеріали",
-   "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-009267-a",
-   "counts": {
-    "signed": 0,
-    "progress": 17,
-    "failed": 0
-   },
+   "id": "UA-2026-12-04-009267-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Набор гінекологічний: склад: дзеркало вагінальне : розмір M - 1 шт.,щіточка гінекологічна цервікальна : 1 шт., пелюшка гігієнічна : 1 шт., бахіли : 1 пара, рукавички медичні : розмір M - 1 пара;",
      "qty": 4350,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набор гінекологічний: склад: Шпатель гінекологічний (тип Ейра): 1 шт., дз.вагін.:розм. M - 1 шт., щіт. гінек. цервів.:1 шт., пел. гігіен.:1 шт., бахіли:1 пара, рук. мед.:розм. M - 1 пара, скло предметне:2 шт., аплікатор ватний:1 шт.;",
      "qty": 37600,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Дзеркало гінекологічне Cusco із поворотно-зубчатою фіксацією, без катетера та без провідника, розмір S",
      "qty": 2000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Дзеркало гінекологічне Cusco із поворотно-зубчатою фіксацією, без катетера та без провідника, розмір M",
      "qty": 3400,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Дзеркало гінекологічне Cusco із поворотно-зубчатою фіксацією, без катетера та без провідника, розмір L",
      "qty": 300,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr6",
      "qty": 600,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr8",
      "qty": 950,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr10",
      "qty": 3050,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr12",
      "qty": 8650,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr14",
      "qty": 2800,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr16",
      "qty": 100,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr6",
      "qty": 100,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr8",
      "qty": 2100,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr10",
      "qty": 60,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr12",
      "qty": 6500,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr14",
      "qty": 8320,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr16",
      "qty": 1520,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
-  },
-  {
-   "id": "UA-2026-12-04-008674-a",
-   "tenderID": "UA-2026-12-04-008674-a",
-   "title": "Шприци",
-   "date": "2026-12-09T10:00:00+02:00",
-   "dateModified": "2026-12-04T12:37:41.025594+02:00",
+   ],
    "method": "priceQuotation",
    "status": "active.tendering",
-   "contractEnd": null,
+   "tenderID": "UA-2026-12-04-009267-a",
+   "title": "Набори гінекологічні, катетери Нелатона",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-009267-a"
+  },
+  {
    "amount": 4447160,
-   "group": "Матеріали",
-   "cpv": "33141300-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-008674-a",
+   "contractEnd": null,
    "counts": {
-    "signed": 0,
+    "failed": 0,
     "progress": 12,
-    "failed": 0
+    "signed": 0
    },
+   "cpv": "33141300-3",
+   "date": "2026-12-09T10:00:00+02:00",
+   "dateModified": "2026-12-04T12:37:41.025594+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-12-04-008674-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц інсуліновий: Об'єм, мл: 1 мілілітр, Змінна голка, Розмір голки, 27G: Довжина голки 13 мм, Зовнішній діаметр голки, 0.4 мм, стерильна, Концентрація інсуліну: U-100, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 10000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц інсуліновий U-100, 1мл, з інтегрованою голкою 30G",
      "qty": 75000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц катетерного типу, 3-х компонентний, Об'єм : 100 мл, Одноразовий, без голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 5300,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 2 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 303000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 5 мл, одноразовий, з голкою в комплекті, розмір голки 22 G, без додаткової голки, Ссертифікат на відповідність ДСТУ EN ISO",
      "qty": 5000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприци: ін’єкційний об’ємом 5 мл, 3-х компонентний, стерильний, одноразовий, з голкою 22G в комплекті, з кріпленням Luer Slip",
      "qty": 520000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 2-х компонентний, Об'єм : 10 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 10000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 10 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 743000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 2-х компонентний, Об'єм : 20 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 10000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприци: ін’єкційний об’ємом 20 мл, 3-х компонентний, стерильний, одноразовий, з голкою 21G в комплекті, з кріпленням Luer Slip",
      "qty": 500000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 3-х компонентний, одноразовий, стерильний, 50 мл, з ковпачком для блокування голки, голка в комплекті",
      "qty": 39000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц катетерного типу, 3-х компонентний, Об'єм : 50 мл, Одноразовий, без голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 10000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-04-008674-a",
+   "title": "Шприци",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-008674-a"
   },
   {
-   "id": "UA-2026-11-30-016432-a",
-   "tenderID": "UA-2026-11-30-016432-a",
-   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "amount": 983110,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 13,
+    "signed": 0
+   },
+   "cpv": "33141600-6",
    "date": "2026-12-03T09:15:00+02:00",
    "dateModified": "2026-12-04T12:28:53.683291+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 983110,
    "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016432-a",
-   "counts": {
-    "signed": 0,
-    "progress": 13,
-    "failed": 0
-   },
+   "id": "UA-2026-11-30-016432-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 51-60 мм",
      "qty": 1080,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 31-40 мм",
      "qty": 210,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 41-50 мм",
      "qty": 850,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, закритий (без дренуючого отвору), непрозорий, Ø фланця: 41-50 мм",
      "qty": 810,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Сечоприймачі: для дорослих, приліжковий, одноразовий, універсальний, об’єм 1500 мл",
      "qty": 1000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Сечоприймачі: для дорослих, ножний (для активного носіння), одноразовий, універсальний, об’єм 750 мл",
      "qty": 3000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: уростомний мішок, двокомпонентний, прозорий, Ø фланця: 41-50 мм",
      "qty": 1140,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Засоби догляду за стомою: Абсорбуючий порошок, Вага: 25-29 грам",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Паста герметизуюча, Вага: 60 гр., Паста",
      "qty": 350,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Засоби догляду за стомою: Виріб: Захисний спрей, Об'єм: 50 мілілітр, Форма випуску: Спрей",
      "qty": 150,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Ремінець до ножного сечоприймача",
      "qty": 60,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Нейтралізатор запаху, Об'єм: 240 мл., Дезодорант",
      "qty": 25,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), прозорий, пластина увігнута, Ø отвору для вирізання, до 31–40 мм",
      "qty": 40,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
-  },
-  {
-   "id": "UA-2026-11-30-016199-a",
-   "tenderID": "UA-2026-11-30-016199-a",
-   "title": "Калоприймачі",
-   "date": "2026-12-03T08:10:00+02:00",
-   "dateModified": "2026-12-04T12:24:48.582026+02:00",
+   ],
    "method": "priceQuotation",
    "status": "active.awarded",
-   "contractEnd": null,
+   "tenderID": "UA-2026-11-30-016432-a",
+   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016432-a"
+  },
+  {
    "amount": 1809220,
-   "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016199-a",
+   "contractEnd": null,
    "counts": {
-    "signed": 0,
+    "failed": 0,
     "progress": 11,
-    "failed": 0
+    "signed": 0
    },
+   "cpv": "33141600-6",
+   "date": "2026-12-03T08:10:00+02:00",
+   "dateModified": "2026-12-04T12:24:48.582026+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-11-30-016199-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 31-40 мм",
      "qty": 1260,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), прозорий, Ø фланця: 41-50 мм",
      "qty": 12000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 51-60 мм",
      "qty": 1500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 41-50 мм",
      "qty": 270,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 31-40 мм",
      "qty": 290,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 61-70 мм",
      "qty": 360,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 61-70 мм",
      "qty": 600,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), непрозорий, пластина рівна, Ø отвору для вирізання до 71–80 мм, без фільтра",
      "qty": 900,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), прозорий, пластина рівна, Ø отвору для вирізання до 71–80 мм",
      "qty": 420,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), непрозорий, пластина рівна, Ø отвору для вирізання до 61–70 мм",
      "qty": 1840,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: уростомний мішок, однокомпонентний, непрозорий, Ø отвору для вирізання 10-70 мм",
      "qty": 180,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-11-30-016199-a",
+   "title": "Калоприймачі",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-016199-a"
   },
   {
    "amount": 248820.56,
