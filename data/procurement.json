@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T08:14:24.761727+00:00",
+ "generated": "2026-12-07T22:03:01.574591+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-07T08:14:24.761727+00:00",
-  "expected": 1615,
-  "seen": 1615,
+  "checked": "2026-12-07T22:03:01.574591+00:00",
+  "expected": 1604,
+  "seen": 1604,
   "tenders": 603,
   "errors": 0,
   "dropped": 0,
@@ -14,317 +14,368 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-02-015453-a",
-   "tenderID": "UA-2026-12-02-015453-a",
-   "title": "Приладдя для венепункції та забору крові",
+   "id": "UA-2026-11-26-002399-a",
+   "tenderID": "UA-2026-11-26-002399-a",
+   "title": "Омепразол",
+   "date": "2026-12-01T10:00:00+02:00",
+   "dateModified": "2026-12-07T10:20:27.067131+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 4214362,
+   "group": "Ліки",
+   "cpv": "33610000-9",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-26-002399-a",
+   "counts": {
+    "signed": 0,
+    "progress": 3,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Омепразол 40 мг флакон",
+     "qty": 45000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АТ-ФАРМА\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Омепразол капсули по 20 мг",
+     "qty": 33460,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АТ-ФАРМА\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Омепразол капсули по 40 мг",
+     "qty": 34300,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АТ-ФАРМА\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "amount": 5605670,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 8,
+    "signed": 0
+   },
+   "cpv": "33141300-3",
    "date": "2026-12-07T09:00:00+02:00",
    "dateModified": "2026-12-07T09:18:57.815951+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 5605670,
    "group": "Матеріали",
-   "cpv": "33141300-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-015453-a",
-   "counts": {
-    "signed": 0,
-    "progress": 8,
-    "failed": 0
-   },
+   "id": "UA-2026-12-02-015453-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ПК (трансфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки",
      "qty": 300,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «СОЛО-МЕД»",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Системи для переливання крові та інфузійних розчинів: ПР (інфузійна), стерильна, апірогенна, нетоксична, без ін’єкційної голки, з’єднання Luer Lock, трубка ПВХ 1500–2000 мм, для інфузії під тиском, однопотокова",
      "qty": 1000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «СОЛО-МЕД»",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ангіографічна 200 мл із одним шприцем",
      "qty": 500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «СОЛО-МЕД»",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ПР (інфузійна), регулятор швидкості потоку, металева з’єднувальна голка, конектор Luer Slip, ін'єкційна голка 21G, довжина від 1500 до 1600",
      "qty": 241680,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «СОЛО-МЕД»",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 150-180 см, високого тиску, примий",
      "qty": 39200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «СОЛО-МЕД»",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач для інфузійних насосів прямий, стерильний, для низького тиску, тип конектора: Luer Lock, довжина трубки: 100 см, внутр.діаметр: 1.2 мм, Зов.діаметр: 2.5 мм",
      "qty": 2000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «СОЛО-МЕД»",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Голки для забору крові стерильна, одноразова діаметр: 0.8 (21G), з кольоровим кодуванням, візуальною камерою, Луєр адаптером, з можливість забору декілька проб крові",
      "qty": 120000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «СОЛО-МЕД»",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ПК (трансфузійна), регулятор швидкості потоку, металева з’єднувальна голка, конектор Luer Slip, ін'єкційна голка 18G, довжина від 1500 до 1600",
      "qty": 124460,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «СОЛО-МЕД»",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-12-02-015453-a",
+   "title": "Приладдя для венепункції та забору крові",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-015453-a"
   },
   {
-   "id": "UA-2026-12-02-018535-a",
-   "tenderID": "UA-2026-12-02-018535-a",
-   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "amount": 565030,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 10,
+    "signed": 0
+   },
+   "cpv": "33141600-6",
    "date": "2026-12-07T09:05:00+02:00",
    "dateModified": "2026-12-07T09:17:18.172918+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 565030,
    "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-018535-a",
-   "counts": {
-    "signed": 0,
-    "progress": 10,
-    "failed": 0
-   },
+   "id": "UA-2026-12-02-018535-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 41-50 мм",
      "qty": 560,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 31-40 мм",
      "qty": 900,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), прозорий, Ø фланця: 41-50 мм",
      "qty": 450,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 51-60 мм",
      "qty": 1140,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 51-60 мм",
      "qty": 600,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Паста герметизуюча, Вага: 60 гр., Паста",
      "qty": 186,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Засоби догляду за стомою: Абсорбуючий порошок, Вага: 28-30 грам",
      "qty": 250,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), непрозорий, пластина рівна, Ø отвору для вирізання до 81–90 мм",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, рівна, Ø фланця: 51-60 мм",
      "qty": 130,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Паста герметизуюча, Вага: 60 гр., Паста",
      "qty": 7,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
-  },
-  {
-   "id": "UA-2026-12-02-018272-a",
-   "tenderID": "UA-2026-12-02-018272-a",
-   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
-   "date": "2026-12-07T08:00:00+02:00",
-   "dateModified": "2026-12-07T08:08:02.551350+02:00",
+   ],
    "method": "priceQuotation",
    "status": "active.awarded",
-   "contractEnd": null,
+   "tenderID": "UA-2026-12-02-018535-a",
+   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-018535-a"
+  },
+  {
    "amount": 621700,
-   "group": "Матеріали",
-   "cpv": "33141600-6",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-018272-a",
+   "contractEnd": null,
    "counts": {
-    "signed": 0,
+    "failed": 0,
     "progress": 7,
-    "failed": 0
+    "signed": 0
    },
+   "cpv": "33141600-6",
+   "date": "2026-12-07T08:00:00+02:00",
+   "dateModified": "2026-12-07T08:08:02.551350+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-12-02-018272-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: мішок, двокомпонентний, відкритий (з дренуючим отвором), непрозорий, Ø фланця: 51-60 мм",
      "qty": 840,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 41-50 мм",
      "qty": 1250,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 51-60 мм",
      "qty": 120,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: пластина, увігнута, Ø фланця: 41-50 мм",
      "qty": 600,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), прозорий, пластина рівна, Ø отвору для вирізання до 51–60 мм",
      "qty": 100,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), прозорий, пластина рівна, Ø отвору для вирізання до 71–80 мм",
      "qty": 3000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Калоприймач: однокомпонентний, мішок відкритий (з дренуючим отвором), прозорий, пластина увігнута, Ø отвору для вирізання до 41–50 мм",
      "qty": 100,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Авіцена Медик\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-12-02-018272-a",
+   "title": "Контейнери та пакети для забору матеріалу для аналізів, дренажі та комплекти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-018272-a"
   },
   {
    "amount": 1877625,
@@ -1015,15 +1066,15 @@
   {
    "id": "UA-2026-12-01-017442-a",
    "tenderID": "UA-2026-12-01-017442-a",
-   "title": "Одяг медичний",
-   "date": "2026-12-04T08:00:00+02:00",
+   "title": "Одяг медичний: халат хірургічний, одноразовий, стерильний, універсальний, розмір L (50–52), щільність 35–45 г/м², довжина: 130–140 см, з довгими рукавами",
+   "date": null,
    "dateModified": "2026-12-04T08:14:03.315207+02:00",
    "method": "priceQuotation",
    "status": "active.awarded",
    "contractEnd": null,
    "amount": 10297000,
-   "group": "Матеріали",
-   "cpv": "33199000-1",
+   "group": "Ліки",
+   "cpv": null,
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-01-017442-a",
    "counts": {
     "signed": 0,
@@ -2797,57 +2848,6 @@
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-26-002054-a"
   },
   {
-   "amount": 2261078.04,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 3,
-    "signed": 0
-   },
-   "cpv": "33610000-9",
-   "date": "2026-12-01T10:00:00+02:00",
-   "dateModified": "2026-12-01T10:07:59.253956+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-26-002399-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Омепразол 40 мг флакон",
-     "qty": 45000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Восток-Фарм\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Омепразол капсули по 20 мг",
-     "qty": 33460,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Восток-Фарм\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Омепразол капсули по 40 мг",
-     "qty": 34300,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Восток-Фарм\"",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-11-26-002399-a",
-   "title": "Омепразол",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-26-002399-a"
-  },
-  {
    "amount": 8822400,
    "contractEnd": null,
    "counts": {
@@ -3971,16 +3971,16 @@
     }
    ],
    "method": "priceQuotation",
-   "status": "cancelled",
-   "tenderID": "UA-2026-11-25-000842-a",
-   "title": "Приладдя для венепункції та забору крові",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-25-000842-a",
    "resolved": {
     "count": 10,
     "of": 13,
     "d": "2026-12-02",
     "t": "UA-2026-12-02-015453-a"
-   }
+   },
+   "status": "cancelled",
+   "tenderID": "UA-2026-11-25-000842-a",
+   "title": "Приладдя для венепункції та забору крові",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-25-000842-a"
   },
   {
    "amount": 2114508.32,
