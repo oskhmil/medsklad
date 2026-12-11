@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-10T08:32:55.929882+00:00",
+ "generated": "2026-12-11T02:11:47.551751+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-10T08:32:55.929882+00:00",
-  "expected": 1620,
-  "seen": 1620,
-  "tenders": 610,
+  "checked": "2026-12-11T02:11:47.551751+00:00",
+  "expected": 1611,
+  "seen": 1611,
+  "tenders": 612,
   "errors": 0,
   "dropped": 0,
   "status": "ok",
@@ -14,17 +14,48 @@
  },
  "tenders": [
   {
+   "id": "UA-2026-12-10-009000-a",
+   "tenderID": "UA-2026-12-10-009000-a",
+   "title": "Система для забору яйцеклітин",
+   "date": "2026-12-28T09:00:00+02:00",
+   "dateModified": "2026-12-10T12:38:16.243020+02:00",
+   "method": "aboveThreshold",
+   "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 128747.75,
+   "group": "Матеріали",
+   "cpv": "33140000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-10-009000-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Система для забору яйцеклітин",
+     "qty": 5,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": 25749.55,
+     "lot": "b102c61e683f43dcbf96fbf9d926ac9b"
+    }
+   ]
+  },
+  {
    "id": "UA-2026-12-01-017442-a",
    "tenderID": "UA-2026-12-01-017442-a",
-   "title": "Одяг медичний",
-   "date": "2026-12-04T08:00:00+02:00",
+   "title": "Одяг медичний: халат хірургічний, одноразовий, стерильний, універсальний, розмір L (50–52), щільність 35–45 г/м², довжина: 130–140 см, з довгими рукавами",
+   "date": null,
    "dateModified": "2026-12-10T09:08:36.187652+02:00",
    "method": "priceQuotation",
    "status": "active.awarded",
    "contractEnd": null,
    "amount": 10827840,
-   "group": "Матеріали",
-   "cpv": "33199000-1",
+   "group": "Ліки",
+   "cpv": null,
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-01-017442-a",
    "counts": {
     "signed": 0,
@@ -5778,37 +5809,6 @@
    "tenderID": "UA-2026-10-19-010703-a",
    "title": "Метоклопрамід, розчин для ін'єкцій, 5 мг/мл, по 2 мл",
    "url": "https://prozorro.gov.ua/tender/UA-2026-10-19-010703-a"
-  },
-  {
-   "amount": 65833.33,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 1
-   },
-   "cpv": "33190000-8",
-   "date": "2026-11-10T15:57:19.156674+02:00",
-   "dateModified": "2026-11-10T15:57:19.156674+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-11-03-011648-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": "272645ff361827a2958781c5daa09903",
-     "name": "Портативна тринога з кріпленням для рентгенівського детектора.",
-     "qty": 1,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «АЙРІСМЕД»",
-     "unit": "штука",
-     "unitPrice": 79000.0
-    }
-   ],
-   "method": "negotiation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-03-011648-a",
-   "title": "Портативна тринога з кріпленням для рентгенівського детектора. ДК 021:2015: 33190000-8 — Медичне обладнання та вироби медичного призначення різні",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-03-011648-a"
   }
  ]
 }
