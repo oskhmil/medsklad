@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12T09:39:23.588940+00:00",
+ "generated": "2026-12-13T01:46:30.330890+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-12T09:39:23.588940+00:00",
+  "checked": "2026-12-13T01:46:30.330890+00:00",
   "expected": 1639,
   "seen": 1639,
   "tenders": 634,
@@ -14,508 +14,508 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-11-022075-a",
-   "tenderID": "UA-2026-12-11-022075-a",
-   "title": "Еритропоетин альфа, розчин для ін'єкцій, 4000 МО, по 1 мл, шприц",
+   "amount": 2520000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33620000-2",
    "date": "2026-12-16T09:45:00+02:00",
    "dateModified": "2026-12-11T22:58:12.520693+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 2520000,
    "group": "Ліки",
-   "cpv": "33620000-2",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022075-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-022075-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Еритропоетин альфа, розчин для ін'єкцій, 4000 МО, по 1 мл, шприц",
      "qty": 3500,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-022075-a",
+   "title": "Еритропоетин альфа, розчин для ін'єкцій, 4000 МО, по 1 мл, шприц",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022075-a"
   },
   {
-   "id": "UA-2026-12-11-022026-a",
-   "tenderID": "UA-2026-12-11-022026-a",
-   "title": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
+   "amount": 3216000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33620000-2",
    "date": "2026-12-16T10:00:00+02:00",
    "dateModified": "2026-12-11T22:47:30.882301+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 3216000,
    "group": "Ліки",
-   "cpv": "33620000-2",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022026-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-022026-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
      "qty": 5025,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-022026-a",
+   "title": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022026-a"
   },
   {
-   "id": "UA-2026-12-11-021965-a",
-   "tenderID": "UA-2026-12-11-021965-a",
-   "title": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
+   "amount": 252200,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33660000-4",
    "date": "2026-12-16T10:00:00+02:00",
    "dateModified": "2026-12-11T22:31:29.717424+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 252200,
    "group": "Ліки",
-   "cpv": "33660000-4",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021965-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021965-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
      "qty": 1940,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021965-a",
+   "title": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021965-a"
   },
   {
-   "id": "UA-2026-12-11-021940-a",
-   "tenderID": "UA-2026-12-11-021940-a",
-   "title": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл; Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
+   "amount": 1169000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33660000-4",
    "date": "2026-12-16T09:30:00+02:00",
    "dateModified": "2026-12-11T22:23:11.434938+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 1169000,
    "group": "Ліки",
-   "cpv": "33660000-4",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021940-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021940-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл",
      "qty": 29360,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
      "qty": 3000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021940-a",
+   "title": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл; Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021940-a"
   },
   {
-   "id": "UA-2026-12-11-021904-a",
-   "tenderID": "UA-2026-12-11-021904-a",
-   "title": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 10 мл; Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 5 мл",
+   "amount": 1481840.8,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33620000-2",
    "date": "2026-12-16T09:00:00+02:00",
    "dateModified": "2026-12-11T22:13:13.414213+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 1481840.8,
    "group": "Ліки",
-   "cpv": "33620000-2",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021904-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021904-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 10 мл",
      "qty": 14530,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 5 мл",
      "qty": 10030,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021904-a",
+   "title": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 10 мл; Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 5 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021904-a"
   },
   {
-   "id": "UA-2026-12-11-021847-a",
-   "tenderID": "UA-2026-12-11-021847-a",
-   "title": "Маніт розчин для інфузій 150 мг/мл 200мл",
+   "amount": 1545600,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33690000-3",
    "date": "2026-12-16T08:00:00+02:00",
    "dateModified": "2026-12-11T21:58:09.151636+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 1545600,
    "group": "Ліки",
-   "cpv": "33690000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021847-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021847-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Маніт розчин для інфузій 150 мг/мл 200мл",
      "qty": 14720,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021847-a",
+   "title": "Маніт розчин для інфузій 150 мг/мл 200мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021847-a"
   },
   {
-   "id": "UA-2026-12-11-021814-a",
-   "tenderID": "UA-2026-12-11-021814-a",
-   "title": "Натрію гідрокарбонат",
+   "amount": 1020000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33690000-3",
    "date": "2026-12-16T09:00:00+02:00",
    "dateModified": "2026-12-11T21:49:50.631761+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 1020000,
    "group": "Ліки",
-   "cpv": "33690000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021814-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021814-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Натрію гідрокарбонат розчин для інфузій 42 мг/мл 100 мл",
      "qty": 1000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Натрію гідрокарбонат розчин для інфузій 42 мг/мл 200 мл",
      "qty": 4500,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021814-a",
+   "title": "Натрію гідрокарбонат",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021814-a"
   },
   {
-   "id": "UA-2026-12-11-021773-a",
-   "tenderID": "UA-2026-12-11-021773-a",
-   "title": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл; Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
+   "amount": 527800,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33660000-4",
    "date": "2026-12-16T09:00:00+02:00",
    "dateModified": "2026-12-11T21:38:13.387313+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 527800,
    "group": "Ліки",
-   "cpv": "33660000-4",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021773-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021773-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл",
      "qty": 300,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
      "qty": 4100,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021773-a",
+   "title": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл; Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021773-a"
   },
   {
-   "id": "UA-2026-12-11-021710-a",
-   "tenderID": "UA-2026-12-11-021710-a",
-   "title": "Амінокислоти",
+   "amount": 1700000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33690000-3",
    "date": "2026-12-16T08:00:00+02:00",
    "dateModified": "2026-12-11T21:22:19.342151+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 1700000,
    "group": "Ліки",
-   "cpv": "33690000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021710-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021710-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Амінокислоти(аланін; аргінін; валін; гістидин; гліцин; ізолейцин; лейцин; лізин; метіонін; пролін; треонін; триптофан; фенілаланін), по 200 мл",
      "qty": 1000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Амінокислоти(аланін; аргінін; валін; гістидин; гліцин; ізолейцин; лейцин; лізин; метіонін; пролін; треонін; триптофан; фенілаланін), по 400 мл",
      "qty": 2000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021710-a",
+   "title": "Амінокислоти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021710-a"
   },
   {
-   "id": "UA-2026-12-11-021644-a",
-   "tenderID": "UA-2026-12-11-021644-a",
-   "title": "Вода для ін'єкцій  по 400 мл",
+   "amount": 132500,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33690000-3",
    "date": "2026-12-16T09:00:00+02:00",
    "dateModified": "2026-12-11T21:02:10.213480+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 132500,
    "group": "Ліки",
-   "cpv": "33690000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021644-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021644-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Вода для ін'єкцій  по 400 мл",
      "qty": 2500,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021644-a",
+   "title": "Вода для ін'єкцій  по 400 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021644-a"
   },
   {
-   "id": "UA-2026-12-11-021617-a",
-   "tenderID": "UA-2026-12-11-021617-a",
-   "title": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл; Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
+   "amount": 55850,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33670000-7",
    "date": "2026-12-16T10:00:00+02:00",
    "dateModified": "2026-12-11T20:54:03.023920+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 55850,
    "group": "Ліки",
-   "cpv": "33670000-7",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021617-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021617-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл",
      "qty": 500,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
      "qty": 800,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021617-a",
+   "title": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл; Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021617-a"
   },
   {
-   "id": "UA-2026-12-11-021580-a",
-   "tenderID": "UA-2026-12-11-021580-a",
-   "title": "Сальбутамол, розчин для інгаляцій, 1 мг/мл, по 2 мл",
+   "amount": 26000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33670000-7",
    "date": "2026-12-16T09:00:00+02:00",
    "dateModified": "2026-12-11T20:46:13.887117+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 26000,
    "group": "Ліки",
-   "cpv": "33670000-7",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021580-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021580-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Сальбутамол, розчин для інгаляцій, 1 мг/мл, по 2 мл",
      "qty": 1000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021580-a",
+   "title": "Сальбутамол, розчин для інгаляцій, 1 мг/мл, по 2 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021580-a"
   },
   {
-   "id": "UA-2026-12-11-021553-a",
-   "tenderID": "UA-2026-12-11-021553-a",
-   "title": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
+   "amount": 34200,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33610000-9",
    "date": "2026-12-16T08:00:00+02:00",
    "dateModified": "2026-12-11T20:39:31.247432+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 34200,
    "group": "Ліки",
-   "cpv": "33610000-9",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021553-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021553-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
      "qty": 200,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
-  },
-  {
-   "id": "UA-2026-12-11-021404-a",
-   "tenderID": "UA-2026-12-11-021404-a",
-   "title": "Аміодарон, розчин для ін’єкцій, 50 мг/мл, по 3 мл; Аміодарон, таблетки, по 200 мг",
-   "date": "2026-12-16T09:30:00+02:00",
-   "dateModified": "2026-12-11T20:08:11.367445+02:00",
+   ],
    "method": "priceQuotation",
    "status": "active.tendering",
-   "contractEnd": null,
+   "tenderID": "UA-2026-12-11-021553-a",
+   "title": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021553-a"
+  },
+  {
    "amount": 543869.56,
-   "group": "Ліки",
-   "cpv": "33620000-2",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021404-a",
+   "contractEnd": null,
    "counts": {
-    "signed": 0,
+    "failed": 0,
     "progress": 2,
-    "failed": 0
+    "signed": 0
    },
+   "cpv": "33620000-2",
+   "date": "2026-12-16T09:30:00+02:00",
+   "dateModified": "2026-12-11T20:08:11.367445+02:00",
+   "group": "Ліки",
+   "id": "UA-2026-12-11-021404-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Аміодарон, розчин для ін’єкцій, 50 мг/мл, по 3 мл",
      "qty": 8550,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Аміодарон, таблетки, по 200 мг",
      "qty": 2120,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-11-021404-a",
+   "title": "Аміодарон, розчин для ін’єкцій, 50 мг/мл, по 3 мл; Аміодарон, таблетки, по 200 мг",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021404-a"
   },
   {
    "amount": 717300,
