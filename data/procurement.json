@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-15T17:17:48.269878+00:00",
+ "generated": "2026-12-16T08:16:16.597494+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-15T17:17:48.269878+00:00",
+  "checked": "2026-12-16T08:16:16.597494+00:00",
   "expected": 1640,
   "seen": 1640,
   "tenders": 635,
@@ -14,698 +14,1591 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-03-017561-a",
-   "tenderID": "UA-2026-12-03-017561-a",
-   "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
-   "date": "2026-12-15T12:11:01.803402+02:00",
-   "dateModified": "2026-12-15T12:11:01.803402+02:00",
+   "id": "UA-2026-12-11-021617-a",
+   "tenderID": "UA-2026-12-11-021617-a",
+   "title": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл; Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
+   "date": "2026-12-16T10:00:00+02:00",
+   "dateModified": "2026-12-16T10:00:24.609490+02:00",
    "method": "priceQuotation",
-   "status": "complete",
+   "status": "active.qualification",
    "contractEnd": null,
-   "amount": 10615718.24,
+   "amount": 55850,
+   "group": "Ліки",
+   "cpv": "33670000-7",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021617-a",
+   "counts": {
+    "signed": 0,
+    "progress": 2,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл",
+     "qty": 500,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
+     "qty": 800,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-022026-a",
+   "tenderID": "UA-2026-12-11-022026-a",
+   "title": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
+   "date": "2026-12-16T10:00:00+02:00",
+   "dateModified": "2026-12-16T10:00:24.482704+02:00",
+   "method": "priceQuotation",
+   "status": "active.qualification",
+   "contractEnd": null,
+   "amount": 3216000,
+   "group": "Ліки",
+   "cpv": "33620000-2",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022026-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
+     "qty": 5025,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021965-a",
+   "tenderID": "UA-2026-12-11-021965-a",
+   "title": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
+   "date": "2026-12-16T10:00:00+02:00",
+   "dateModified": "2026-12-16T10:00:24.385872+02:00",
+   "method": "priceQuotation",
+   "status": "active.qualification",
+   "contractEnd": null,
+   "amount": 252200,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021965-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
+     "qty": 1940,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021940-a",
+   "tenderID": "UA-2026-12-11-021940-a",
+   "title": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл; Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
+   "date": "2026-12-16T09:30:00+02:00",
+   "dateModified": "2026-12-16T09:51:47.975468+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 956200,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021940-a",
+   "counts": {
+    "signed": 0,
+    "progress": 2,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл",
+     "qty": 29360,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": " ТОВ \"ТД\" НОВОФАРМ-БІОСИНТЕЗ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
+     "qty": 3000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": " ТОВ \"ТД\" НОВОФАРМ-БІОСИНТЕЗ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-022075-a",
+   "tenderID": "UA-2026-12-11-022075-a",
+   "title": "Еритропоетин альфа, розчин для ін'єкцій, 4000 МО, по 1 мл, шприц",
+   "date": "2026-12-16T09:45:00+02:00",
+   "dateModified": "2026-12-16T09:49:51.075816+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 1890000,
+   "group": "Ліки",
+   "cpv": "33620000-2",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022075-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Еритропоетин альфа, розчин для ін'єкцій, 4000 МО, по 1 мл, шприц",
+     "qty": 3500,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 1890000,
+     "unitPrice": 540.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021404-a",
+   "tenderID": "UA-2026-12-11-021404-a",
+   "title": "Аміодарон, розчин для ін’єкцій, 50 мг/мл, по 3 мл; Аміодарон, таблетки, по 200 мг",
+   "date": "2026-12-16T09:30:00.370322+02:00",
+   "dateModified": "2026-12-16T09:30:00.370322+02:00",
+   "method": "priceQuotation",
+   "status": "unsuccessful",
+   "contractEnd": null,
+   "amount": 543869.56,
+   "group": "Ліки",
+   "cpv": "33620000-2",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021404-a",
+   "counts": {
+    "signed": 0,
+    "progress": 0,
+    "failed": 2
+   },
+   "items": [
+    {
+     "name": "Аміодарон, розчин для ін’єкцій, 50 мг/мл, по 3 мл",
+     "qty": 8550,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Аміодарон, таблетки, по 200 мг",
+     "qty": 2120,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021274-a",
+   "tenderID": "UA-2026-12-11-021274-a",
+   "title": "Кліндаміцин. капсули, по 150 мг",
+   "date": "2026-12-16T09:10:00.276887+02:00",
+   "dateModified": "2026-12-16T09:10:00.276887+02:00",
+   "method": "priceQuotation",
+   "status": "unsuccessful",
+   "contractEnd": null,
+   "amount": 67359.6,
+   "group": "Ліки",
+   "cpv": "33650000-1",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021274-a",
+   "counts": {
+    "signed": 0,
+    "progress": 0,
+    "failed": 1
+   },
+   "items": [
+    {
+     "name": "Кліндаміцин. капсули, по 150 мг",
+     "qty": 3080,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-020778-a",
+   "tenderID": "UA-2026-12-11-020778-a",
+   "title": "Дексмедетомідин, концентрат для розчину для інфузій, 100 мкг/мл, по 2 мл",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-16T09:07:42.763403+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 330340,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020778-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Дексмедетомідин, концентрат для розчину для інфузій, 100 мкг/мл, по 2 мл",
+     "qty": 8300,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "АТ \"ФАРМАК\"",
+     "amount": 330340,
+     "unitPrice": 39.8,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021240-a",
+   "tenderID": "UA-2026-12-11-021240-a",
+   "title": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-16T09:06:43.446381+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 916000,
+   "group": "Ліки",
+   "cpv": "33650000-1",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021240-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
+     "qty": 45800,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": " ТОВ \"ТД\" НОВОФАРМ-БІОСИНТЕЗ\"",
+     "amount": 916000,
+     "unitPrice": 20.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021580-a",
+   "tenderID": "UA-2026-12-11-021580-a",
+   "title": "Сальбутамол, розчин для інгаляцій, 1 мг/мл, по 2 мл",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-16T09:05:46.929447+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 26000,
+   "group": "Ліки",
+   "cpv": "33670000-7",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021580-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Сальбутамол, розчин для інгаляцій, 1 мг/мл, по 2 мл",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 26000,
+     "unitPrice": 26.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021644-a",
+   "tenderID": "UA-2026-12-11-021644-a",
+   "title": "Вода для ін'єкцій  по 400 мл",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-16T09:04:58.057264+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 132500,
+   "group": "Ліки",
+   "cpv": "33690000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021644-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Вода для ін'єкцій  по 400 мл",
+     "qty": 2500,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 132500,
+     "unitPrice": 53.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021773-a",
+   "tenderID": "UA-2026-12-11-021773-a",
+   "title": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл; Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-16T09:04:02.177008+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 527800,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021773-a",
+   "counts": {
+    "signed": 0,
+    "progress": 2,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл",
+     "qty": 300,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
+     "qty": 4100,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021814-a",
+   "tenderID": "UA-2026-12-11-021814-a",
+   "title": "Натрію гідрокарбонат",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-16T09:03:12.990744+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 1020000,
+   "group": "Ліки",
+   "cpv": "33690000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021814-a",
+   "counts": {
+    "signed": 0,
+    "progress": 2,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Натрію гідрокарбонат розчин для інфузій 42 мг/мл 100 мл",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Натрію гідрокарбонат розчин для інфузій 42 мг/мл 200 мл",
+     "qty": 4500,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021904-a",
+   "tenderID": "UA-2026-12-11-021904-a",
+   "title": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 10 мл; Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 5 мл",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-16T09:02:20.166239+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 723680,
+   "group": "Ліки",
+   "cpv": "33620000-2",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021904-a",
+   "counts": {
+    "signed": 0,
+    "progress": 2,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 10 мл",
+     "qty": 14530,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "АТ \"ФАРМАК\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 5 мл",
+     "qty": 10030,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "АТ \"ФАРМАК\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-11-30-009368-a",
+   "tenderID": "UA-2026-11-30-009368-a",
+   "title": "Катетер урологічний",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-16T09:00:59.920355+02:00",
+   "method": "aboveThreshold",
+   "status": "active.qualification",
+   "contractEnd": null,
+   "amount": 2325780,
    "group": "Матеріали",
    "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-03-017561-a",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-009368-a",
    "counts": {
-    "signed": 28,
-    "progress": 0,
+    "signed": 0,
+    "progress": 3,
     "failed": 0
    },
    "items": [
     {
+     "name": "Стерильний катетер для перемінної катетеризації, з покриттям, готовий до використання, чоловічий SpeediCath Standard (СпідіКєт Стандарт). Нелатон. Довжина 35 см (cm), діаметр 4,0 мм (mm)",
+     "qty": 3600,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+    },
+    {
+     "name": "Стерильний катетер для перемінної катетеризації, з пок-риттям, чоловічий SpeediCath Standard. Нелатон, довж.35см діам. 4,7мм, СН14",
+     "qty": 9930,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+    },
+    {
+     "name": "Стерильний катетер для перемінної катетеризації, з покриттям, готовий до використання жіночий SpeediCath Standard Налатон довжина 16см діаметр 3,3мм CH/FR 10",
+     "qty": 2400,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-020552-a",
+   "tenderID": "UA-2026-12-11-020552-a",
+   "title": "Атракуріум, розчин для ін'єкцій, 10 мг/мл, по 5 мл",
+   "date": "2026-12-16T08:30:00+02:00",
+   "dateModified": "2026-12-16T08:33:55.251122+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 677250,
+   "group": "Ліки",
+   "cpv": "33630000-5",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020552-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Атракуріум, розчин для ін'єкцій, 10 мг/мл, по 5 мл",
+     "qty": 9675,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "АТ \"ФАРМАК\"",
+     "amount": 677250,
+     "unitPrice": 70.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021847-a",
+   "tenderID": "UA-2026-12-11-021847-a",
+   "title": "Маніт розчин для інфузій 150 мг/мл 200мл",
+   "date": "2026-12-16T08:00:00+02:00",
+   "dateModified": "2026-12-16T08:16:48.719200+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 1472000,
+   "group": "Ліки",
+   "cpv": "33690000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021847-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Маніт розчин для інфузій 150 мг/мл 200мл",
+     "qty": 14720,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 1472000,
+     "unitPrice": 100.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021710-a",
+   "tenderID": "UA-2026-12-11-021710-a",
+   "title": "Амінокислоти",
+   "date": "2026-12-16T08:00:00+02:00",
+   "dateModified": "2026-12-16T08:15:49.315389+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 1700000,
+   "group": "Ліки",
+   "cpv": "33690000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021710-a",
+   "counts": {
+    "signed": 0,
+    "progress": 2,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Амінокислоти(аланін; аргінін; валін; гістидин; гліцин; ізолейцин; лейцин; лізин; метіонін; пролін; треонін; триптофан; фенілаланін), по 200 мл",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Амінокислоти(аланін; аргінін; валін; гістидин; гліцин; ізолейцин; лейцин; лізин; метіонін; пролін; треонін; триптофан; фенілаланін), по 400 мл",
+     "qty": 2000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021553-a",
+   "tenderID": "UA-2026-12-11-021553-a",
+   "title": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
+   "date": "2026-12-16T08:00:00+02:00",
+   "dateModified": "2026-12-16T08:14:40.973362+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 26600,
+   "group": "Ліки",
+   "cpv": "33610000-9",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021553-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
+     "qty": 200,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 26600,
+     "unitPrice": 133.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021302-a",
+   "tenderID": "UA-2026-12-11-021302-a",
+   "title": "Кліндаміцин розчин для ін'єкцій 150 мг/мл в ампулах по 4 мл",
+   "date": "2026-12-16T08:00:00+02:00",
+   "dateModified": "2026-12-16T08:13:39.833005+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 293775,
+   "group": "Ліки",
+   "cpv": "33650000-1",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021302-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Кліндаміцин розчин для ін'єкцій 150 мг/мл в ампулах по 4 мл",
+     "qty": 1500,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ТОВ \"СТМ-Фарм\"",
+     "amount": 293775,
+     "unitPrice": 195.85,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-020649-a",
+   "tenderID": "UA-2026-12-11-020649-a",
+   "title": "Урапідил розчин для ін'єкцій 5 мг/мл по 10 мл",
+   "date": "2026-12-16T08:10:00+02:00",
+   "dateModified": "2026-12-16T08:12:18.463103+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 746352,
+   "group": "Ліки",
+   "cpv": "33620000-2",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020649-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Урапідил розчин для ін'єкцій 5 мг/мл по 10 мл",
+     "qty": 10950,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ТОВ \"СТМ-Фарм\"",
+     "amount": 746352,
+     "unitPrice": 68.16,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-020369-a",
+   "tenderID": "UA-2026-12-11-020369-a",
+   "title": "Кофеїн цитрат, розчин для інфузій та орального застосування, 20 мг/мл, по 1 мл",
+   "date": "2026-12-16T08:00:00+02:00",
+   "dateModified": "2026-12-16T08:11:26.173823+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 302400,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020369-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Кофеїн цитрат, розчин для інфузій та орального застосування, 20 мг/мл, по 1 мл",
+     "qty": 720,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 302400,
+     "unitPrice": 420.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-020852-a",
+   "tenderID": "UA-2026-12-11-020852-a",
+   "title": "Гентаміцин,розчин для ін'єкцій, 40 мг/мл, по 2 мл; Мупіроцин, мазь, 2 %, по 15 г; Кальцію хлорид розчин для ін'єкцій, 100 мг/мл 10мл; Налоксон розчин для ін'єкцій, 0,4 мг/мл по 1 мл; Неостигмін, розчин для ін'єкцій, 0,5 мг/мл, по 1 мл; Протамін, розчин для ін'єкцій, 1000 МО/мл, по 10 мл; Лідокаїн, розчин для ін`єкцій, 100 мг/мл, по 2 мл; Гідрокортизон, суспензія для ін'єкцій, 25 мг/мл, по 2 мл; Теофілін розчин для для ін'єкцій 20 мг/мл по 5 мл; Ізосорбід, концентрат/розчин, 1 мг/мл, по 10 мл",
+   "date": "2026-12-16T08:00:38.672379+02:00",
+   "dateModified": "2026-12-16T08:00:38.672379+02:00",
+   "method": "priceQuotation",
+   "status": "unsuccessful",
+   "contractEnd": null,
+   "amount": 360341.2,
+   "group": "Ліки",
+   "cpv": "33690000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020852-a",
+   "counts": {
+    "signed": 0,
+    "progress": 0,
+    "failed": 10
+   },
+   "items": [
+    {
+     "name": "Гентаміцин,розчин для ін'єкцій, 40 мг/мл, по 2 мл",
+     "qty": 2230,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Мупіроцин, мазь, 2 %, по 15 г",
+     "qty": 550,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Кальцію хлорид розчин для ін'єкцій, 100 мг/мл 10мл",
+     "qty": 2560,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Налоксон розчин для ін'єкцій, 0,4 мг/мл по 1 мл",
+     "qty": 690,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Неостигмін, розчин для ін'єкцій, 0,5 мг/мл, по 1 мл",
+     "qty": 5350,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Протамін, розчин для ін'єкцій, 1000 МО/мл, по 10 мл",
+     "qty": 430,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Лідокаїн, розчин для ін`єкцій, 100 мг/мл, по 2 мл",
+     "qty": 5220,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Гідрокортизон, суспензія для ін'єкцій, 25 мг/мл, по 2 мл",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Теофілін розчин для для ін'єкцій 20 мг/мл по 5 мл",
+     "qty": 5480,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Ізосорбід, концентрат/розчин, 1 мг/мл, по 10 мл",
+     "qty": 1280,
+     "unit": "штука",
+     "status": "Не відбулось",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "amount": 10615718.24,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 28
+   },
+   "cpv": "33141000-0",
+   "date": "2026-12-15T12:11:01.803402+02:00",
+   "dateModified": "2026-12-15T12:11:01.803402+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-12-03-017561-a",
+   "items": [
+    {
+     "amount": null,
+     "lot": null,
      "name": "Краник трьохходовий: Тип з'єднання: Luer lock, Наявність подовжувача -, Стійкість до тиску, бар: 2-5 бар [одиниця тиску], Матеріал: Полікарбонат, Колір: Синій",
      "qty": 30000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 20G, довжина катетера 32 мм, закритого типу, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 200,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 22G, довжина катетера 25 мм, закритого типу, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 400,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 24G, довжина катетера 19 мм, закритого типу, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Канюля закритого типу,24G, довжина 30-35 мм, з кольоровим кодуванням і рентгенкотрастною смужокою, без краника",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Канюля закритого типу,22G, довжина 60-65 мм, з кольоровим кодуванням і рентгенкотрастною смужокою, без краника",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 14G, довжина катетера 50 мм, відкритого типу, з крильцями, без подовжувача, з рентгенкотрастною смужкою, колорове кодування",
      "qty": 2320,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 16G з додатковим ін`єкційним портом, довжина катетера 50 мм, відкритого типу, без подовжувача, з рентгенкотрастною смужкою, колорове кодування",
      "qty": 200,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 20G з додатковим ін`єкційним портом, довжина катетера від 32 мм, відкритого типу, з захисним механізмом голки, без подовжувача, з рентгенкотрастною смужкою",
      "qty": 5000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 18G з додатковим ін`єкційним портом, довжина катетера від 45 мм, відкритого типу, з захисним механізмом голки, без подовжувача, з рентгенкотрастною смужкою",
      "qty": 5000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 1-канальний, катетер 3Fr довжиною  10 см, шприц 3мл , J провідник довжиною 25см, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 4Fr довжиною  8 см, шприц 5мл , J провідник довжиною 50см, дилятатор 5F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 4Fr довжиною  13 см, шприц 5мл , J провідник довжиною 50см, дилятатор 5F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 4Fr довжиною  20 см, шприц 5мл , J провідник довжиною 50см, дилятатор 5F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 5Fr довжиною  13 см, шприц 5мл , J провідник довжиною 50см, дилятатор 6F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 5Fr довжиною  20 см, шприц 5мл , J провідник довжиною 50см, дилятатор 6F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 3-канальний, катетер 5Fr довжиною 13см, шприц 5мл , J провідник довжиною 50см, дилятатор 6F, кабель ЕКГ в комплекті",
      "qty": 50,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 2-канальний, катетер 7 Fr довжиною  20cм,без шприца, J провідник довжиною 50, дилятатор 8F",
      "qty": 1000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 3-канальний, катетер 7 Fr довжиною 20cм,без шприца, J провідник довжиною 50, дилятатор 8F",
      "qty": 600,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 4-канальний, катетер 8Fr довжиною 20см, шприц 5мл , J провідник довжиною 50см, дилятатор 9F, кабель ЕКГ в комплекті",
      "qty": 10,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набір для катетеризації 4-канальний, катетер 8Fr довжиною 15см, шприц 5мл , J провідник довжиною 50см, дилятатор 9F, кабель ЕКГ в комплекті",
      "qty": 10,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Інфузійна помпа, Нерегулована, Ємність, мл: 400, стерильна",
      "qty": 300,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Краник трьохходовий, стерильний, одноразовий, з'єднання Luer Lock, з подовжувачем",
      "qty": 4000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 18G з додатковим ін`єкційним портом, довжина катетера 45 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою, кольорове докування",
      "qty": 10000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 20G з додатковим ін`єкційним портом, довжина катетера від 32 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою",
      "qty": 15000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний 22G з додатковим ін`єкційним портом, довжина катетера 25 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою",
      "qty": 10000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний, 24G, без додаткового ін`єкційного порту, довжина катетера 19 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 20000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер внутрішньовенний, 26G, без додаткового ін`єкційного порту, довжина катетера 19 мм, відкритого типу, без захисного механізму голки, без подовжувача, з рентгенкотрастною смужкою, кольорове кодування",
      "qty": 10000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ФОРАМЕД\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "complete",
+   "tenderID": "UA-2026-12-03-017561-a",
+   "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-03-017561-a"
   },
   {
-   "id": "UA-2026-12-02-015453-a",
-   "tenderID": "UA-2026-12-02-015453-a",
-   "title": "Приладдя для венепункції та забору крові",
+   "amount": 5954400,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 8,
+    "signed": 0
+   },
+   "cpv": "33141300-3",
    "date": "2026-12-07T09:00:00+02:00",
    "dateModified": "2026-12-15T09:31:32.986885+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 5954400,
    "group": "Матеріали",
-   "cpv": "33141300-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-015453-a",
-   "counts": {
-    "signed": 0,
-    "progress": 8,
-    "failed": 0
-   },
+   "id": "UA-2026-12-02-015453-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ПК (трансфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки",
      "qty": 300,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Системи для переливання крові та інфузійних розчинів: ПР (інфузійна), стерильна, апірогенна, нетоксична, без ін’єкційної голки, з’єднання Luer Lock, трубка ПВХ 1500–2000 мм, для інфузії під тиском, однопотокова",
      "qty": 1000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ангіографічна 200 мл із одним шприцем",
      "qty": 500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ПР (інфузійна), регулятор швидкості потоку, металева з’єднувальна голка, конектор Luer Slip, ін'єкційна голка 21G, довжина від 1500 до 1600",
      "qty": 241680,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 150-180 см, високого тиску, примий",
      "qty": 39200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач для інфузійних насосів прямий, стерильний, для низького тиску, тип конектора: Luer Lock, довжина трубки: 100 см, внутр.діаметр: 1.2 мм, Зов.діаметр: 2.5 мм",
      "qty": 2000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Голки для забору крові стерильна, одноразова діаметр: 0.8 (21G), з кольоровим кодуванням, візуальною камерою, Луєр адаптером, з можливість забору декілька проб крові",
      "qty": 120000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ПК (трансфузійна), регулятор швидкості потоку, металева з’єднувальна голка, конектор Luer Slip, ін'єкційна голка 18G, довжина від 1500 до 1600",
      "qty": 124460,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-12-02-015453-a",
+   "title": "Приладдя для венепункції та забору крові",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-015453-a"
   },
   {
-   "id": "UA-2026-12-04-008674-a",
-   "tenderID": "UA-2026-12-04-008674-a",
-   "title": "Шприци",
+   "amount": 4169031,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 12,
+    "signed": 0
+   },
+   "cpv": "33141300-3",
    "date": "2026-12-09T10:00:00+02:00",
    "dateModified": "2026-12-15T08:26:00.301023+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 4169031,
    "group": "Матеріали",
-   "cpv": "33141300-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-008674-a",
-   "counts": {
-    "signed": 0,
-    "progress": 12,
-    "failed": 0
-   },
+   "id": "UA-2026-12-04-008674-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц інсуліновий: Об'єм, мл: 1 мілілітр, Змінна голка, Розмір голки, 27G: Довжина голки 13 мм, Зовнішній діаметр голки, 0.4 мм, стерильна, Концентрація інсуліну: U-100, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 10000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц інсуліновий U-100, 1мл, з інтегрованою голкою 30G",
      "qty": 75000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц катетерного типу, 3-х компонентний, Об'єм : 100 мл, Одноразовий, без голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 5300,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 2 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 303000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 5 мл, одноразовий, з голкою в комплекті, розмір голки 22 G, без додаткової голки, Ссертифікат на відповідність ДСТУ EN ISO",
      "qty": 5000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприци: ін’єкційний об’ємом 5 мл, 3-х компонентний, стерильний, одноразовий, з голкою 22G в комплекті, з кріпленням Luer Slip",
      "qty": 520000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 2-х компонентний, Об'єм : 10 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 10000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 10 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 743000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 2-х компонентний, Об'єм : 20 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 10000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприци: ін’єкційний об’ємом 20 мл, 3-х компонентний, стерильний, одноразовий, з голкою 21G в комплекті, з кріпленням Luer Slip",
      "qty": 500000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц ін'єкційний, 3-х компонентний, одноразовий, стерильний, 50 мл, з ковпачком для блокування голки, голка в комплекті",
      "qty": 39000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Шприц катетерного типу, 3-х компонентний, Об'єм : 50 мл, Одноразовий, без голки, Сертифікат на відповідність ДСТУ EN ISO",
      "qty": 10000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
-  },
-  {
-   "id": "UA-2026-11-25-010354-a",
-   "tenderID": "UA-2026-11-25-010354-a",
-   "title": "Приладдя для венепункції та забору крові",
-   "date": "2026-11-30T08:30:00+02:00",
-   "dateModified": "2026-12-15T08:19:14.737660+02:00",
+   ],
    "method": "priceQuotation",
    "status": "active.awarded",
-   "contractEnd": null,
+   "tenderID": "UA-2026-12-04-008674-a",
+   "title": "Шприци",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-008674-a"
+  },
+  {
    "amount": 6047900,
-   "group": "Матеріали",
-   "cpv": "33141300-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-25-010354-a",
+   "contractEnd": null,
    "counts": {
-    "signed": 0,
+    "failed": 0,
     "progress": 13,
-    "failed": 0
+    "signed": 0
    },
+   "cpv": "33141300-3",
+   "date": "2026-11-30T08:30:00+02:00",
+   "dateModified": "2026-12-15T08:19:14.737660+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-11-25-010354-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувачі інфузійні: Тип: Для шприцевих насосів, Стерильні, Матеріал: ПВХ, Тип конектора: Luer Lock, Довжина трубки: 150-170 см., Тиск: Низький",
      "qty": 40000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузійний, Для шприцевих насосів, довжина 150 см, низького тиску, примий",
      "qty": 1300,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузвйний для шприцевих насосів, прямий, тип конектора: Luer Lock, довжина трубки: 200 см., тиск: низький, внутрішній діаметр: 1.0 мм, зовнішній діаметр: 2.0 мм",
      "qty": 500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузійний, Для шприцевих насосів, довжина 300 см, низького тиску, примий",
      "qty": 500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузвйний для шприцевих насосів, прямий, тип конектора: Luer Lock, довжина трубки: 150 см., тиск: низький, внутрішній діаметр: 1.0 мм, зовнішній діаметр: 2.0 мм",
      "qty": 1000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ПК (трансфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки",
      "qty": 1000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Система ПР (інфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки, 1800 мм, без додаткового ін'єкційного порту",
      "qty": 500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Системи ПР (інфузійна), Полімер, Тип з'єднання трубки з голкою: Luer Loсk, без ін'єкційної голки, Голка:Пластиковий атравматичний шип, Довжина трубки: 1500 мм, Матеріал трубки: Поліуретан, Кількість потокових трубок: 1",
      "qty": 500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 250-270 см, низького тиску, приямий",
      "qty": 100,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувачі інфузійні: для інфузійних насосів, стерильний, прямий, конектор Luer Lock, довжина 250 см, низький тиск, без зворотних клапанів, зі світлозахистом, Øвнутр. 3 мм",
      "qty": 500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 220-240 см, низького тиску, приямий",
      "qty": 1000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувачі інфузійні: Для інфузійних насосів, Стерильні, з Поліетилену, конектор: Luer Lock, Довжина трубки: 240-250 сантиметр, Тиск: Низький, Кількість зворотніх клапанів: 0, Вид: Y",
      "qty": 2000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Подовжувач інфузійний: Для інфузійних насосів, Прямий, без зворотніх клапанів, Тиск: Низький, Довжина трубки: 250 см., Тип конектора: Luer Lok",
      "qty": 200,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВ \"ВОК - Медіка Груп\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-11-25-010354-a",
+   "title": "Приладдя для венепункції та забору крові",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-25-010354-a"
   },
   {
    "amount": 1212641.7,
@@ -1776,848 +2669,6 @@
    "tenderID": "UA-2026-12-09-008401-a",
    "title": "Цефазолін,порошок для ін'єкцій по  1 г",
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-09-008401-a"
-  },
-  {
-   "amount": 2520000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33620000-2",
-   "date": "2026-12-16T09:45:00+02:00",
-   "dateModified": "2026-12-11T22:58:12.520693+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-022075-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Еритропоетин альфа, розчин для ін'єкцій, 4000 МО, по 1 мл, шприц",
-     "qty": 3500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-022075-a",
-   "title": "Еритропоетин альфа, розчин для ін'єкцій, 4000 МО, по 1 мл, шприц",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022075-a"
-  },
-  {
-   "amount": 3216000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33620000-2",
-   "date": "2026-12-16T10:00:00+02:00",
-   "dateModified": "2026-12-11T22:47:30.882301+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-022026-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
-     "qty": 5025,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-022026-a",
-   "title": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022026-a"
-  },
-  {
-   "amount": 252200,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-12-16T10:00:00+02:00",
-   "dateModified": "2026-12-11T22:31:29.717424+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021965-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
-     "qty": 1940,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021965-a",
-   "title": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021965-a"
-  },
-  {
-   "amount": 1169000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-12-16T09:30:00+02:00",
-   "dateModified": "2026-12-11T22:23:11.434938+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021940-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл",
-     "qty": 29360,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
-     "qty": 3000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021940-a",
-   "title": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл; Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021940-a"
-  },
-  {
-   "amount": 1481840.8,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33620000-2",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-11T22:13:13.414213+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021904-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 10 мл",
-     "qty": 14530,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 5 мл",
-     "qty": 10030,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021904-a",
-   "title": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 10 мл; Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 5 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021904-a"
-  },
-  {
-   "amount": 1545600,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33690000-3",
-   "date": "2026-12-16T08:00:00+02:00",
-   "dateModified": "2026-12-11T21:58:09.151636+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021847-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Маніт розчин для інфузій 150 мг/мл 200мл",
-     "qty": 14720,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021847-a",
-   "title": "Маніт розчин для інфузій 150 мг/мл 200мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021847-a"
-  },
-  {
-   "amount": 1020000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33690000-3",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-11T21:49:50.631761+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021814-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Натрію гідрокарбонат розчин для інфузій 42 мг/мл 100 мл",
-     "qty": 1000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Натрію гідрокарбонат розчин для інфузій 42 мг/мл 200 мл",
-     "qty": 4500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021814-a",
-   "title": "Натрію гідрокарбонат",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021814-a"
-  },
-  {
-   "amount": 527800,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-11T21:38:13.387313+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021773-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл",
-     "qty": 300,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
-     "qty": 4100,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021773-a",
-   "title": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл; Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021773-a"
-  },
-  {
-   "amount": 1700000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33690000-3",
-   "date": "2026-12-16T08:00:00+02:00",
-   "dateModified": "2026-12-11T21:22:19.342151+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021710-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Амінокислоти(аланін; аргінін; валін; гістидин; гліцин; ізолейцин; лейцин; лізин; метіонін; пролін; треонін; триптофан; фенілаланін), по 200 мл",
-     "qty": 1000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Амінокислоти(аланін; аргінін; валін; гістидин; гліцин; ізолейцин; лейцин; лізин; метіонін; пролін; треонін; триптофан; фенілаланін), по 400 мл",
-     "qty": 2000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021710-a",
-   "title": "Амінокислоти",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021710-a"
-  },
-  {
-   "amount": 132500,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33690000-3",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-11T21:02:10.213480+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021644-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Вода для ін'єкцій  по 400 мл",
-     "qty": 2500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021644-a",
-   "title": "Вода для ін'єкцій  по 400 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021644-a"
-  },
-  {
-   "amount": 55850,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33670000-7",
-   "date": "2026-12-16T10:00:00+02:00",
-   "dateModified": "2026-12-11T20:54:03.023920+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021617-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл",
-     "qty": 500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
-     "qty": 800,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021617-a",
-   "title": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл; Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021617-a"
-  },
-  {
-   "amount": 26000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33670000-7",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-11T20:46:13.887117+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021580-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Сальбутамол, розчин для інгаляцій, 1 мг/мл, по 2 мл",
-     "qty": 1000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021580-a",
-   "title": "Сальбутамол, розчин для інгаляцій, 1 мг/мл, по 2 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021580-a"
-  },
-  {
-   "amount": 34200,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33610000-9",
-   "date": "2026-12-16T08:00:00+02:00",
-   "dateModified": "2026-12-11T20:39:31.247432+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021553-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
-     "qty": 200,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021553-a",
-   "title": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021553-a"
-  },
-  {
-   "amount": 543869.56,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33620000-2",
-   "date": "2026-12-16T09:30:00+02:00",
-   "dateModified": "2026-12-11T20:08:11.367445+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021404-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Аміодарон, розчин для ін’єкцій, 50 мг/мл, по 3 мл",
-     "qty": 8550,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Аміодарон, таблетки, по 200 мг",
-     "qty": 2120,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021404-a",
-   "title": "Аміодарон, розчин для ін’єкцій, 50 мг/мл, по 3 мл; Аміодарон, таблетки, по 200 мг",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021404-a"
-  },
-  {
-   "amount": 717300,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33650000-1",
-   "date": "2026-12-16T08:00:00+02:00",
-   "dateModified": "2026-12-11T19:45:56.192494+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021302-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Кліндаміцин розчин для ін'єкцій 150 мг/мл в ампулах по 4 мл",
-     "qty": 1500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021302-a",
-   "title": "Кліндаміцин розчин для ін'єкцій 150 мг/мл в ампулах по 4 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021302-a"
-  },
-  {
-   "amount": 67359.6,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33650000-1",
-   "date": "2026-12-16T09:10:00+02:00",
-   "dateModified": "2026-12-11T19:39:40.937097+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021274-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Кліндаміцин. капсули, по 150 мг",
-     "qty": 3080,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021274-a",
-   "title": "Кліндаміцин. капсули, по 150 мг",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021274-a"
-  },
-  {
-   "amount": 1832000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33650000-1",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-11T19:32:27.818169+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021240-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
-     "qty": 45800,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-021240-a",
-   "title": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021240-a"
-  },
-  {
-   "amount": 360341.2,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 10,
-    "signed": 0
-   },
-   "cpv": "33690000-3",
-   "date": "2026-12-16T08:00:00+02:00",
-   "dateModified": "2026-12-11T18:29:59.993435+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-020852-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Гентаміцин,розчин для ін'єкцій, 40 мг/мл, по 2 мл",
-     "qty": 2230,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Мупіроцин, мазь, 2 %, по 15 г",
-     "qty": 550,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Кальцію хлорид розчин для ін'єкцій, 100 мг/мл 10мл",
-     "qty": 2560,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Налоксон розчин для ін'єкцій, 0,4 мг/мл по 1 мл",
-     "qty": 690,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Неостигмін, розчин для ін'єкцій, 0,5 мг/мл, по 1 мл",
-     "qty": 5350,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Протамін, розчин для ін'єкцій, 1000 МО/мл, по 10 мл",
-     "qty": 430,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Лідокаїн, розчин для ін`єкцій, 100 мг/мл, по 2 мл",
-     "qty": 5220,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Гідрокортизон, суспензія для ін'єкцій, 25 мг/мл, по 2 мл",
-     "qty": 1000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Теофілін розчин для для ін'єкцій 20 мг/мл по 5 мл",
-     "qty": 5480,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Ізосорбід, концентрат/розчин, 1 мг/мл, по 10 мл",
-     "qty": 1280,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-020852-a",
-   "title": "Гентаміцин,розчин для ін'єкцій, 40 мг/мл, по 2 мл; Мупіроцин, мазь, 2 %, по 15 г; Кальцію хлорид розчин для ін'єкцій, 100 мг/мл 10мл; Налоксон розчин для ін'єкцій, 0,4 мг/мл по 1 мл; Неостигмін, розчин для ін'єкцій, 0,5 мг/мл, по 1 мл; Протамін, розчин для ін'єкцій, 1000 МО/мл, по 10 мл; Лідокаїн, розчин для ін`єкцій, 100 мг/мл, по 2 мл; Гідрокортизон, суспензія для ін'єкцій, 25 мг/мл, по 2 мл; Теофілін розчин для для ін'єкцій 20 мг/мл по 5 мл; Ізосорбід, концентрат/розчин, 1 мг/мл, по 10 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020852-a"
-  },
-  {
-   "amount": 747448.2,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-11T18:18:57.361281+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-020778-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Дексмедетомідин, концентрат для розчину для інфузій, 100 мкг/мл, по 2 мл",
-     "qty": 8300,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-020778-a",
-   "title": "Дексмедетомідин, концентрат для розчину для інфузій, 100 мкг/мл, по 2 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020778-a"
-  },
-  {
-   "amount": 849041.1,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33620000-2",
-   "date": "2026-12-16T08:10:00+02:00",
-   "dateModified": "2026-12-11T18:01:55.798555+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-020649-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Урапідил розчин для ін'єкцій 5 мг/мл по 10 мл",
-     "qty": 10950,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-020649-a",
-   "title": "Урапідил розчин для ін'єкцій 5 мг/мл по 10 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020649-a"
-  },
-  {
-   "amount": 677250,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33630000-5",
-   "date": "2026-12-16T08:30:00+02:00",
-   "dateModified": "2026-12-11T17:52:55.452424+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-020552-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Атракуріум, розчин для ін'єкцій, 10 мг/мл, по 5 мл",
-     "qty": 9675,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-020552-a",
-   "title": "Атракуріум, розчин для ін'єкцій, 10 мг/мл, по 5 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020552-a"
-  },
-  {
-   "amount": 438675.84,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-12-16T08:00:00+02:00",
-   "dateModified": "2026-12-11T17:36:17.626073+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-020369-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Кофеїн цитрат, розчин для інфузій та орального застосування, 20 мг/мл, по 1 мл",
-     "qty": 720,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-12-11-020369-a",
-   "title": "Кофеїн цитрат, розчин для інфузій та орального застосування, 20 мг/мл, по 1 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020369-a"
   },
   {
    "amount": 4509367.34,
@@ -4981,57 +5032,6 @@
    "tenderID": "UA-2026-11-17-007655-a",
    "title": "Повідон-йод",
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-17-007655-a"
-  },
-  {
-   "amount": 2325780,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 3,
-    "signed": 0
-   },
-   "cpv": "33141000-0",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-11-30T14:34:00.661717+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-11-30-009368-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
-     "name": "Стерильний катетер для перемінної катетеризації, з покриттям, готовий до використання, чоловічий SpeediCath Standard (СпідіКєт Стандарт). Нелатон. Довжина 35 см (cm), діаметр 4,0 мм (mm)",
-     "qty": 3600,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
-     "name": "Стерильний катетер для перемінної катетеризації, з пок-риттям, чоловічий SpeediCath Standard. Нелатон, довж.35см діам. 4,7мм, СН14",
-     "qty": 9930,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
-     "name": "Стерильний катетер для перемінної катетеризації, з покриттям, готовий до використання жіночий SpeediCath Standard Налатон довжина 16см діаметр 3,3мм CH/FR 10",
-     "qty": 2400,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "aboveThreshold",
-   "status": "active.tendering",
-   "tenderID": "UA-2026-11-30-009368-a",
-   "title": "Катетер урологічний",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-009368-a"
   },
   {
    "amount": 105600,
