@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-16T19:11:57.142752+00:00",
+ "generated": "2026-12-17T01:09:05.137328+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-16T19:11:57.142752+00:00",
+  "checked": "2026-12-17T01:09:05.137328+00:00",
   "expected": 1640,
   "seen": 1640,
   "tenders": 635,
@@ -14,502 +14,502 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-11-30-009368-a",
-   "tenderID": "UA-2026-11-30-009368-a",
-   "title": "Катетер урологічний",
+   "amount": 2325780,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 3,
+    "signed": 0
+   },
+   "cpv": "33141000-0",
    "date": "2026-12-16T09:00:00+02:00",
    "dateModified": "2026-12-16T15:48:20.069808+02:00",
-   "method": "aboveThreshold",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 2325780,
    "group": "Матеріали",
-   "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-009368-a",
-   "counts": {
-    "signed": 0,
-    "progress": 3,
-    "failed": 0
-   },
+   "id": "UA-2026-11-30-009368-a",
    "items": [
     {
+     "amount": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
      "name": "Стерильний катетер для перемінної катетеризації, з покриттям, готовий до використання, чоловічий SpeediCath Standard (СпідіКєт Стандарт). Нелатон. Довжина 35 см (cm), діаметр 4,0 мм (mm)",
      "qty": 3600,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
      "name": "Стерильний катетер для перемінної катетеризації, з пок-риттям, чоловічий SpeediCath Standard. Нелатон, довж.35см діам. 4,7мм, СН14",
      "qty": 9930,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
      "name": "Стерильний катетер для перемінної катетеризації, з покриттям, готовий до використання жіночий SpeediCath Standard Налатон довжина 16см діаметр 3,3мм CH/FR 10",
      "qty": 2400,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "aboveThreshold",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-11-30-009368-a",
+   "title": "Катетер урологічний",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-009368-a"
   },
   {
-   "id": "UA-2026-12-04-000868-a",
-   "tenderID": "UA-2026-12-04-000868-a",
-   "title": "Реміфентаніл",
+   "amount": 1089153,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 1
+   },
+   "cpv": "33660000-4",
    "date": "2026-12-16T12:34:07.615015+02:00",
    "dateModified": "2026-12-16T12:34:07.615015+02:00",
-   "method": "priceQuotation",
-   "status": "complete",
-   "contractEnd": null,
-   "amount": 1089153,
    "group": "Ліки",
-   "cpv": "33660000-4",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-000868-a",
-   "counts": {
-    "signed": 1,
-    "progress": 0,
-    "failed": 0
-   },
+   "id": "UA-2026-12-04-000868-a",
    "items": [
     {
+     "amount": 1089153,
+     "lot": null,
      "name": "Реміфентаніл: Класифікація згідно МНН: Remifentanil, Класифікація згідно АТХ: N01AH06, Форма випуску: Порошок для концентрату для розчину для ін'єкцій або інфузій",
      "qty": 1300,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ Аптека №44",
-     "amount": 1089153,
-     "unitPrice": 837.81,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": 837.81
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "complete",
+   "tenderID": "UA-2026-12-04-000868-a",
+   "title": "Реміфентаніл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-000868-a"
   },
   {
-   "id": "UA-2026-12-01-017442-a",
-   "tenderID": "UA-2026-12-01-017442-a",
-   "title": "Одяг медичний: халат хірургічний, одноразовий, стерильний, універсальний, розмір L (50–52), щільність 35–45 г/м², довжина: 130–140 см, з довгими рукавами",
+   "amount": 11585788.8,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 7
+   },
+   "cpv": null,
    "date": "2026-12-16T12:22:03.129340+02:00",
    "dateModified": "2026-12-16T12:22:03.129340+02:00",
-   "method": "priceQuotation",
-   "status": "complete",
-   "contractEnd": null,
-   "amount": 11585788.8,
    "group": "Ліки",
-   "cpv": null,
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-01-017442-a",
-   "counts": {
-    "signed": 7,
-    "progress": 0,
-    "failed": 0
-   },
+   "id": "UA-2026-12-01-017442-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Одяг медичний: халат хірургічний, одноразовий, стерильний, універсальний, розмір L (50–52), щільність 35–45 г/м², довжина: 130–140 см, з довгими рукавами",
      "qty": 82000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Халат хірургічний, одноразовий, стерильний, універсальний, довгий, розмір XL (54-56), рукав довгий, СМС, щільність від 35г/м², довжина від 140 см, на зав'язках",
      "qty": 2800,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Халат хірургічний ізоляційний, одноразовий, стерильний, розмір: L (50-52),  за довжиною: середній, рукав: довгий, стать: універсальний, щільність матеріалу30-35 г/м², застібка: завя'зки, липучки",
      "qty": 600,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Одяг медичний, стерильний, чоловічий, довгий рукав, без застібки, щільність від 50 г/м², довжина 24 см",
      "qty": 100,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Одяг медичний, стерильний, жіночий, довгий рукав, без застібки, щільність від 50 г/м², довжина 24 см",
      "qty": 100,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Одяг медичний: нарукавники, матеріал: трифлекс (спанбонд гідрофільний/спанлейс/поліетилен), одноразові, стерильні, розмір: універсальний, щільність матеріалу: 55–60 г/м², довжина: 45–50 см, рукав: три чверті",
      "qty": 200,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Одяг медичний: шорти процедурні, матеріал: спанбонд, одноразовий, розмір: універсальний, вид виробу за довжиною: короткий, стать: універсальний, щільність матеріалу: 30.0г/м², довжина: 60.0 см, застібка: завя'зки, липучки",
      "qty": 120,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
-  },
-  {
-   "id": "UA-2026-12-04-009267-a",
-   "tenderID": "UA-2026-12-04-009267-a",
-   "title": "Набори гінекологічні, катетери Нелатона",
-   "date": "2026-12-16T12:01:27.822093+02:00",
-   "dateModified": "2026-12-16T12:01:27.822093+02:00",
+   ],
    "method": "priceQuotation",
    "status": "complete",
-   "contractEnd": null,
+   "tenderID": "UA-2026-12-01-017442-a",
+   "title": "Одяг медичний: халат хірургічний, одноразовий, стерильний, універсальний, розмір L (50–52), щільність 35–45 г/м², довжина: 130–140 см, з довгими рукавами",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-01-017442-a"
+  },
+  {
    "amount": 1609695.16,
-   "group": "Матеріали",
-   "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-009267-a",
+   "contractEnd": null,
    "counts": {
-    "signed": 17,
+    "failed": 0,
     "progress": 0,
-    "failed": 0
+    "signed": 17
    },
+   "cpv": "33141000-0",
+   "date": "2026-12-16T12:01:27.822093+02:00",
+   "dateModified": "2026-12-16T12:01:27.822093+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-12-04-009267-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Набор гінекологічний: склад: дзеркало вагінальне : розмір M - 1 шт.,щіточка гінекологічна цервікальна : 1 шт., пелюшка гігієнічна : 1 шт., бахіли : 1 пара, рукавички медичні : розмір M - 1 пара;",
      "qty": 4350,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Набор гінекологічний: склад: Шпатель гінекологічний (тип Ейра): 1 шт., дз.вагін.:розм. M - 1 шт., щіт. гінек. цервів.:1 шт., пел. гігіен.:1 шт., бахіли:1 пара, рук. мед.:розм. M - 1 пара, скло предметне:2 шт., аплікатор ватний:1 шт.;",
      "qty": 37600,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Дзеркало гінекологічне Cusco із поворотно-зубчатою фіксацією, без катетера та без провідника, розмір S",
      "qty": 2000,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Дзеркало гінекологічне Cusco із поворотно-зубчатою фіксацією, без катетера та без провідника, розмір M",
      "qty": 3400,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Дзеркало гінекологічне Cusco із поворотно-зубчатою фіксацією, без катетера та без провідника, розмір L",
      "qty": 300,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr6",
      "qty": 600,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr8",
      "qty": 950,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr10",
      "qty": 3050,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr12",
      "qty": 8650,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr14",
      "qty": 2800,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, чоловічий, Fr16",
      "qty": 100,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr6",
      "qty": 100,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr8",
      "qty": 2100,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr10",
      "qty": 60,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr12",
      "qty": 6500,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr14",
      "qty": 8320,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Катетер Нелатона, стерильний, одноразовий, жіночий, Fr16",
      "qty": 1520,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "complete",
+   "tenderID": "UA-2026-12-04-009267-a",
+   "title": "Набори гінекологічні, катетери Нелатона",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-009267-a"
   },
   {
-   "id": "UA-2026-12-11-021617-a",
-   "tenderID": "UA-2026-12-11-021617-a",
-   "title": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл; Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
+   "amount": 55100,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33670000-7",
    "date": "2026-12-16T10:00:00+02:00",
    "dateModified": "2026-12-16T11:10:30.630813+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 55100,
    "group": "Ліки",
-   "cpv": "33670000-7",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021617-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021617-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл",
      "qty": 500,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
      "qty": 800,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-12-11-021617-a",
+   "title": "Флютиказон суспензія для інгаляцій, 1 мг/мл по 2 мл; Ацетилцистеїн, розчин для ін'єкцій, 100 мг/мл, по 3 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021617-a"
   },
   {
-   "id": "UA-2026-12-11-021965-a",
-   "tenderID": "UA-2026-12-11-021965-a",
-   "title": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
+   "amount": 242500,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33660000-4",
    "date": "2026-12-16T10:00:00+02:00",
    "dateModified": "2026-12-16T11:09:34.886687+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 242500,
    "group": "Ліки",
-   "cpv": "33660000-4",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021965-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021965-a",
    "items": [
     {
+     "amount": 242500,
+     "lot": null,
      "name": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
      "qty": 1940,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "amount": 242500,
-     "unitPrice": 125.0,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": 125.0
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-12-11-021965-a",
+   "title": "Бупівакаїн, розчин для спінальної анестезії, 5 мг/мл, по 5 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021965-a"
   },
   {
-   "id": "UA-2026-12-11-022026-a",
-   "tenderID": "UA-2026-12-11-022026-a",
-   "title": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
+   "amount": 2964750,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33620000-2",
    "date": "2026-12-16T10:00:00+02:00",
    "dateModified": "2026-12-16T11:08:19.215225+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 2964750,
    "group": "Ліки",
-   "cpv": "33620000-2",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022026-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-022026-a",
    "items": [
     {
+     "amount": 2964750,
+     "lot": null,
      "name": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
      "qty": 5025,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "amount": 2964750,
-     "unitPrice": 590.0,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": 590.0
     }
-   ]
-  },
-  {
-   "id": "UA-2026-12-09-008401-a",
-   "tenderID": "UA-2026-12-09-008401-a",
-   "title": "Цефазолін,порошок для ін'єкцій по  1 г",
-   "date": "2026-12-14T09:00:00+02:00",
-   "dateModified": "2026-12-16T11:06:20.638955+02:00",
+   ],
    "method": "priceQuotation",
    "status": "active.awarded",
-   "contractEnd": null,
+   "tenderID": "UA-2026-12-11-022026-a",
+   "title": "Еритропоетин альфа, розчин для ін'єкцій, 3000 МО, по 1 мл, шприц",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022026-a"
+  },
+  {
    "amount": 4446000,
-   "group": "Ліки",
-   "cpv": "33650000-1",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-09-008401-a",
+   "contractEnd": null,
    "counts": {
-    "signed": 0,
+    "failed": 0,
     "progress": 1,
-    "failed": 0
+    "signed": 0
    },
+   "cpv": "33650000-1",
+   "date": "2026-12-14T09:00:00+02:00",
+   "dateModified": "2026-12-16T11:06:20.638955+02:00",
+   "group": "Ліки",
+   "id": "UA-2026-12-09-008401-a",
    "items": [
     {
+     "amount": 4446000,
+     "lot": null,
      "name": "Цефазолін,порошок для ін'єкцій по  1 г",
      "qty": 156000,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ГАЛИЧ-ПОЛІМЕД\"",
-     "amount": 4446000,
-     "unitPrice": 28.5,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": 28.5
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-12-09-008401-a",
+   "title": "Цефазолін,порошок для ін'єкцій по  1 г",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-09-008401-a"
   },
   {
    "amount": 956200,
