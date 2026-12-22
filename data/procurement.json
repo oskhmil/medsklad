@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T04:09:48.191075+00:00",
+ "generated": "2026-12-22T11:38:51.638364+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-22T04:09:48.191075+00:00",
-  "expected": 1645,
-  "seen": 1645,
-  "tenders": 638,
+  "checked": "2026-12-22T11:38:51.638364+00:00",
+  "expected": 1647,
+  "seen": 1647,
+  "tenders": 640,
   "errors": 0,
   "dropped": 0,
   "status": "ok",
@@ -14,155 +14,1910 @@
  },
  "tenders": [
   {
-   "amount": 5052700,
+   "id": "UA-2026-12-11-020369-a",
+   "tenderID": "UA-2026-12-11-020369-a",
+   "title": "Кофеїн цитрат, розчин для інфузій та орального застосування, 20 мг/мл, по 1 мл",
+   "date": "2026-12-22T13:10:22.120900+02:00",
+   "dateModified": "2026-12-22T13:10:22.120900+02:00",
+   "method": "priceQuotation",
+   "status": "complete",
    "contractEnd": null,
+   "amount": 323568,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020369-a",
    "counts": {
-    "failed": 0,
-    "progress": 13,
-    "signed": 0
+    "signed": 1,
+    "progress": 0,
+    "failed": 0
    },
-   "cpv": "33141300-3",
-   "date": "2026-12-24T08:00:00+02:00",
-   "dateModified": "2026-12-21T17:17:29.887151+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-12-21-021229-a",
    "items": [
     {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувачі інфузійні: Тип: Для шприцевих насосів, Стерильні, Матеріал: ПВХ, Тип конектора: Luer Lock, Довжина трубки: 150-170 см., Тиск: Низький",
-     "qty": 40000,
-     "status": "В процесі",
-     "supplier": null,
+     "name": "Кофеїн цитрат, розчин для інфузій та орального застосування, 20 мг/мл, по 1 мл",
+     "qty": 720,
      "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач інфузійний, Для шприцевих насосів, довжина 150 см, низького тиску, примий",
-     "qty": 1300,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач інфузвйний для шприцевих насосів, прямий, тип конектора: Luer Lock, довжина трубки: 200 см., тиск: низький, внутрішній діаметр: 1.0 мм, зовнішній діаметр: 2.0 мм",
-     "qty": 500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач інфузійний, Для шприцевих насосів, довжина 300 см, низького тиску, примий",
-     "qty": 500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач інфузвйний для шприцевих насосів, прямий, тип конектора: Luer Lock, довжина трубки: 150 см., тиск: низький, внутрішній діаметр: 1.0 мм, зовнішній діаметр: 2.0 мм",
-     "qty": 1000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Система ПК (трансфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки",
-     "qty": 1000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Система ПР (інфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки, 1800 мм, без додаткового ін'єкційного порту",
-     "qty": 500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Системи ПР (інфузійна), Полімер, Тип з'єднання трубки з голкою: Luer Loсk, без ін'єкційної голки, Голка:Пластиковий атравматичний шип, Довжина трубки: 1500 мм, Матеріал трубки: Поліуретан, Кількість потокових трубок: 1",
-     "qty": 500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 250-270 см, низького тиску, приямий",
-     "qty": 100,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувачі інфузійні: для інфузійних насосів, стерильний, прямий, конектор Luer Lock, довжина 250 см, низький тиск, без зворотних клапанів, зі світлозахистом, Øвнутр. 3 мм",
-     "qty": 500,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 220-240 см, низького тиску, приямий",
-     "qty": 1000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувачі інфузійні: Для інфузійних насосів, Стерильні, з Поліетилену, конектор: Luer Lock, Довжина трубки: 240-250 сантиметр, Тиск: Низький, Кількість зворотніх клапанів: 0, Вид: Y",
-     "qty": 2000,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач інфузійний: Для інфузійних насосів, Прямий, без зворотніх клапанів, Тиск: Низький, Довжина трубки: 250 см., Тип конектора: Luer Lok",
-     "qty": 200,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
+     "status": "Підписано",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 323568,
+     "unitPrice": 449.4,
+     "lot": null
     }
-   ],
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021773-a",
+   "tenderID": "UA-2026-12-11-021773-a",
+   "title": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл; Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
+   "date": "2026-12-22T12:49:53.019921+02:00",
+   "dateModified": "2026-12-22T12:49:53.019921+02:00",
+   "method": "priceQuotation",
+   "status": "complete",
+   "contractEnd": null,
+   "amount": 564746,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021773-a",
+   "counts": {
+    "signed": 2,
+    "progress": 0,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл",
+     "qty": 300,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
+     "qty": 4100,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-020552-a",
+   "tenderID": "UA-2026-12-11-020552-a",
+   "title": "Атракуріум, розчин для ін'єкцій, 10 мг/мл, по 5 мл",
+   "date": "2026-12-22T12:40:58.629690+02:00",
+   "dateModified": "2026-12-22T12:40:58.629690+02:00",
+   "method": "priceQuotation",
+   "status": "complete",
+   "contractEnd": null,
+   "amount": 724657.5,
+   "group": "Ліки",
+   "cpv": "33630000-5",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020552-a",
+   "counts": {
+    "signed": 1,
+    "progress": 0,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Атракуріум, розчин для ін'єкцій, 10 мг/мл, по 5 мл",
+     "qty": 9675,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "АТ \"ФАРМАК\"",
+     "amount": 724657.5,
+     "unitPrice": 74.9,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-09-008401-a",
+   "tenderID": "UA-2026-12-09-008401-a",
+   "title": "Цефазолін,порошок для ін'єкцій по  1 г",
+   "date": "2026-12-22T12:00:24.723073+02:00",
+   "dateModified": "2026-12-22T12:00:24.723073+02:00",
+   "method": "priceQuotation",
+   "status": "complete",
+   "contractEnd": null,
+   "amount": 4757220,
+   "group": "Ліки",
+   "cpv": "33650000-1",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-09-008401-a",
+   "counts": {
+    "signed": 1,
+    "progress": 0,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Цефазолін,порошок для ін'єкцій по  1 г",
+     "qty": 156000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ГАЛИЧ-ПОЛІМЕД\"",
+     "amount": 4757220,
+     "unitPrice": 30.5,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-04-008674-a",
+   "tenderID": "UA-2026-12-04-008674-a",
+   "title": "Шприци",
+   "date": "2026-12-22T11:48:57.973121+02:00",
+   "dateModified": "2026-12-22T11:48:57.973121+02:00",
+   "method": "priceQuotation",
+   "status": "complete",
+   "contractEnd": null,
+   "amount": 4460863.17,
+   "group": "Матеріали",
+   "cpv": "33141300-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-008674-a",
+   "counts": {
+    "signed": 12,
+    "progress": 0,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Шприц інсуліновий: Об'єм, мл: 1 мілілітр, Змінна голка, Розмір голки, 27G: Довжина голки 13 мм, Зовнішній діаметр голки, 0.4 мм, стерильна, Концентрація інсуліну: U-100, Сертифікат на відповідність ДСТУ EN ISO",
+     "qty": 10000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц інсуліновий U-100, 1мл, з інтегрованою голкою 30G",
+     "qty": 75000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц катетерного типу, 3-х компонентний, Об'єм : 100 мл, Одноразовий, без голки, Сертифікат на відповідність ДСТУ EN ISO",
+     "qty": 5300,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 2 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
+     "qty": 303000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 5 мл, одноразовий, з голкою в комплекті, розмір голки 22 G, без додаткової голки, Ссертифікат на відповідність ДСТУ EN ISO",
+     "qty": 5000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприци: ін’єкційний об’ємом 5 мл, 3-х компонентний, стерильний, одноразовий, з голкою 22G в комплекті, з кріпленням Luer Slip",
+     "qty": 520000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц ін'єкційний, 2-х компонентний, Об'єм : 10 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
+     "qty": 10000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 10 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
+     "qty": 743000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц ін'єкційний, 2-х компонентний, Об'єм : 20 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
+     "qty": 10000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприци: ін’єкційний об’ємом 20 мл, 3-х компонентний, стерильний, одноразовий, з голкою 21G в комплекті, з кріпленням Luer Slip",
+     "qty": 500000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц ін'єкційний, 3-х компонентний, одноразовий, стерильний, 50 мл, з ковпачком для блокування голки, голка в комплекті",
+     "qty": 39000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Шприц катетерного типу, 3-х компонентний, Об'єм : 50 мл, Одноразовий, без голки, Сертифікат на відповідність ДСТУ EN ISO",
+     "qty": 10000,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"ТЕТАФАРМ\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-08-021096-a",
+   "tenderID": "UA-2026-12-08-021096-a",
+   "title": "Фібриноген порошок для розчину для ін'єкцій/інфузій по 1 г",
+   "date": "2026-12-22T11:46:39.304885+02:00",
+   "dateModified": "2026-12-22T11:46:39.304885+02:00",
+   "method": "priceQuotation",
+   "status": "complete",
+   "contractEnd": null,
+   "amount": 3881275.2,
+   "group": "Ліки",
+   "cpv": "33620000-2",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-08-021096-a",
+   "counts": {
+    "signed": 1,
+    "progress": 0,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Фібриноген порошок для розчину для ін'єкцій/інфузій по 1 г",
+     "qty": 160,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"МЕДІТЕК ФАРМ\"",
+     "amount": 3881275.2,
+     "unitPrice": 24257.97,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-08-018465-a",
+   "tenderID": "UA-2026-12-08-018465-a",
+   "title": "Легеневі сурфактанти, суспензія, 80 мг/мл, по 1,5 мл",
+   "date": "2026-12-22T11:33:29.799328+02:00",
+   "dateModified": "2026-12-22T11:33:29.799328+02:00",
+   "method": "priceQuotation",
+   "status": "complete",
+   "contractEnd": null,
+   "amount": 2397249.4,
+   "group": "Ліки",
+   "cpv": "33670000-7",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-08-018465-a",
+   "counts": {
+    "signed": 1,
+    "progress": 0,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Легеневі сурфактанти, суспензія, 80 мг/мл, по 1,5 мл",
+     "qty": 130,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "ТОВ \"МЕДІТЕК ФАРМ\"",
+     "amount": 2397249.4,
+     "unitPrice": 18440.38,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-22-005914-a",
+   "tenderID": "UA-2026-12-22-005914-a",
+   "title": "Подовжувачі інфузійні",
+   "date": "2026-12-25T08:00:00+02:00",
+   "dateModified": "2026-12-22T11:31:11.244748+02:00",
    "method": "priceQuotation",
    "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 6052700,
+   "group": "Матеріали",
+   "cpv": "33141300-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-22-005914-a",
+   "counts": {
+    "signed": 0,
+    "progress": 13,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Подовжувачі інфузійні: Тип: Для шприцевих насосів, Стерильні, Матеріал: ПВХ, Тип конектора: Luer Lock, Довжина трубки: 150-170 см., Тиск: Низький",
+     "qty": 40000,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач інфузійний, Для шприцевих насосів, довжина 150 см, низького тиску, примий",
+     "qty": 1300,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач інфузвйний для шприцевих насосів, прямий, тип конектора: Luer Lock, довжина трубки: 200 см., тиск: низький, внутрішній діаметр: 1.0 мм, зовнішній діаметр: 2.0 мм",
+     "qty": 500,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач інфузійний, Для шприцевих насосів, довжина 300 см, низького тиску, примий",
+     "qty": 500,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач інфузвйний для шприцевих насосів, прямий, тип конектора: Luer Lock, довжина трубки: 150 см., тиск: низький, внутрішній діаметр: 1.0 мм, зовнішній діаметр: 2.0 мм",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Система ПК (трансфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Система ПР (інфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки, 1800 мм, без додаткового ін'єкційного порту",
+     "qty": 500,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Системи ПР (інфузійна), Полімер, Тип з'єднання трубки з голкою: Luer Loсk, без ін'єкційної голки, Голка:Пластиковий атравматичний шип, Довжина трубки: 1500 мм, Матеріал трубки: Поліуретан, Кількість потокових трубок: 1",
+     "qty": 500,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 250-270 см, низького тиску, приямий",
+     "qty": 100,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувачі інфузійні: для інфузійних насосів, стерильний, прямий, конектор Luer Lock, довжина 250 см, низький тиск, без зворотних клапанів, зі світлозахистом, Øвнутр. 3 мм",
+     "qty": 500,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 220-240 см, низького тиску, приямий",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувачі інфузійні: Для інфузійних насосів, Стерильні, з Поліетилену, конектор: Luer Lock, Довжина трубки: 240-250 сантиметр, Тиск: Низький, Кількість зворотніх клапанів: 0, Вид: Y",
+     "qty": 2000,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач інфузійний: Для інфузійних насосів, Прямий, без зворотніх клапанів, Тиск: Низький, Довжина трубки: 250 см., Тип конектора: Luer Lok",
+     "qty": 200,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-22-004981-a",
+   "tenderID": "UA-2026-12-22-004981-a",
+   "title": "Лабораторні реагенти",
+   "date": "2027-01-07T09:00:00+02:00",
+   "dateModified": "2026-12-22T11:16:23.206443+02:00",
+   "method": "aboveThreshold",
+   "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 24190794.07,
+   "group": "Ліки",
+   "cpv": "33690000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-22-004981-a",
+   "counts": {
+    "signed": 0,
+    "progress": 108,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення вітаміну B12 ІІ, 300 тестів, для cobas e 402/801",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення феритину, 300 тестів, для cobas e 402/801",
+     "qty": 4,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Тест Elecsys для кількісного визначення фолатів ІІІ, 300 тестів, для cobas e 402/801",
+     "qty": 8,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для кількісного визначення антитіл IgG до цитомегаловірусу (CMV IgG)",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для якісного визначення антитіл IgМ до цитомегаловірусу (CMV IgM)",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для якісного визначення антитіл IgM до вірусу краснухи (Rubella IgM)",
+     "qty": 5,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для якісного визначення антитіл IgM до Toxoplasma gondii (Toxo IgM)",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для кількісного визначення антитіл IgG до Toxoplasma gondii (Toxo IgG)",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для якісного виявлення антитіл до вірусу гепатиту С ІІ (Anti-HCV II)",
+     "qty": 90,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для якісного визначення поверхневого антигену вірусу гепатиту В II (HBsAg II)",
+     "qty": 90,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys Сифіліс для якісного визначення загальних антитіл до Treponema pallidum, 300 тестів, для cobas e 402/801",
+     "qty": 90,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для якісного визначення антитіл до ядерного антигену вірусу гепатиту В ІІ (Anti-HBc II)",
+     "qty": 3,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys Дуо для якісного визначення антигену p24 та антитіл до ВІЛ-1, включаючи групу О, та ВІЛ-2",
+     "qty": 90,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для якісного виявлення антитіл IgG до вірусу Епштукаейна-Барра (EBV), включаючи вірусні капсидні антигени (VCA), 300 тестів, для cobas e 402/801",
+     "qty": 5,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для якісного виявлення антитіл IgG до ядерного антигена-1 (EBNA-1) вірусу Епштукаейна-Барр (EBV), 300 тестів, для cobas e 402/801",
+     "qty": 5,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення загального 25-гідроксивітаміну D ІІІ, 300 тестів, для cobas e 402/801",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення інтактного паратиреоїдного гормону (PTH), 300 тестів, для cobas e 402/801",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення серцевого тропоніну Т хс, 300 тестів, для cobas e 402/801",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення такролімусу, 300 тестів, для cobas e 402/801",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення раково-ембріонального антигена (CEA), 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення епідидимальний білку людини 4 (HE4), 100 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення ракового антигену 125 II (CA 125 ІІ), 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення CA 15-3 ІІ, 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення CA 19‑9, 300 тестів, для cobas e 402/801",
+     "qty": 7,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для кількісного визначення загального простатспецифічного антигену (total PSA)",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для кількісного визначення вільного простатоспецифічного антигену (free PSA)",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення антимюллерівого гормону (AMH), 100 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір реагентів Elecsys для кількісного визначення хоріонічного гонадотропіну людини та його β-субодиниці (HCG+β)",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для напівкількісного визначення аутоантитіл IgG людини до циклічних цитрулінінованих пептидів (Anti-CCP), 100 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення антитіл до тиреоглобуліну (Anti-Tg), 300 тестів, для cobas e 402/801",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення вільного тироксину IV (FT4 IV), 300 тестів, для cobas e 402/801",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення кальцитоніну, 100 тестів, для cobas e 402/801",
+     "qty": 7,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення тиреоглобуліну ІІ (Tg II), 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення антитіл до тиреопероксидази ІІ (Anti-TPO ІІ), 300 тестів, для cobas e 402/801",
+     "qty": 12,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення вільного трийодтироніну ІІІ (FT3 III), 300 тестів, для cobas e 402/801",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення тиротропіну (TSH), 300 тестів, для cobas e 402/801",
+     "qty": 25,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення тестостерону ІІ, 300 тестів, для cobas e 402/801",
+     "qty": 7,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення фолікулостимулюючого гормону (FSH), 300 тестів, для cobas e 402/801",
+     "qty": 7,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення прогестерону III, 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення пролактину ІІ, 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення дегідроепіандростерон-сульфату (DHEA-S), 100 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення естрадіолу ІІІ, 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення інсуліну, 100 тестів, для cobas e 402/801",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення кортизолу ІІ, 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення лютеїнізуючого гормону (LH), 300 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення С-пептиду, 100 тестів, для cobas e 402/801",
+     "qty": 15,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення вітаміну B12 ІІ, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення феритину, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 2,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення фолатів, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення загального 25-гідроксивітаміну D ІІІ, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір ІІ для калібрування тесту для кількісного визначення інтактного паратиреоїдного гормону (PTH), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення серцевого тропоніну Т хс, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення такролімусу, 2 × 3 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення раково-ембріонального антигена (CEA), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення епідидимального білку людини 4 (HE4), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір ІІ для калібрування тесту для кількісного визначення ракового антигену 125 II (CA 125 ІІ), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення CA 15‑3 ІІ, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення CA 19‑9, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Калібрувальний набір для кількісного визначення загального простатспецифічного антигену ІІ (total PSA ІІ)",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Калібрувальний набір для кількісного визначення вільного простатоспецифічного антигену (free PSA)",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення антимюллерівого гормону (AMH), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Калібрувальний набір для кількісного визначення хоріонічного гонадотропіну людини та його β-субодиниці (HCG+β)",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення антитіл до тиреоглобуліну (Anti-Tg), 2 × 2 × 1.5 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення вільного тироксину IV (FT4 IV), 2 × 2 × 1 мл (mL), cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення кальцитоніну, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення антитіл до тиреопероксидази ІІ (Anti-TPO ІІ), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування для кількісного визначення вільного трийодтироніну ІІІ (FT3 III), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення тиротропіну (TSH), 2 × 2 × 1.3 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення тестостерону ІІ, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір ІІ для калібрування тесту для для кількісного визначення фолікулостимулюючого гормону (FSH), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення прогестерону III, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення пролактину ІІ, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення дегідроепіандростерон-сульфату (DHEA-S), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення естрадіолу ІІІ, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення інсуліну, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення кортизолу ІІ, 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір ІІ для калібрування тесту для кількісного визначення лютеїнізуючого гормону (LH), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення С-пептиду, 2 × 2 × 1 мл (mL), cobas e",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl Універсал",
+     "qty": 23,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для визначення онкомаркерів",
+     "qty": 7,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl Варіа (Varia), 2 × 2 × 3 мл (mL), для cobas e",
+     "qty": 12,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl ТироАБ (ThyroAB), 2 × 2 × 2 мл (mL), для cobas e",
+     "qty": 12,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для тестів для кількісного визначення тропоніну, 2 × 2 × 2 мл (mL), для cobas e",
+     "qty": 7,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl ISD (ІСД), 3 × 1 × 3 мл (mL), для cobas e",
+     "qty": 30,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для тесту для напівкількісного визначення аутоантитіл IgG людини до циклічних цитрулінінованих пептидів (Anti-CCP), 2 × 2 × 2 мл (mL), для cobas e",
+     "qty": 5,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для тесту для кількісного визначення загального 25-гідроксивітаміну D ІІІ, 2 × 3 × 1 мл (mL), для cobas e",
+     "qty": 8,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для тесту для кількісного визначення антимюллерівого гормону (AMH), 2 × 2 × 2 мл (mL), для cobas e",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для тесту для кількісного визначення епідидимального білку людини 4 (HE4), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для якісного визначення поверхневого антигену вірусу гепатиту В II (HBsAg II)",
+     "qty": 8,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для якісного визначення антитіл до ядерного антигену вірусу гепатиту В ІІ (Anti-HBc II)",
+     "qty": 4,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для якісного виявлення антитіл до вірусу гепатиту С (Anti-HCV)",
+     "qty": 8,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl ВІЛ Ген II (HIV Gen II) для якісного визначення антигену p24 та антитіл до ВІЛ-1, включаючи групу О, та ВІЛ-2",
+     "qty": 7,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для кількісного визначення антитіл IgG до Toxoplasma gondii (Toxo IgG)",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для якісного визначення антитіл IgM до Toxoplasma gondii (Toxo IgM)",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для якісного визначення антитіл IgM до вірусу краснухи (Rubella IgM)",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для кількісного визначення антитіл IgG до цитомегаловірусу (CMV IgG)",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для якісного визначення антитіл IgМ до цитомегаловірусу (CMV IgM)",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для тесту для якісного визначення загальних антитіл до Treponema pallidum, 2 × 2 × 2 мл (mL), для cobas e",
+     "qty": 8,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контроль PreciControl для тестів для якісного виявлення антитіл IgM до вірусу Епштукаейна-Барр (EBV) та для якісного виявлення антитіл IgG до вірусу Епштукаейна-Барра (EBV), включаючи вірусні капсидні антигени (VCA), 3 × 2 × 2 мл (mL), для cobas e",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Контоль PreciControl для тесту для якісного виявлення антитіл IgG до ядерного антигена-1 (EBNA-1) вірусу Епштукаейна-Барр (EBV), 2 × 4 × 1 мл (mL), для cobas e",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Розчин CleanCell M (КлінЦелл М) для очищення робочих зон аналізаторів, 2 × 2 л (L), для cobas e",
+     "qty": 129,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Системний розчин ProCell II M (ПроЦелл II M),  для формування електрохімічних сигналів на імунохімічних аналізаторах,  2 × 2 л (L), для cobas e 402/801",
+     "qty": 104,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Промивний розчин PreClean II M (ПреКлін ІІ М), для видалення речовин, які потенційно чинять інтерференцію на виявлення сигналів, 2 × 2 л (L), для cobas e 402/801",
+     "qty": 104,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Очищуючий розчин ISE (ІСЕ) / Elecsys SysClean (CисКлін), 5 × 100 мл (mL)",
+     "qty": 6,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Універсальний розчинник, 36 мл (mL), для cobas e 402/801",
+     "qty": 8,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Реактив ISD (ІСД) для екстракції аналітів зі зразків, 100 тестів, для cobas e",
+     "qty": 50,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Імуноаналіз Elecsys для кількісного визначення імуноглобуліну Е ІІ (IgE II), 100 тестів, для cobas e 402/801",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    },
+    {
+     "name": "Набір для калібрування тесту для кількісного визначення імуноглобуліну Е (IgE), 2 × 2 × 1 мл (mL), для cobas e",
+     "qty": 3,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "e677b7125d9044e0abdc8529dd324c93"
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-21-021229-a",
    "tenderID": "UA-2026-12-21-021229-a",
    "title": "Подовжувачі інфузійні",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-21-021229-a"
+   "date": "2026-12-22T10:34:21.897402+02:00",
+   "dateModified": "2026-12-22T10:34:21.897402+02:00",
+   "method": "priceQuotation",
+   "status": "cancelled",
+   "contractEnd": null,
+   "amount": 5052700,
+   "group": "Матеріали",
+   "cpv": "33141300-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-21-021229-a",
+   "counts": {
+    "signed": 0,
+    "progress": 0,
+    "failed": 13
+   },
+   "items": [
+    {
+     "name": "Подовжувачі інфузійні: Тип: Для шприцевих насосів, Стерильні, Матеріал: ПВХ, Тип конектора: Luer Lock, Довжина трубки: 150-170 см., Тиск: Низький",
+     "qty": 40000,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувач інфузійний, Для шприцевих насосів, довжина 150 см, низького тиску, примий",
+     "qty": 1300,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувач інфузвйний для шприцевих насосів, прямий, тип конектора: Luer Lock, довжина трубки: 200 см., тиск: низький, внутрішній діаметр: 1.0 мм, зовнішній діаметр: 2.0 мм",
+     "qty": 500,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувач інфузійний, Для шприцевих насосів, довжина 300 см, низького тиску, примий",
+     "qty": 500,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувач інфузвйний для шприцевих насосів, прямий, тип конектора: Luer Lock, довжина трубки: 150 см., тиск: низький, внутрішній діаметр: 1.0 мм, зовнішній діаметр: 2.0 мм",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Система ПК (трансфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Система ПР (інфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки, 1800 мм, без додаткового ін'єкційного порту",
+     "qty": 500,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Системи ПР (інфузійна), Полімер, Тип з'єднання трубки з голкою: Luer Loсk, без ін'єкційної голки, Голка:Пластиковий атравматичний шип, Довжина трубки: 1500 мм, Матеріал трубки: Поліуретан, Кількість потокових трубок: 1",
+     "qty": 500,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 250-270 см, низького тиску, приямий",
+     "qty": 100,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувачі інфузійні: для інфузійних насосів, стерильний, прямий, конектор Luer Lock, довжина 250 см, низький тиск, без зворотних клапанів, зі світлозахистом, Øвнутр. 3 мм",
+     "qty": 500,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 220-240 см, низького тиску, приямий",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувачі інфузійні: Для інфузійних насосів, Стерильні, з Поліетилену, конектор: Luer Lock, Довжина трубки: 240-250 сантиметр, Тиск: Низький, Кількість зворотніх клапанів: 0, Вид: Y",
+     "qty": 2000,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    },
+    {
+     "name": "Подовжувач інфузійний: Для інфузійних насосів, Прямий, без зворотніх клапанів, Тиск: Низький, Довжина трубки: 250 см., Тип конектора: Luer Lok",
+     "qty": 200,
+     "unit": "штука",
+     "status": "Скасовано",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": null,
+     "resolved": {
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
+      "k": "pending"
+     }
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-02-015453-a",
+   "tenderID": "UA-2026-12-02-015453-a",
+   "title": "Приладдя для венепункції та забору крові",
+   "date": "2026-12-07T09:00:00+02:00",
+   "dateModified": "2026-12-22T10:04:17.865441+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 5989541.8,
+   "group": "Матеріали",
+   "cpv": "33141300-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-015453-a",
+   "counts": {
+    "signed": 0,
+    "progress": 8,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Система ПК (трансфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки",
+     "qty": 300,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Системи для переливання крові та інфузійних розчинів: ПР (інфузійна), стерильна, апірогенна, нетоксична, без ін’єкційної голки, з’єднання Luer Lock, трубка ПВХ 1500–2000 мм, для інфузії під тиском, однопотокова",
+     "qty": 1000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Система ангіографічна 200 мл із одним шприцем",
+     "qty": 500,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Система ПР (інфузійна), регулятор швидкості потоку, металева з’єднувальна голка, конектор Luer Slip, ін'єкційна голка 21G, довжина від 1500 до 1600",
+     "qty": 241680,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 150-180 см, високого тиску, примий",
+     "qty": 39200,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Подовжувач для інфузійних насосів прямий, стерильний, для низького тиску, тип конектора: Luer Lock, довжина трубки: 100 см, внутр.діаметр: 1.2 мм, Зов.діаметр: 2.5 мм",
+     "qty": 2000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Голки для забору крові стерильна, одноразова діаметр: 0.8 (21G), з кольоровим кодуванням, візуальною камерою, Луєр адаптером, з можливість забору декілька проб крові",
+     "qty": 120000,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Система ПК (трансфузійна), регулятор швидкості потоку, металева з’єднувальна голка, конектор Luer Slip, ін'єкційна голка 18G, довжина від 1500 до 1600",
+     "qty": 124460,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
   },
   {
    "amount": 11667332.06,
@@ -1518,8 +3273,8 @@
      "name": "Подовжувачі інфузійні: Тип: Для шприцевих насосів, Стерильні, Матеріал: ПВХ, Тип конектора: Luer Lock, Довжина трубки: 150-170 см., Тиск: Низький",
      "qty": 40000,
      "resolved": {
-      "d": "2026-12-21",
-      "t": "UA-2026-12-21-021229-a",
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
       "k": "pending"
      },
      "status": "Не відбулось",
@@ -1653,8 +3408,8 @@
      "name": "Подовжувачі інфузійні: для інфузійних насосів, стерильний, прямий, конектор Luer Lock, довжина 250 см, низький тиск, без зворотних клапанів, зі світлозахистом, Øвнутр. 3 мм",
      "qty": 500,
      "resolved": {
-      "d": "2026-12-21",
-      "t": "UA-2026-12-21-021229-a",
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
       "k": "pending"
      },
      "status": "Не відбулось",
@@ -1683,8 +3438,8 @@
      "name": "Подовжувачі інфузійні: Для інфузійних насосів, Стерильні, з Поліетилену, конектор: Luer Lock, Довжина трубки: 240-250 сантиметр, Тиск: Низький, Кількість зворотніх клапанів: 0, Вид: Y",
      "qty": 2000,
      "resolved": {
-      "d": "2026-12-21",
-      "t": "UA-2026-12-21-021229-a",
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
       "k": "pending"
      },
      "status": "Не відбулось",
@@ -2320,37 +4075,6 @@
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-022026-a"
   },
   {
-   "amount": 4446000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33650000-1",
-   "date": "2026-12-14T09:00:00+02:00",
-   "dateModified": "2026-12-16T11:06:20.638955+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-09-008401-a",
-   "items": [
-    {
-     "amount": 4446000,
-     "lot": null,
-     "name": "Цефазолін,порошок для ін'єкцій по  1 г",
-     "qty": 156000,
-     "status": "Переможець",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ГАЛИЧ-ПОЛІМЕД\"",
-     "unit": "штука",
-     "unitPrice": 28.5
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-09-008401-a",
-   "title": "Цефазолін,порошок для ін'єкцій по  1 г",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-09-008401-a"
-  },
-  {
    "amount": 956200,
    "contractEnd": null,
    "counts": {
@@ -2619,47 +4343,6 @@
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021644-a"
   },
   {
-   "amount": 527800,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-16T09:04:02.177008+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021773-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл",
-     "qty": 300,
-     "status": "Переможець",
-     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
-     "qty": 4100,
-     "status": "Переможець",
-     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-11-021773-a",
-   "title": "Ропівакаїн розчин для інфузій/ін'єкцій, 2 мг/мл по 100 мл; Ропівакаїн, розчин для ін'єкцій, 7.5 мг/мл, по 10 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021773-a"
-  },
-  {
    "amount": 1020000,
    "contractEnd": null,
    "counts": {
@@ -2740,37 +4423,6 @@
    "tenderID": "UA-2026-12-11-021904-a",
    "title": "Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 10 мл; Транексамова кислота розчин для ін'єкцій, 100 мг/мл по 5 мл",
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021904-a"
-  },
-  {
-   "amount": 677250,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33630000-5",
-   "date": "2026-12-16T08:30:00+02:00",
-   "dateModified": "2026-12-16T08:33:55.251122+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-020552-a",
-   "items": [
-    {
-     "amount": 677250,
-     "lot": null,
-     "name": "Атракуріум, розчин для ін'єкцій, 10 мг/мл, по 5 мл",
-     "qty": 9675,
-     "status": "Переможець",
-     "supplier": "АТ \"ФАРМАК\"",
-     "unit": "штука",
-     "unitPrice": 70.0
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-11-020552-a",
-   "title": "Атракуріум, розчин для ін'єкцій, 10 мг/мл, по 5 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020552-a"
   },
   {
    "amount": 1472000,
@@ -2936,37 +4588,6 @@
    "tenderID": "UA-2026-12-11-020649-a",
    "title": "Урапідил розчин для ін'єкцій 5 мг/мл по 10 мл",
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020649-a"
-  },
-  {
-   "amount": 302400,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-12-16T08:00:00+02:00",
-   "dateModified": "2026-12-16T08:11:26.173823+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-020369-a",
-   "items": [
-    {
-     "amount": 302400,
-     "lot": null,
-     "name": "Кофеїн цитрат, розчин для інфузій та орального застосування, 20 мг/мл, по 1 мл",
-     "qty": 720,
-     "status": "Переможець",
-     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "unit": "штука",
-     "unitPrice": 420.0
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-11-020369-a",
-   "title": "Кофеїн цитрат, розчин для інфузій та орального застосування, 20 мг/мл, по 1 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020369-a"
   },
   {
    "amount": 360341.2,
@@ -3389,248 +5010,6 @@
    "tenderID": "UA-2026-12-03-017561-a",
    "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-03-017561-a"
-  },
-  {
-   "amount": 5954400,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 8,
-    "signed": 0
-   },
-   "cpv": "33141300-3",
-   "date": "2026-12-07T09:00:00+02:00",
-   "dateModified": "2026-12-15T09:31:32.986885+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-12-02-015453-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Система ПК (трансфузійна), регулятор швидкості потоку, пластикова (полімерна) з’єднувальна голка, конектор Luer Loсk, без ін'єкційної голки",
-     "qty": 300,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Системи для переливання крові та інфузійних розчинів: ПР (інфузійна), стерильна, апірогенна, нетоксична, без ін’єкційної голки, з’єднання Luer Lock, трубка ПВХ 1500–2000 мм, для інфузії під тиском, однопотокова",
-     "qty": 1000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Система ангіографічна 200 мл із одним шприцем",
-     "qty": 500,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Система ПР (інфузійна), регулятор швидкості потоку, металева з’єднувальна голка, конектор Luer Slip, ін'єкційна голка 21G, довжина від 1500 до 1600",
-     "qty": 241680,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач інфузійний, Для інфузійних насосів, довжина 150-180 см, високого тиску, примий",
-     "qty": 39200,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Подовжувач для інфузійних насосів прямий, стерильний, для низького тиску, тип конектора: Luer Lock, довжина трубки: 100 см, внутр.діаметр: 1.2 мм, Зов.діаметр: 2.5 мм",
-     "qty": 2000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Голки для забору крові стерильна, одноразова діаметр: 0.8 (21G), з кольоровим кодуванням, візуальною камерою, Луєр адаптером, з можливість забору декілька проб крові",
-     "qty": 120000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Система ПК (трансфузійна), регулятор швидкості потоку, металева з’єднувальна голка, конектор Luer Slip, ін'єкційна голка 18G, довжина від 1500 до 1600",
-     "qty": 124460,
-     "status": "Переможець",
-     "supplier": "ТОВ \"Центр медичних закупівель\"",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-02-015453-a",
-   "title": "Приладдя для венепункції та забору крові",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-02-015453-a"
-  },
-  {
-   "amount": 4169031,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 12,
-    "signed": 0
-   },
-   "cpv": "33141300-3",
-   "date": "2026-12-09T10:00:00+02:00",
-   "dateModified": "2026-12-15T08:26:00.301023+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-12-04-008674-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц інсуліновий: Об'єм, мл: 1 мілілітр, Змінна голка, Розмір голки, 27G: Довжина голки 13 мм, Зовнішній діаметр голки, 0.4 мм, стерильна, Концентрація інсуліну: U-100, Сертифікат на відповідність ДСТУ EN ISO",
-     "qty": 10000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц інсуліновий U-100, 1мл, з інтегрованою голкою 30G",
-     "qty": 75000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц катетерного типу, 3-х компонентний, Об'єм : 100 мл, Одноразовий, без голки, Сертифікат на відповідність ДСТУ EN ISO",
-     "qty": 5300,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 2 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
-     "qty": 303000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 5 мл, одноразовий, з голкою в комплекті, розмір голки 22 G, без додаткової голки, Ссертифікат на відповідність ДСТУ EN ISO",
-     "qty": 5000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприци: ін’єкційний об’ємом 5 мл, 3-х компонентний, стерильний, одноразовий, з голкою 22G в комплекті, з кріпленням Luer Slip",
-     "qty": 520000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц ін'єкційний, 2-х компонентний, Об'єм : 10 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
-     "qty": 10000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц ін'єкційний, 3-х компонентний, Об'єм : 10 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
-     "qty": 743000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц ін'єкційний, 2-х компонентний, Об'єм : 20 мл, Одноразовий, з голкою в комплекті, без додаткової голки, Сертифікат на відповідність ДСТУ EN ISO",
-     "qty": 10000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприци: ін’єкційний об’ємом 20 мл, 3-х компонентний, стерильний, одноразовий, з голкою 21G в комплекті, з кріпленням Luer Slip",
-     "qty": 500000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц ін'єкційний, 3-х компонентний, одноразовий, стерильний, 50 мл, з ковпачком для блокування голки, голка в комплекті",
-     "qty": 39000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Шприц катетерного типу, 3-х компонентний, Об'єм : 50 мл, Одноразовий, без голки, Сертифікат на відповідність ДСТУ EN ISO",
-     "qty": 10000,
-     "status": "Переможець",
-     "supplier": "ТОВ \"ТЕТАФАРМ\"",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-04-008674-a",
-   "title": "Шприци",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-008674-a"
   },
   {
    "amount": 1212641.7,
@@ -4901,68 +6280,6 @@
    "tenderID": "UA-2026-11-25-000406-a",
    "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-25-000406-a"
-  },
-  {
-   "amount": 2240420,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33670000-7",
-   "date": "2026-12-11T09:00:00+02:00",
-   "dateModified": "2026-12-11T09:58:06.396257+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-08-018465-a",
-   "items": [
-    {
-     "amount": 2240420,
-     "lot": null,
-     "name": "Легеневі сурфактанти, суспензія, 80 мг/мл, по 1,5 мл",
-     "qty": 130,
-     "status": "Переможець",
-     "supplier": "ТОВ \"МЕДІТЕК ФАРМ\"",
-     "unit": "штука",
-     "unitPrice": 17234.0
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-08-018465-a",
-   "title": "Легеневі сурфактанти, суспензія, 80 мг/мл, по 1,5 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-08-018465-a"
-  },
-  {
-   "amount": 3627360,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33620000-2",
-   "date": "2026-12-11T09:00:00+02:00",
-   "dateModified": "2026-12-11T09:52:09.154798+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-08-021096-a",
-   "items": [
-    {
-     "amount": 3627360,
-     "lot": null,
-     "name": "Фібриноген порошок для розчину для ін'єкцій/інфузій по 1 г",
-     "qty": 160,
-     "status": "Переможець",
-     "supplier": "ТОВ \"МЕДІТЕК ФАРМ\"",
-     "unit": "штука",
-     "unitPrice": 22671.0
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-08-021096-a",
-   "title": "Фібриноген порошок для розчину для ін'єкцій/інфузій по 1 г",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-08-021096-a"
   },
   {
    "amount": 128747.75,
@@ -7007,8 +8324,8 @@
      "name": "Подовжувачі інфузійні: Тип: Для шприцевих насосів, Стерильні, Матеріал: ПВХ, Тип конектора: Luer Lock, Довжина трубки: 150-170 см., Тиск: Низький",
      "qty": 4000,
      "resolved": {
-      "d": "2026-12-21",
-      "t": "UA-2026-12-21-021229-a",
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
       "k": "pending"
      },
      "status": "Скасовано",
@@ -7142,8 +8459,8 @@
      "name": "Подовжувачі інфузійні: для інфузійних насосів, стерильний, прямий, конектор Luer Lock, довжина 250 см, низький тиск, без зворотних клапанів, зі світлозахистом, Øвнутр. 3 мм",
      "qty": 500,
      "resolved": {
-      "d": "2026-12-21",
-      "t": "UA-2026-12-21-021229-a",
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
       "k": "pending"
      },
      "status": "Скасовано",
@@ -7172,8 +8489,8 @@
      "name": "Подовжувачі інфузійні: Для інфузійних насосів, Стерильні, з Поліетилену, конектор: Luer Lock, Довжина трубки: 240-250 сантиметр, Тиск: Низький, Кількість зворотніх клапанів: 0, Вид: Y",
      "qty": 2000,
      "resolved": {
-      "d": "2026-12-21",
-      "t": "UA-2026-12-21-021229-a",
+      "d": "2026-12-22",
+      "t": "UA-2026-12-22-005914-a",
       "k": "pending"
      },
      "status": "Скасовано",
