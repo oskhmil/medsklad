@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-23T18:07:58.924066+00:00",
+ "generated": "2026-12-23T23:07:19.375451+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-23T18:07:58.924066+00:00",
+  "checked": "2026-12-23T23:07:19.375451+00:00",
   "expected": 1658,
   "seen": 1658,
   "tenders": 645,
@@ -14,516 +14,516 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-23-014827-a",
-   "tenderID": "UA-2026-12-23-014827-a",
-   "title": "Лабораторні реагенти",
+   "amount": 3621773.83,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 46,
+    "signed": 0
+   },
+   "cpv": "33690000-3",
    "date": "2027-01-08T09:00:00+02:00",
    "dateModified": "2026-12-23T14:52:46.795179+02:00",
-   "method": "aboveThreshold",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 3621773.83,
    "group": "Ліки",
-   "cpv": "33690000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-23-014827-a",
-   "counts": {
-    "signed": 0,
-    "progress": 46,
-    "failed": 0
-   },
+   "id": "UA-2026-12-23-014827-a",
    "items": [
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "ALBU-0600 Альбумін 2 х 125 мл",
      "qty": 10,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "AMSL-0400 Амілаза СР 6 х 50 мл",
      "qty": 15,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "ALSL-0510 АЛТ/ГПТ 4+1 СР 5 х 125 мл",
      "qty": 13,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "ASSL-0510 АСТ/ГОТ 4+1 СР 5 х 125 мл",
      "qty": 13,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "BITO-0600 Білірубін Загальний 4+1 2х125мл",
      "qty": 25,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "BIDI-0500 Білірубін Прямий 1х125 мл",
      "qty": 25,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "GІSL-0420 Гамма-ГТ ПЛЮС СР 4 х 62.5 мл",
      "qty": 8,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "GPSL-0707 Глюкоза ПАП СР 4 х 250 мл",
      "qty": 8,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "PROB-0600 Загальний білок Плюс 2 х 125мл",
      "qty": 20,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CALA-0600 Кальцій Арсеназо 2 х 125 мл",
      "qty": 10,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CONT-0060 Контрольна сировотка Елітрол ІНорма 10x5 мл",
      "qty": 7,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CONT-0160 Контрольна сироватка Елітрол ІІПатологія 10х5мл",
      "qty": 7,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CRSL-0630 Креатинін ПАП СР 2 х 133 мл",
      "qty": 20,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CKSL-0410 Креатинкіназа НАК СР 2 х 62.5 мл",
      "qty": 10,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "LLSL-0400 ЛДГ-Л СР 2х62.5мл",
      "qty": 12,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "PASL-0420 Лужна фосфатаза (ДЕА) СР 4 х62.5 мл",
      "qty": 12,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "MGXB-0600 Магній КС 2 х 100 мл+СТД",
      "qty": 10,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CALI-0550 Мультикалібратор Елікал 2 4 x 3мл",
      "qty": 10,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "AUML-0427 Сечова кислота моно СР 6 х 50мл",
      "qty": 6,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "URSL-0507 Сечовина УФ СР 5 х 125 мл+СТД",
      "qty": 15,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "SLNA-5900-EE Системна миюча рідина 1л",
      "qty": 4,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "SLSY-5905 Системна рідина 1л",
      "qty": 4,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "TGML-0427 Тригліцеріди моно СР Новий 6 х50 мл",
      "qty": 5,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CHSL-0707 Холестерин СР 4 х 250 мл",
      "qty": 5,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CHDL-0250 Холестерин ЛВЩ 4x28 мл ВТЛ",
      "qty": 5,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "CLDL-0250 Холестерин ЛНЩ 4x28 мл ВТЛ",
      "qty": 5,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "HLCA-0041ЛВЩ ЛНЩ Калібратор 4x1 мл",
      "qty": 4,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "PHOS-0600 Фосфор 2 х 125 мл",
      "qty": 8,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "ICRP-0400 С-реактивний Білок ІП 5 мл+2х25мл",
      "qty": 150,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "IRFA-0042 Ревматоїдний Фактор Калібратор2x2мл",
      "qty": 15,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "IRCT-0046 Ревматологічний Контроль I2x1мл",
      "qty": 10,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "IRCT-0047 Ревматологічний Контроль II2x1мл",
      "qty": 10,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Чашечка для зразків 2 мл (1000 шт)",
      "qty": 20,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Набір педіатричних адаптерів (10 шт)",
      "qty": 4,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Cytopro Cytopad, швидкий білий, упаковання 100шт в пак",
      "qty": 3,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "M000137 e|1 Картридж 300 тестів",
      "qty": 50,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Контрольний матеріал QC Level-1   30*2.5 ml",
      "qty": 3,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Контрольний матеріал QC Level-2   30*2.5 ml",
      "qty": 3,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Контрольний матеріал QC Level-3   30*2.5 ml",
      "qty": 3,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Діагностичний моноклональний реагент анти-А(10мл)",
      "qty": 60,
-     "unit": "флакон",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "флакон",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Діагностичний моноклональний реагент анти-В(10мл)",
      "qty": 60,
-     "unit": "флакон",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "флакон",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Діагностичний моноклональний реагент анти-D(10мл)",
      "qty": 60,
-     "unit": "флакон",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "флакон",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Діагностичний моноклональний реагент анти-K",
      "qty": 15,
-     "unit": "флакон",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "флакон",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Антиглобулінова сироватка - АГС (1х3 мл)",
      "qty": 30,
-     "unit": "флакон",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "флакон",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Набір «ЖЕЛАТИНУ РОЗЧИН 10 %»НР040.04 (100 мл/ 1000 визначень)(10 амп х 10 мл)",
      "qty": 10,
-     "unit": "набір",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "набір",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6",
      "name": "Смужки діагностичні UrineRS H10",
      "qty": 300,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+     "unit": "паковання",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "aboveThreshold",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-23-014827-a",
+   "title": "Лабораторні реагенти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-23-014827-a"
   },
   {
-   "id": "UA-2026-12-22-017538-a",
-   "tenderID": "UA-2026-12-22-017538-a",
-   "title": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний",
+   "amount": 2462500,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33141000-0",
    "date": "2026-12-28T08:00:00+02:00",
    "dateModified": "2026-12-23T13:41:34.471117+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 2462500,
    "group": "Матеріали",
-   "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-22-017538-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-22-017538-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний, покриття 300х215 см з адгезив. краєм та отвором, к-ть 3-5 шт, щільність: 100-120 г/м², в комплекті: чохол, халат (розмір XL), к-ть одягу 1-3 шт",
      "qty": 2500,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-22-017538-a",
+   "title": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-22-017538-a"
   },
   {
    "amount": 1832000,
