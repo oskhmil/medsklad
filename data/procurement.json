@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T11:07:57.326474+00:00",
+ "generated": "2026-12-23T18:07:58.924066+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-23T11:07:57.326474+00:00",
-  "expected": 1656,
-  "seen": 1656,
-  "tenders": 643,
+  "checked": "2026-12-23T18:07:58.924066+00:00",
+  "expected": 1658,
+  "seen": 1658,
+  "tenders": 645,
   "errors": 0,
   "dropped": 0,
   "status": "ok",
@@ -14,18 +14,499 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-11-021240-a",
-   "tenderID": "UA-2026-12-11-021240-a",
-   "title": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-23T11:34:27.331199+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
+   "id": "UA-2026-12-23-014827-a",
+   "tenderID": "UA-2026-12-23-014827-a",
+   "title": "Лабораторні реагенти",
+   "date": "2027-01-08T09:00:00+02:00",
+   "dateModified": "2026-12-23T14:52:46.795179+02:00",
+   "method": "aboveThreshold",
+   "status": "active.tendering",
    "contractEnd": null,
-   "amount": 1832000,
+   "amount": 3621773.83,
    "group": "Ліки",
-   "cpv": "33650000-1",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021240-a",
+   "cpv": "33690000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-23-014827-a",
+   "counts": {
+    "signed": 0,
+    "progress": 46,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "ALBU-0600 Альбумін 2 х 125 мл",
+     "qty": 10,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "AMSL-0400 Амілаза СР 6 х 50 мл",
+     "qty": 15,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "ALSL-0510 АЛТ/ГПТ 4+1 СР 5 х 125 мл",
+     "qty": 13,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "ASSL-0510 АСТ/ГОТ 4+1 СР 5 х 125 мл",
+     "qty": 13,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "BITO-0600 Білірубін Загальний 4+1 2х125мл",
+     "qty": 25,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "BIDI-0500 Білірубін Прямий 1х125 мл",
+     "qty": 25,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "GІSL-0420 Гамма-ГТ ПЛЮС СР 4 х 62.5 мл",
+     "qty": 8,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "GPSL-0707 Глюкоза ПАП СР 4 х 250 мл",
+     "qty": 8,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "PROB-0600 Загальний білок Плюс 2 х 125мл",
+     "qty": 20,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CALA-0600 Кальцій Арсеназо 2 х 125 мл",
+     "qty": 10,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CONT-0060 Контрольна сировотка Елітрол ІНорма 10x5 мл",
+     "qty": 7,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CONT-0160 Контрольна сироватка Елітрол ІІПатологія 10х5мл",
+     "qty": 7,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CRSL-0630 Креатинін ПАП СР 2 х 133 мл",
+     "qty": 20,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CKSL-0410 Креатинкіназа НАК СР 2 х 62.5 мл",
+     "qty": 10,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "LLSL-0400 ЛДГ-Л СР 2х62.5мл",
+     "qty": 12,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "PASL-0420 Лужна фосфатаза (ДЕА) СР 4 х62.5 мл",
+     "qty": 12,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "MGXB-0600 Магній КС 2 х 100 мл+СТД",
+     "qty": 10,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CALI-0550 Мультикалібратор Елікал 2 4 x 3мл",
+     "qty": 10,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "AUML-0427 Сечова кислота моно СР 6 х 50мл",
+     "qty": 6,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "URSL-0507 Сечовина УФ СР 5 х 125 мл+СТД",
+     "qty": 15,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "SLNA-5900-EE Системна миюча рідина 1л",
+     "qty": 4,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "SLSY-5905 Системна рідина 1л",
+     "qty": 4,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "TGML-0427 Тригліцеріди моно СР Новий 6 х50 мл",
+     "qty": 5,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CHSL-0707 Холестерин СР 4 х 250 мл",
+     "qty": 5,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CHDL-0250 Холестерин ЛВЩ 4x28 мл ВТЛ",
+     "qty": 5,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "CLDL-0250 Холестерин ЛНЩ 4x28 мл ВТЛ",
+     "qty": 5,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "HLCA-0041ЛВЩ ЛНЩ Калібратор 4x1 мл",
+     "qty": 4,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "PHOS-0600 Фосфор 2 х 125 мл",
+     "qty": 8,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "ICRP-0400 С-реактивний Білок ІП 5 мл+2х25мл",
+     "qty": 150,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "IRFA-0042 Ревматоїдний Фактор Калібратор2x2мл",
+     "qty": 15,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "IRCT-0046 Ревматологічний Контроль I2x1мл",
+     "qty": 10,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "IRCT-0047 Ревматологічний Контроль II2x1мл",
+     "qty": 10,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Чашечка для зразків 2 мл (1000 шт)",
+     "qty": 20,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Набір педіатричних адаптерів (10 шт)",
+     "qty": 4,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Cytopro Cytopad, швидкий білий, упаковання 100шт в пак",
+     "qty": 3,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "M000137 e|1 Картридж 300 тестів",
+     "qty": 50,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Контрольний матеріал QC Level-1   30*2.5 ml",
+     "qty": 3,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Контрольний матеріал QC Level-2   30*2.5 ml",
+     "qty": 3,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Контрольний матеріал QC Level-3   30*2.5 ml",
+     "qty": 3,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Діагностичний моноклональний реагент анти-А(10мл)",
+     "qty": 60,
+     "unit": "флакон",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Діагностичний моноклональний реагент анти-В(10мл)",
+     "qty": 60,
+     "unit": "флакон",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Діагностичний моноклональний реагент анти-D(10мл)",
+     "qty": 60,
+     "unit": "флакон",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Діагностичний моноклональний реагент анти-K",
+     "qty": 15,
+     "unit": "флакон",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Антиглобулінова сироватка - АГС (1х3 мл)",
+     "qty": 30,
+     "unit": "флакон",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Набір «ЖЕЛАТИНУ РОЗЧИН 10 %»НР040.04 (100 мл/ 1000 визначень)(10 амп х 10 мл)",
+     "qty": 10,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    },
+    {
+     "name": "Смужки діагностичні UrineRS H10",
+     "qty": 300,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "cf63817cc5ec4f84806bd6d9ca8e0ce6"
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-22-017538-a",
+   "tenderID": "UA-2026-12-22-017538-a",
+   "title": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний",
+   "date": "2026-12-28T08:00:00+02:00",
+   "dateModified": "2026-12-23T13:41:34.471117+02:00",
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 2462500,
+   "group": "Матеріали",
+   "cpv": "33141000-0",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-22-017538-a",
    "counts": {
     "signed": 0,
     "progress": 1,
@@ -33,617 +514,648 @@
    },
    "items": [
     {
-     "name": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
-     "qty": 45800,
+     "name": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний, покриття 300х215 см з адгезив. краєм та отвором, к-ть 3-5 шт, щільність: 100-120 г/м², в комплекті: чохол, халат (розмір XL), к-ть одягу 1-3 шт",
+     "qty": 2500,
      "unit": "штука",
-     "status": "Переможець",
-     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "amount": 1832000,
-     "unitPrice": 40.0,
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
      "lot": null
     }
    ]
   },
   {
-   "id": "UA-2026-12-23-005886-a",
-   "tenderID": "UA-2026-12-23-005886-a",
-   "title": "Лабораторні реагенти",
-   "date": "2027-01-08T09:00:00+02:00",
-   "dateModified": "2026-12-23T11:21:34.445806+02:00",
-   "method": "aboveThreshold",
-   "status": "active.tendering",
+   "amount": 1832000,
    "contractEnd": null,
-   "amount": 4906650,
-   "group": "Ліки",
-   "cpv": "33690000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-23-005886-a",
    "counts": {
-    "signed": 0,
-    "progress": 58,
-    "failed": 0
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
    },
+   "cpv": "33650000-1",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-23T11:34:27.331199+02:00",
+   "group": "Ліки",
+   "id": "UA-2026-12-11-021240-a",
    "items": [
     {
+     "amount": 1832000,
+     "lot": null,
+     "name": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
+     "qty": 45800,
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "unit": "штука",
+     "unitPrice": 40.0
+    }
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-12-11-021240-a",
+   "title": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021240-a"
+  },
+  {
+   "amount": 4906650,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 58,
+    "signed": 0
+   },
+   "cpv": "33690000-3",
+   "date": "2027-01-08T09:00:00+02:00",
+   "dateModified": "2026-12-23T11:21:34.445806+02:00",
+   "group": "Ліки",
+   "id": "UA-2026-12-23-005886-a",
+   "items": [
+    {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Реагент (суміш моноклональних антитіл) СYTO-STAT tetraCHROME CD45-FITC/CD4-RD1/CD8-ECD/CD3-PC5, або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Реагент (суміш моноклональних антитіл) СYTO-STAT tetraCHROME CD45-FITC/CD56-RD1/CD19-ECD/CD3-PC5, або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Набір реагентів для визначення гемопоетичних клітин-попередників у біологічних зразках.",
      "qty": 15,
-     "unit": "комплект",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "комплект",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Контрольні клітини для контролю якості аналізу імунофенотипування з використанням реагентів моноклональних антитіл CD45 та (або) CD34",
      "qty": 6,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Контрольний клітинний матеріал, нормальний рівень, які мають паспортні дані на наступні параметри: CD2, CD3, CD14, CD19, CD3-/56+, CD7, CD13, HLA-DR, CD33",
      "qty": 4,
-     "unit": "пачка",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "пачка",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Флюоросфери Flow-Count 20мл або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Розчин КОНТРАД 70 або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Флуоросфери для щоденного контроля якості цитометра DxFLEX",
      "qty": 3,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Проточна рідина DxFLEX для проточного цитометра",
      "qty": 30,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Розчин для промивання проточного цитометра",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Обжимна рідина ISOFLOW для проточного цитометра",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Лізуючий розчин OptiLyse C, або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Пробірки поліпропілен 12 х 75 мм (250штука/упак)",
      "qty": 15,
-     "unit": "пачка",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "пачка",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD16, мічене флюоресцентним барвником PE, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником PC7, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональні антитіла проти HLA-B27-FITC та HLA-B7-PE, або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "12-колірний реагент, що містить антитіла проти: Kappa/CD8,\nLambda/CD4, CD19, CD56, CD10, CD34, CD5, CD20, CD3, CD45",
      "qty": 2,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "10-колірний реагент, що містить антитіла проти антигенів В-лімфоцитів: Kappa, Lambda, CD10, CD5, CD200, CD34, CD38, CD20, CD19, CD45",
      "qty": 2,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "10-колірний реагент, що містить антитіла проти антигенів Т-лімфоцитів: TCRγδ, CD4, CD2, CD56, CD5, CD34, CD7, CD8, CD3, CD45",
      "qty": 1,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "10-колірний реагент, що містить антитіла проти антигенів мієлоїдних клітин: CD16, CD7, CD10, CD13, CD64, CD34, CD14, HLA-DR, CD11b, CD45",
      "qty": 4,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "10-колірний реагент, що містить антитіла проти антигенів мієлоїдних клітин: CD15, CD123, CD117, CD13, CD33, CD34, CD38, HLA-DR, CD19, CD45",
      "qty": 4,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "7-колірний реагент, що містить антитіла проти антигенів: CD58, CD34, CD10, CD19, CD38, CD20, CD45",
      "qty": 4,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "8-колірний реагент, що містить антитіла проти антигенів: CD81, CD27, CD19, CD200, CD138, CD56, CD38, CD45",
      "qty": 1,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Контрольний реагент патологічного рівня на 27 параметрів: Kappa, Lambda, CD5, CD200, CD38, CD20, CD19, CD45, TCRγδ, CD4, CD2, CD56, CD3, CD7, CD8, CD16, CD10, CD13, CD64, CD14, HLA-DR, CD11b, CD15, CD33, CD34, CD117 і CD123",
      "qty": 1,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Контрольний реагент нормального рівня на 27 параметрів: Kappa, Lambda, CD5, CD200, CD38, CD20, CD19, CD45, TCRγδ, CD4, CD2, CD56, CD3, CD7, CD8, CD16, CD10, CD13, CD64, CD14, HLA-DR, CD11b, CD15, CD33, CD34, CD117 і CD123",
      "qty": 4,
-     "unit": "паковання",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "паковання",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Фіксуючий розчин",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Лізуючий розчин VersaLyse, або еквівалент",
      "qty": 10,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Кон'юговане антитіло Anti-MYELOPEROXYDASE, мічене флюоресцентним барвником FITC, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD79a, мічене флюоресцентним барвником PЕ, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD3, мічене флюоресцентним барвником ECD, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD34, мічене флюоресцентним барвником PC7, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD19, мічене флюоресцентним барвником APC, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Кон'юговане антитіло проти важкого ланцюга IgM людини, мічене флюоресцентним барвником Pacific Blue, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником Krome Orange, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Набір для перміабілізації клітин для внутрішньоклітинного та позаклітинного фарбування (без застосування центрифуги)",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Кон'юговане антитіло FMC7, мічене флюоресцентним барвником FITC, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD43, мічене флюоресцентним барвником PE, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD19, мічене флюоресцентним барвником ECD, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD5, мічене флюоресцентним барвником PC7, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD79b, мічене флюоресцентним барвником APC, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD22, мічене флюоресцентним барвником APC Alexa Fluor 700, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником Pacific Blue, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD23, мічене флюоресцентним барвником SNv786, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD38, мічене флюоресцентним барвником Pacific Blue, або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником Krome Orange, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD45RA, мічене флюоресцентним барвником FITC, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD127, мічене флюоресцентним барвником PE, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD45RO, мічене флюоресцентним барвником ECD, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло HLA-DR, мічене флюоресцентним барвником PC5,або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD25, мічене флюоресцентним барвником PC7, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD4, мічене флюоресцентним барвником APC, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD8, мічене флюоресцентним барвником APC-Alexa Fluor 700, або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD3, мічене флюоресцентним барвником APC-Alexa Fluor 750, або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником Pacific Blue, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональні антитіла проти CD3-FITC та CD(16+56)-PE, або еквівалент",
      "qty": 2,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD19, мічене флюоресцентним барвником PC5, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD27, мічене флюоресцентним барвником PC7, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "7373fdec40bc491abc74501d863fe010",
      "name": "Моноклональне антитіло CD5, мічене флюоресцентним барвником APC, або еквівалент",
      "qty": 1,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "7373fdec40bc491abc74501d863fe010"
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "aboveThreshold",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-23-005886-a",
+   "title": "Лабораторні реагенти",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-23-005886-a"
   },
   {
    "amount": 495000,
@@ -9388,513 +9900,6 @@
    "tenderID": "UA-2026-11-25-000842-a",
    "title": "Приладдя для венепункції та забору крові",
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-25-000842-a"
-  },
-  {
-   "amount": 2114508.32,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 1
-   },
-   "cpv": "33650000-1",
-   "date": "2026-11-23T16:11:43.329602+02:00",
-   "dateModified": "2026-11-23T16:11:43.329602+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-10-017292-a",
-   "items": [
-    {
-     "amount": 2114508.32,
-     "lot": null,
-     "name": "Ампіцилін/сульбактам порошок для розчину для ін'єкцій 1000 мг/500 мг",
-     "qty": 23200,
-     "status": "Підписано",
-     "supplier": "АКЦІОНЕРНЕ ТОВАРИСТВО \"КИЇВМЕДПРЕПАРАТ\"",
-     "unit": "штука",
-     "unitPrice": 91.14
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-10-017292-a",
-   "title": "Ампіцилін/сульбактам порошок для розчину для ін'єкцій 1000 мг/500 мг",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-10-017292-a"
-  },
-  {
-   "amount": 9518292,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 3
-   },
-   "cpv": "33650000-1",
-   "date": "2026-11-23T15:27:47.869741+02:00",
-   "dateModified": "2026-11-23T15:27:47.869741+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-10-017004-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Меропенем,порошок для ін'єкцій по 0,5 г",
-     "qty": 1500,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АТ-ФАРМА\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Меропенем, порошок для ін'єкцій/інфузій, по 1 г",
-     "qty": 36400,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АТ-ФАРМА\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Меропенем, порошок для розчину для ін'єкцій, по 2000 мг у флаконах",
-     "qty": 3000,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АТ-ФАРМА\"",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-10-017004-a",
-   "title": "Меропенем,порошок для ін'єкцій по 0,5 г; Меропенем, порошок для ін'єкцій/інфузій, по 1 г; Меропенем, порошок для розчину для ін'єкцій, по 2000 мг у флаконах",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-10-017004-a"
-  },
-  {
-   "amount": 1857520,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 1
-   },
-   "cpv": "33660000-4",
-   "date": "2026-11-23T15:14:39.802700+02:00",
-   "dateModified": "2026-11-23T15:14:39.802700+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-05-001159-a",
-   "items": [
-    {
-     "amount": 1857520,
-     "lot": null,
-     "name": "Мідазолам розчин для ін'єкцій, 5 мг/мл по 3 мл",
-     "qty": 7000,
-     "status": "Підписано",
-     "supplier": "Товариство з обмеженою відповідальністю «ДІАТОМ»",
-     "unit": "штука",
-     "unitPrice": 265.36
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-05-001159-a",
-   "title": "Мідазолам розчин для ін'єкцій, 5 мг/мл по 3 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-05-001159-a"
-  },
-  {
-   "amount": 99670.5,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 1
-   },
-   "cpv": "33660000-4",
-   "date": "2026-11-23T15:00:53.101888+02:00",
-   "dateModified": "2026-11-23T15:00:53.101888+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-12-005090-a",
-   "items": [
-    {
-     "amount": 99670.5,
-     "lot": null,
-     "name": "Пропофол емульсія для інфузій 20 мг/мл по 20 мл",
-     "qty": 675,
-     "status": "Підписано",
-     "supplier": "АТ \"ФАРМАК\"",
-     "unit": "штука",
-     "unitPrice": 147.66
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-12-005090-a",
-   "title": "Пропофол емульсія для інфузій 20 мг/мл по 20 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-12-005090-a"
-  },
-  {
-   "amount": 12145382.75,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 3
-   },
-   "cpv": "33660000-4",
-   "date": "2026-11-23T14:47:43.941832+02:00",
-   "dateModified": "2026-11-23T14:47:43.941832+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-12-002660-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Пропофол, емульсія, 10 мг/мл, по 50 мл",
-     "qty": 50135,
-     "status": "Підписано",
-     "supplier": "АТ \"ФАРМАК\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Пропофол, емульсія, 20 мг/мл, по 50 мл",
-     "qty": 2435,
-     "status": "Підписано",
-     "supplier": "АТ \"ФАРМАК\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Пропофол, емульсія, 10 мг/мл, по 20 мл",
-     "qty": 6675,
-     "status": "Підписано",
-     "supplier": "АТ \"ФАРМАК\"",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-12-002660-a",
-   "title": "Пропофол",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-12-002660-a"
-  },
-  {
-   "amount": 12818382.79,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 23
-   },
-   "cpv": "33141000-0",
-   "date": "2026-11-23T14:30:18.703206+02:00",
-   "dateModified": "2026-11-23T14:30:18.703206+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-11-02-002083-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): 6.0",
-     "qty": 1700,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): 6.5, міцність на розрив: 10-15 Н",
-     "qty": 14300,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): 7, міцність на розрив: 10-15 Н",
-     "qty": 28150,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): 7.5, міцність на розрив: 10-15 Н",
-     "qty": 65800,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): 8, міцність на розрив: 10-15 Н",
-     "qty": 26650,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): 8.5",
-     "qty": 14000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал: латекс, без пудри, з валиком на манжеті, розмір: 7, міцність на розрив до прискореного старіння: від 9Н, товщина на пальці: від 0.29мм, на долоні: від 0.26мм, на манжеті: від 0.21мм",
-     "qty": 2000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал: латекс, без пудри, з валиком на манжеті, розмір: 7.5, міцність на розрив до прискореного старіння: від 9Н, товщина на пальці: від 0.29мм, на долоні: від 0.26мм, на манжеті: від 0.21мм",
-     "qty": 5200,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, з валиком на манжеті, розмір (ДСТУ EN 455-2:2015): 8, міцність на розрив: від 12Н, товщина на пальці: від 0.18мм, на долоні: від 0.16мм, на манжеті: від 0.14мм",
-     "qty": 4000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, з валиком на манжеті, розмір (ДСТУ EN 455-2:2015): 8.5, міцність на розрив: від 12Н, товщина на пальці: від 0.18мм, на долоні: від 0.16мм, на манжеті: від 0.14мм",
-     "qty": 2000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, матеріал виготовлення: нітрил, без пудри, розмір (ДСТУ EN 455-2:2015): S",
-     "qty": 290000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, матеріал виготовлення: нітрил, без пудри, розмір (ДСТУ EN 455-2:2015): M",
-     "qty": 417500,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, матеріал виготовлення: нітрил, без пудри, розмір (ДСТУ EN 455-2:2015): L",
-     "qty": 297500,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, матеріал виготовлення: нітрил, без пудри, розмір (ДСТУ EN 455-2:2015): XL",
-     "qty": 17500,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): S",
-     "qty": 282000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): M",
-     "qty": 256000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): L",
-     "qty": 216000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, матеріал виготовлення: латекс, без пудри, розмір (ДСТУ EN 455-2:2015): XL",
-     "qty": 12500,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні оглядові: нестерильні, з латексу, з валиком на манжеті, розмір: M, міцність на розрив до прискореного старіння: від 12 Н, товщина на пальці: від 0,15 мм, на долоні: від 0,15 мм, на манжеті: від 0,15 мм, довжина манжети: 280–800 мм",
-     "qty": 5000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: неопрен, без пудри, без валика, з клейкою смугою, розмір (ДСТУ EN 455-2:2015): 7.5",
-     "qty": 2500,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, без валика, з клейкою смугою, з антимікробним внутрішнім покриттям, розмір (ДСТУ EN 455-2:2015): 7.5",
-     "qty": 1000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: латекс, без пудри, без валика, з клейкою смугою, з антимікробним внутрішнім покриттям, розмір (ДСТУ EN 455-2:2015): 7",
-     "qty": 1000,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Рукавички медичні хірургічні: стерильні, матеріал виготовлення: неопрен, без пудри, без валика, з клейкою смугою, розмір (ДСТУ EN 455-2:2015): 8",
-     "qty": 2500,
-     "status": "Підписано",
-     "supplier": "ПП \"МЕДОС\"",
-     "unit": "пара",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-02-002083-a",
-   "title": "Рукавички медичні хірургічні",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-02-002083-a"
-  },
-  {
-   "amount": 13179600,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 4
-   },
-   "cpv": "33140000-3",
-   "date": "2026-11-23T14:13:17.747450+02:00",
-   "dateModified": "2026-11-23T14:13:17.747450+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-10-23-013493-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": "482e30cba7ca49608e4c24efc40a28bb",
-     "name": "Набір перев'язного матерiалу з піни, малий",
-     "qty": 720,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": "482e30cba7ca49608e4c24efc40a28bb",
-     "name": "Набір перев'язного матерiалу з піни, середній, одноразовий",
-     "qty": 2400,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": "482e30cba7ca49608e4c24efc40a28bb",
-     "name": "Набір перев'язного матерiалу з піни, великий, одноразовий",
-     "qty": 1200,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": "482e30cba7ca49608e4c24efc40a28bb",
-     "name": "Ємність для ексудату 600мл, одноразова",
-     "qty": 480,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НОВОМЕДІКА\"",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "aboveThreshold",
-   "status": "complete",
-   "tenderID": "UA-2026-10-23-013493-a",
-   "title": "Перев’язувальні матеріали",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-10-23-013493-a"
   }
  ]
 }
