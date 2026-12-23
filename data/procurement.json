@@ -1,18 +1,650 @@
 {
- "generated": "2026-12-23T03:52:15.837349+00:00",
+ "generated": "2026-12-23T11:07:57.326474+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-23T03:52:15.837349+00:00",
-  "expected": 1655,
-  "seen": 1655,
-  "tenders": 642,
+  "checked": "2026-12-23T11:07:57.326474+00:00",
+  "expected": 1656,
+  "seen": 1656,
+  "tenders": 643,
   "errors": 0,
   "dropped": 0,
   "status": "ok",
   "problems": []
  },
  "tenders": [
+  {
+   "id": "UA-2026-12-11-021240-a",
+   "tenderID": "UA-2026-12-11-021240-a",
+   "title": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
+   "date": "2026-12-16T09:00:00+02:00",
+   "dateModified": "2026-12-23T11:34:27.331199+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 1832000,
+   "group": "Ліки",
+   "cpv": "33650000-1",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021240-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
+     "qty": 45800,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 1832000,
+     "unitPrice": 40.0,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-23-005886-a",
+   "tenderID": "UA-2026-12-23-005886-a",
+   "title": "Лабораторні реагенти",
+   "date": "2027-01-08T09:00:00+02:00",
+   "dateModified": "2026-12-23T11:21:34.445806+02:00",
+   "method": "aboveThreshold",
+   "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 4906650,
+   "group": "Ліки",
+   "cpv": "33690000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-23-005886-a",
+   "counts": {
+    "signed": 0,
+    "progress": 58,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Реагент (суміш моноклональних антитіл) СYTO-STAT tetraCHROME CD45-FITC/CD4-RD1/CD8-ECD/CD3-PC5, або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Реагент (суміш моноклональних антитіл) СYTO-STAT tetraCHROME CD45-FITC/CD56-RD1/CD19-ECD/CD3-PC5, або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Набір реагентів для визначення гемопоетичних клітин-попередників у біологічних зразках.",
+     "qty": 15,
+     "unit": "комплект",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Контрольні клітини для контролю якості аналізу імунофенотипування з використанням реагентів моноклональних антитіл CD45 та (або) CD34",
+     "qty": 6,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Контрольний клітинний матеріал, нормальний рівень, які мають паспортні дані на наступні параметри: CD2, CD3, CD14, CD19, CD3-/56+, CD7, CD13, HLA-DR, CD33",
+     "qty": 4,
+     "unit": "пачка",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Флюоросфери Flow-Count 20мл або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Розчин КОНТРАД 70 або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Флуоросфери для щоденного контроля якості цитометра DxFLEX",
+     "qty": 3,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Проточна рідина DxFLEX для проточного цитометра",
+     "qty": 30,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Розчин для промивання проточного цитометра",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Обжимна рідина ISOFLOW для проточного цитометра",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Лізуючий розчин OptiLyse C, або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Пробірки поліпропілен 12 х 75 мм (250штука/упак)",
+     "qty": 15,
+     "unit": "пачка",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD16, мічене флюоресцентним барвником PE, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником PC7, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональні антитіла проти HLA-B27-FITC та HLA-B7-PE, або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "12-колірний реагент, що містить антитіла проти: Kappa/CD8,\nLambda/CD4, CD19, CD56, CD10, CD34, CD5, CD20, CD3, CD45",
+     "qty": 2,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "10-колірний реагент, що містить антитіла проти антигенів В-лімфоцитів: Kappa, Lambda, CD10, CD5, CD200, CD34, CD38, CD20, CD19, CD45",
+     "qty": 2,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "10-колірний реагент, що містить антитіла проти антигенів Т-лімфоцитів: TCRγδ, CD4, CD2, CD56, CD5, CD34, CD7, CD8, CD3, CD45",
+     "qty": 1,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "10-колірний реагент, що містить антитіла проти антигенів мієлоїдних клітин: CD16, CD7, CD10, CD13, CD64, CD34, CD14, HLA-DR, CD11b, CD45",
+     "qty": 4,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "10-колірний реагент, що містить антитіла проти антигенів мієлоїдних клітин: CD15, CD123, CD117, CD13, CD33, CD34, CD38, HLA-DR, CD19, CD45",
+     "qty": 4,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "7-колірний реагент, що містить антитіла проти антигенів: CD58, CD34, CD10, CD19, CD38, CD20, CD45",
+     "qty": 4,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "8-колірний реагент, що містить антитіла проти антигенів: CD81, CD27, CD19, CD200, CD138, CD56, CD38, CD45",
+     "qty": 1,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Контрольний реагент патологічного рівня на 27 параметрів: Kappa, Lambda, CD5, CD200, CD38, CD20, CD19, CD45, TCRγδ, CD4, CD2, CD56, CD3, CD7, CD8, CD16, CD10, CD13, CD64, CD14, HLA-DR, CD11b, CD15, CD33, CD34, CD117 і CD123",
+     "qty": 1,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Контрольний реагент нормального рівня на 27 параметрів: Kappa, Lambda, CD5, CD200, CD38, CD20, CD19, CD45, TCRγδ, CD4, CD2, CD56, CD3, CD7, CD8, CD16, CD10, CD13, CD64, CD14, HLA-DR, CD11b, CD15, CD33, CD34, CD117 і CD123",
+     "qty": 4,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Фіксуючий розчин",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Лізуючий розчин VersaLyse, або еквівалент",
+     "qty": 10,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Кон'юговане антитіло Anti-MYELOPEROXYDASE, мічене флюоресцентним барвником FITC, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD79a, мічене флюоресцентним барвником PЕ, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD3, мічене флюоресцентним барвником ECD, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD34, мічене флюоресцентним барвником PC7, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD19, мічене флюоресцентним барвником APC, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Кон'юговане антитіло проти важкого ланцюга IgM людини, мічене флюоресцентним барвником Pacific Blue, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником Krome Orange, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Набір для перміабілізації клітин для внутрішньоклітинного та позаклітинного фарбування (без застосування центрифуги)",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Кон'юговане антитіло FMC7, мічене флюоресцентним барвником FITC, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD43, мічене флюоресцентним барвником PE, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD19, мічене флюоресцентним барвником ECD, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD5, мічене флюоресцентним барвником PC7, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD79b, мічене флюоресцентним барвником APC, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD22, мічене флюоресцентним барвником APC Alexa Fluor 700, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником Pacific Blue, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD23, мічене флюоресцентним барвником SNv786, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD38, мічене флюоресцентним барвником Pacific Blue, або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником Krome Orange, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD45RA, мічене флюоресцентним барвником FITC, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD127, мічене флюоресцентним барвником PE, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD45RO, мічене флюоресцентним барвником ECD, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло HLA-DR, мічене флюоресцентним барвником PC5,або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD25, мічене флюоресцентним барвником PC7, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD4, мічене флюоресцентним барвником APC, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD8, мічене флюоресцентним барвником APC-Alexa Fluor 700, або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD3, мічене флюоресцентним барвником APC-Alexa Fluor 750, або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD45, мічене флюоресцентним барвником Pacific Blue, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональні антитіла проти CD3-FITC та CD(16+56)-PE, або еквівалент",
+     "qty": 2,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD19, мічене флюоресцентним барвником PC5, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD27, мічене флюоресцентним барвником PC7, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    },
+    {
+     "name": "Моноклональне антитіло CD5, мічене флюоресцентним барвником APC, або еквівалент",
+     "qty": 1,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "7373fdec40bc491abc74501d863fe010"
+    }
+   ]
+  },
   {
    "amount": 495000,
    "contractEnd": null,
@@ -4676,37 +5308,6 @@
    "tenderID": "UA-2026-12-11-021274-a",
    "title": "Кліндаміцин. капсули, по 150 мг",
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021274-a"
-  },
-  {
-   "amount": 916000,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33650000-1",
-   "date": "2026-12-16T09:00:00+02:00",
-   "dateModified": "2026-12-16T09:06:43.446381+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021240-a",
-   "items": [
-    {
-     "amount": 916000,
-     "lot": null,
-     "name": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
-     "qty": 45800,
-     "status": "Переможець",
-     "supplier": " ТОВ \"ТД\" НОВОФАРМ-БІОСИНТЕЗ\"",
-     "unit": "штука",
-     "unitPrice": 20.0
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-11-021240-a",
-   "title": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021240-a"
   },
   {
    "amount": 26600,
