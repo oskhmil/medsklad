@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-26T15:55:58.862834+00:00",
+ "generated": "2026-12-26T20:21:32.767112+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-26T15:55:58.862834+00:00",
+  "checked": "2026-12-26T20:21:32.767112+00:00",
   "expected": 1658,
   "seen": 1658,
   "tenders": 645,
@@ -9575,109 +9575,6 @@
    "tenderID": "UA-2026-11-17-009274-a",
    "title": "Диклофенак розчин для ін`єкцій 25 мг/мл",
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-17-009274-a"
-  },
-  {
-   "amount": 1266720.56,
-   "contractEnd": null,
-   "counts": {
-    "failed": 3,
-    "progress": 0,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-11-26T17:16:55.854630+02:00",
-   "dateModified": "2026-11-26T17:16:55.854630+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-26-000877-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Суфентаніл розчин для ін'єкцій 5 мкг/мл",
-     "qty": 300,
-     "resolved": {
-      "d": "2026-12-04",
-      "t": "UA-2026-12-04-001576-a",
-      "k": "done"
-     },
-     "status": "Скасовано",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Суфентаніл розчин для ін'єкцій 50 мкг/мл",
-     "qty": 400,
-     "resolved": {
-      "d": "2026-12-04",
-      "t": "UA-2026-12-04-001576-a",
-      "k": "done"
-     },
-     "status": "Скасовано",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Реміфентаніл: Класифікація згідно МНН: Remifentanil, Класифікація згідно АТХ: N01AH06, Форма випуску: Порошок для концентрату для розчину для ін'єкцій або інфузій",
-     "qty": 1300,
-     "resolved": {
-      "d": "2026-12-04",
-      "t": "UA-2026-12-04-000868-a",
-      "k": "done"
-     },
-     "status": "Скасовано",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "resolved": {
-    "count": 3,
-    "of": 3,
-    "d": "2026-12-04",
-    "t": "UA-2026-12-04-001576-a"
-   },
-   "status": "cancelled",
-   "tenderID": "UA-2026-11-26-000877-a",
-   "title": "Суфентаніл, Реміфентаніл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-26-000877-a"
-  },
-  {
-   "amount": 267500,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 1
-   },
-   "cpv": "33650000-1",
-   "date": "2026-11-26T16:17:29.592885+02:00",
-   "dateModified": "2026-11-26T16:17:29.592885+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-19-003578-a",
-   "items": [
-    {
-     "amount": 267500,
-     "lot": null,
-     "name": "Вакцина для профілактики грипу суспензія для ін'єкцій по 0.5 мл",
-     "qty": 500,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ГАЛИЧ-ПОЛІМЕД\"",
-     "unit": "штука",
-     "unitPrice": 535.0
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-19-003578-a",
-   "title": "Вакцина для профілактики грипу суспензія для ін'єкцій по 0.5 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-19-003578-a"
   }
  ]
 }
