@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-27T03:08:12.481785+00:00",
+ "generated": "2026-12-27T10:19:31.990922+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-27T03:08:12.481785+00:00",
+  "checked": "2026-12-27T10:19:31.990922+00:00",
   "expected": 1658,
   "seen": 1658,
   "tenders": 645,
@@ -9544,37 +9544,6 @@
    "tenderID": "UA-2026-11-16-015708-a",
    "title": "Лікарські засоби",
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-16-015708-a"
-  },
-  {
-   "amount": 674100,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 1
-   },
-   "cpv": "33630000-5",
-   "date": "2026-11-27T08:48:13.116054+02:00",
-   "dateModified": "2026-11-27T08:48:13.116054+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-17-009274-a",
-   "items": [
-    {
-     "amount": 674100,
-     "lot": null,
-     "name": "Диклофенак розчин для ін`єкцій 25 мг/мл",
-     "qty": 150000,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НІКОФАРМ ГРУП\"",
-     "unit": "штука",
-     "unitPrice": 4.49
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-17-009274-a",
-   "title": "Диклофенак розчин для ін`єкцій 25 мг/мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-17-009274-a"
   }
  ]
 }
