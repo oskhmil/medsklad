@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T17:12:11.836570+00:00",
+ "generated": "2026-12-27T21:43:07.180738+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-27T17:12:11.836570+00:00",
-  "expected": 1658,
-  "seen": 1658,
+  "checked": "2026-12-27T21:43:07.180738+00:00",
+  "expected": 1668,
+  "seen": 1668,
   "tenders": 645,
   "errors": 0,
   "dropped": 0,
