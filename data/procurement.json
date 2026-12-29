@@ -1,18 +1,172 @@
 {
- "generated": "2026-12-29T03:13:23.490447+00:00",
+ "generated": "2026-12-29T11:03:20.608978+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-29T03:13:23.490447+00:00",
-  "expected": 1664,
-  "seen": 1664,
-  "tenders": 651,
+  "checked": "2026-12-29T11:03:20.608978+00:00",
+  "expected": 1665,
+  "seen": 1665,
+  "tenders": 652,
   "errors": 0,
   "dropped": 0,
   "status": "ok",
   "problems": []
  },
  "tenders": [
+  {
+   "id": "UA-2026-12-10-009000-a",
+   "tenderID": "UA-2026-12-10-009000-a",
+   "title": "Система для забору яйцеклітин",
+   "date": "2026-12-28T09:00:00+02:00",
+   "dateModified": "2026-12-29T10:53:33.248187+02:00",
+   "method": "aboveThreshold",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 128747.75,
+   "group": "Матеріали",
+   "cpv": "33140000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-10-009000-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Система для забору яйцеклітин",
+     "qty": 5,
+     "unit": "паковання",
+     "status": "Переможець",
+     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ХЛР\"",
+     "amount": null,
+     "unitPrice": 25749.0,
+     "lot": "b102c61e683f43dcbf96fbf9d926ac9b"
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-29-001721-a",
+   "tenderID": "UA-2026-12-29-001721-a",
+   "title": "Допоміжні репродуктивні технології (вітрифікаційні соломинки, культуральний пластик тощо)",
+   "date": "2027-01-14T09:00:00+02:00",
+   "dateModified": "2026-12-29T10:05:02.376493+02:00",
+   "method": "aboveThreshold",
+   "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 247900,
+   "group": "Матеріали",
+   "cpv": "33190000-8",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-29-001721-a",
+   "counts": {
+    "signed": 0,
+    "progress": 4,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Вітрифікаційна соломинка minvitro",
+     "qty": 300,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "8113c906827b4dca97ff616419674ed0"
+    },
+    {
+     "name": "Культуральний пластик Roundbottom tube 14 ml, per 10",
+     "qty": 90,
+     "unit": "паковання",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "8113c906827b4dca97ff616419674ed0"
+    },
+    {
+     "name": "Кріокейн білий, ￠13mm, Minvitro",
+     "qty": 100,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "8113c906827b4dca97ff616419674ed0"
+    },
+    {
+     "name": "Minvitro Гоблет, ￠13mm, білий",
+     "qty": 100,
+     "unit": "штука",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "8113c906827b4dca97ff616419674ed0"
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-11-021553-a",
+   "tenderID": "UA-2026-12-11-021553-a",
+   "title": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
+   "date": "2026-12-29T08:53:31.580256+02:00",
+   "dateModified": "2026-12-29T08:53:31.580256+02:00",
+   "method": "priceQuotation",
+   "status": "complete",
+   "contractEnd": null,
+   "amount": 28462,
+   "group": "Ліки",
+   "cpv": "33610000-9",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021553-a",
+   "counts": {
+    "signed": 1,
+    "progress": 0,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
+     "qty": 200,
+     "unit": "штука",
+     "status": "Підписано",
+     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+     "amount": 28462,
+     "unitPrice": 142.31,
+     "lot": null
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-22-017538-a",
+   "tenderID": "UA-2026-12-22-017538-a",
+   "title": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний",
+   "date": "2026-12-28T08:00:00+02:00",
+   "dateModified": "2026-12-29T08:14:37.602684+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 2460000,
+   "group": "Матеріали",
+   "cpv": "33141000-0",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-22-017538-a",
+   "counts": {
+    "signed": 0,
+    "progress": 1,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний, покриття 300х215 см з адгезив. краєм та отвором, к-ть 3-5 шт, щільність: 100-120 г/м², в комплекті: чохол, халат (розмір XL), к-ть одягу 1-3 шт",
+     "qty": 2500,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "ТОВ \"Центр медичних закупівель\"",
+     "amount": 2460000,
+     "unitPrice": 984.0,
+     "lot": null
+    }
+   ]
+  },
   {
    "amount": 227808,
    "contractEnd": null,
@@ -395,37 +549,6 @@
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-006411-a"
   },
   {
-   "amount": 128747.75,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33140000-3",
-   "date": "2026-12-28T09:00:00+02:00",
-   "dateModified": "2026-12-28T09:00:42.238076+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-12-10-009000-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": "b102c61e683f43dcbf96fbf9d926ac9b",
-     "name": "Система для забору яйцеклітин",
-     "qty": 5,
-     "status": "В процесі",
-     "supplier": null,
-     "unit": "паковання",
-     "unitPrice": 25749.55
-    }
-   ],
-   "method": "aboveThreshold",
-   "status": "active.qualification",
-   "tenderID": "UA-2026-12-10-009000-a",
-   "title": "Система для забору яйцеклітин",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-10-009000-a"
-  },
-  {
    "amount": 494700,
    "contractEnd": null,
    "counts": {
@@ -455,37 +578,6 @@
    "tenderID": "UA-2026-12-22-022448-a",
    "title": "Комплекти операційного покриття",
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-22-022448-a"
-  },
-  {
-   "amount": 2449250,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33141000-0",
-   "date": "2026-12-28T08:00:00+02:00",
-   "dateModified": "2026-12-28T08:10:53.542405+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-12-22-017538-a",
-   "items": [
-    {
-     "amount": 2449250,
-     "lot": null,
-     "name": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний, покриття 300х215 см з адгезив. краєм та отвором, к-ть 3-5 шт, щільність: 100-120 г/м², в комплекті: чохол, халат (розмір XL), к-ть одягу 1-3 шт",
-     "qty": 2500,
-     "status": "Переможець",
-     "supplier": "ФОП \"Малишняк Марта Миколаївна\n\"",
-     "unit": "штука",
-     "unitPrice": 979.7
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-22-017538-a",
-   "title": "Комплект покриття операційного та комплекту одягу для судинної хірургії, стерильний",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-22-017538-a"
   },
   {
    "amount": 1155129,
@@ -1213,7 +1305,12 @@
      "status": "Не відбулось",
      "supplier": null,
      "unit": "штука",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-29",
+      "t": "UA-2026-12-29-001721-a",
+      "k": "pending"
+     }
     },
     {
      "amount": null,
@@ -1223,7 +1320,12 @@
      "status": "Не відбулось",
      "supplier": null,
      "unit": "паковання",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-29",
+      "t": "UA-2026-12-29-001721-a",
+      "k": "pending"
+     }
     },
     {
      "amount": null,
@@ -1233,7 +1335,12 @@
      "status": "Не відбулось",
      "supplier": null,
      "unit": "штука",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-29",
+      "t": "UA-2026-12-29-001721-a",
+      "k": "pending"
+     }
     },
     {
      "amount": null,
@@ -1243,7 +1350,12 @@
      "status": "Не відбулось",
      "supplier": null,
      "unit": "штука",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-29",
+      "t": "UA-2026-12-29-001721-a",
+      "k": "pending"
+     }
     }
    ],
    "method": "aboveThreshold",
@@ -6564,37 +6676,6 @@
    "tenderID": "UA-2026-12-11-021274-a",
    "title": "Кліндаміцин. капсули, по 150 мг",
    "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021274-a"
-  },
-  {
-   "amount": 26600,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 1,
-    "signed": 0
-   },
-   "cpv": "33610000-9",
-   "date": "2026-12-16T08:00:00+02:00",
-   "dateModified": "2026-12-16T08:14:40.973362+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-11-021553-a",
-   "items": [
-    {
-     "amount": 26600,
-     "lot": null,
-     "name": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
-     "qty": 200,
-     "status": "Переможець",
-     "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "unit": "штука",
-     "unitPrice": 133.0
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-11-021553-a",
-   "title": "Лактулоза сироп 3,335г/5мл флакон 100 мл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021553-a"
   },
   {
    "amount": 360341.2,
