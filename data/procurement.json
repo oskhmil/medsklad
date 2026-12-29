@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-28T20:16:25.291467+00:00",
+ "generated": "2026-12-29T03:13:23.490447+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-28T20:16:25.291467+00:00",
+  "checked": "2026-12-29T03:13:23.490447+00:00",
   "expected": 1664,
   "seen": 1664,
   "tenders": 651,
@@ -14,385 +14,385 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-28-013570-a",
-   "tenderID": "UA-2026-12-28-013570-a",
-   "title": "Глюкози розчин для ін'єкцій 40 % по 20 мл",
+   "amount": 227808,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33690000-3",
    "date": "2027-01-04T08:00:00+02:00",
    "dateModified": "2026-12-28T16:45:44.792981+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 227808,
    "group": "Ліки",
-   "cpv": "33690000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-013570-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-28-013570-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Глюкози розчин для ін'єкцій 40 % по 20 мл",
      "qty": 11200,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-28-013570-a",
+   "title": "Глюкози розчин для ін'єкцій 40 % по 20 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-013570-a"
   },
   {
-   "id": "UA-2026-12-28-012774-a",
-   "tenderID": "UA-2026-12-28-012774-a",
-   "title": "Препарат желатину 40 г/1000 мл, розчин для інфузій по 500 мл",
+   "amount": 720000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33620000-2",
    "date": "2027-01-04T09:20:00+02:00",
    "dateModified": "2026-12-28T16:21:32.858473+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 720000,
    "group": "Ліки",
-   "cpv": "33620000-2",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-012774-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-28-012774-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Препарат желатину 40 г/1000 мл, розчин для інфузій по 500 мл",
      "qty": 2000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-28-012774-a",
+   "title": "Препарат желатину 40 г/1000 мл, розчин для інфузій по 500 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-012774-a"
   },
   {
-   "id": "UA-2026-12-11-021240-a",
-   "tenderID": "UA-2026-12-11-021240-a",
-   "title": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
+   "amount": 1960240,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 1
+   },
+   "cpv": "33650000-1",
    "date": "2026-12-28T16:06:25.802381+02:00",
    "dateModified": "2026-12-28T16:06:25.802381+02:00",
-   "method": "priceQuotation",
-   "status": "complete",
-   "contractEnd": null,
-   "amount": 1960240,
    "group": "Ліки",
-   "cpv": "33650000-1",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021240-a",
-   "counts": {
-    "signed": 1,
-    "progress": 0,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021240-a",
    "items": [
     {
+     "amount": 1960240,
+     "lot": null,
      "name": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
      "qty": 45800,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
-     "amount": 1960240,
-     "unitPrice": 42.8,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": 42.8
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "complete",
+   "tenderID": "UA-2026-12-11-021240-a",
+   "title": "Метронідазол, розчин для інфузій, 5 мг/мл по 100 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021240-a"
   },
   {
-   "id": "UA-2026-12-28-011840-a",
-   "tenderID": "UA-2026-12-28-011840-a",
-   "title": "Севофлуран рідина для інгалацій 100%, у флаконі з ковпачком по 250 мл",
+   "amount": 3616700,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33660000-4",
    "date": "2027-01-04T09:10:00+02:00",
    "dateModified": "2026-12-28T15:53:23.149092+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 3616700,
    "group": "Ліки",
-   "cpv": "33660000-4",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-011840-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
+   "id": "UA-2026-12-28-011840-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Севофлуран рідина для інгалацій 100%, у флаконі з ковпачком по 250 мл",
      "qty": 1226,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-28-011840-a",
+   "title": "Севофлуран рідина для інгалацій 100%, у флаконі з ковпачком по 250 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-011840-a"
   },
   {
-   "id": "UA-2026-12-11-020649-a",
-   "tenderID": "UA-2026-12-11-020649-a",
-   "title": "Урапідил розчин для ін'єкцій 5 мг/мл по 10 мл",
+   "amount": 798596.64,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 1
+   },
+   "cpv": "33620000-2",
    "date": "2026-12-28T15:46:25.111597+02:00",
    "dateModified": "2026-12-28T15:46:25.111597+02:00",
-   "method": "priceQuotation",
-   "status": "complete",
-   "contractEnd": null,
-   "amount": 798596.64,
    "group": "Ліки",
-   "cpv": "33620000-2",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020649-a",
-   "counts": {
-    "signed": 1,
-    "progress": 0,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-020649-a",
    "items": [
     {
+     "amount": 798596.64,
+     "lot": null,
      "name": "Урапідил розчин для ін'єкцій 5 мг/мл по 10 мл",
      "qty": 10950,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"СТМ-Фарм\"",
-     "amount": 798596.64,
-     "unitPrice": 72.93,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": 72.93
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "complete",
+   "tenderID": "UA-2026-12-11-020649-a",
+   "title": "Урапідил розчин для ін'єкцій 5 мг/мл по 10 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-020649-a"
   },
   {
-   "id": "UA-2026-11-30-009368-a",
-   "tenderID": "UA-2026-11-30-009368-a",
-   "title": "Катетер урологічний",
+   "amount": 2325780,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 3
+   },
+   "cpv": "33141000-0",
    "date": "2026-12-28T15:35:11.164786+02:00",
    "dateModified": "2026-12-28T15:35:11.164786+02:00",
-   "method": "aboveThreshold",
-   "status": "complete",
-   "contractEnd": null,
-   "amount": 2325780,
    "group": "Матеріали",
-   "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-009368-a",
-   "counts": {
-    "signed": 3,
-    "progress": 0,
-    "failed": 0
-   },
+   "id": "UA-2026-11-30-009368-a",
    "items": [
     {
+     "amount": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
      "name": "Стерильний катетер для перемінної катетеризації, з покриттям, готовий до використання, чоловічий SpeediCath Standard (СпідіКєт Стандарт). Нелатон. Довжина 35 см (cm), діаметр 4,0 мм (mm)",
      "qty": 3600,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
      "name": "Стерильний катетер для перемінної катетеризації, з пок-риттям, чоловічий SpeediCath Standard. Нелатон, довж.35см діам. 4,7мм, СН14",
      "qty": 9930,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "19e1ad470fbc490c8cc779d4c1af96c2",
      "name": "Стерильний катетер для перемінної катетеризації, з покриттям, готовий до використання жіночий SpeediCath Standard Налатон довжина 16см діаметр 3,3мм CH/FR 10",
      "qty": 2400,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "Товариство з обмеженою відповідальністю Медична фірма \"Авіцена\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": "19e1ad470fbc490c8cc779d4c1af96c2"
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "aboveThreshold",
+   "status": "complete",
+   "tenderID": "UA-2026-11-30-009368-a",
+   "title": "Катетер урологічний",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-11-30-009368-a"
   },
   {
-   "id": "UA-2026-12-28-011067-a",
-   "tenderID": "UA-2026-12-28-011067-a",
-   "title": "Цефотаксим",
+   "amount": 1546037.38,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33650000-1",
    "date": "2027-01-04T09:10:00+02:00",
    "dateModified": "2026-12-28T15:33:22.382131+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 1546037.38,
    "group": "Ліки",
-   "cpv": "33650000-1",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-011067-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-28-011067-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Цефотаксим,порошок для ін'єкцій  по 1 г",
      "qty": 20000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Цефотаксим порошок для ін'єкцій  по 500 мг",
      "qty": 2000,
-     "unit": "штука",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-28-011067-a",
+   "title": "Цефотаксим",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-011067-a"
   },
   {
-   "id": "UA-2026-12-11-021302-a",
-   "tenderID": "UA-2026-12-11-021302-a",
-   "title": "Кліндаміцин розчин для ін'єкцій 150 мг/мл в ампулах по 4 мл",
+   "amount": 314339.25,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 1
+   },
+   "cpv": "33650000-1",
    "date": "2026-12-28T15:33:21.856195+02:00",
    "dateModified": "2026-12-28T15:33:21.856195+02:00",
-   "method": "priceQuotation",
-   "status": "complete",
-   "contractEnd": null,
-   "amount": 314339.25,
    "group": "Ліки",
-   "cpv": "33650000-1",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021302-a",
-   "counts": {
-    "signed": 1,
-    "progress": 0,
-    "failed": 0
-   },
+   "id": "UA-2026-12-11-021302-a",
    "items": [
     {
+     "amount": 314339.25,
+     "lot": null,
      "name": "Кліндаміцин розчин для ін'єкцій 150 мг/мл в ампулах по 4 мл",
      "qty": 1500,
-     "unit": "штука",
      "status": "Підписано",
      "supplier": "ТОВ \"СТМ-Фарм\"",
-     "amount": 314339.25,
-     "unitPrice": 209.56,
-     "lot": null
-    }
-   ]
-  },
-  {
-   "id": "UA-2026-12-28-010273-a",
-   "tenderID": "UA-2026-12-28-010273-a",
-   "title": "Еноксапарин натрію, розчин для ін'єкцій, 10000 анти-Ха МО/мл, по 5,0 мл",
-   "date": "2027-01-04T09:00:00+02:00",
-   "dateModified": "2026-12-28T15:15:58.210342+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 7920000,
-   "group": "Ліки",
-   "cpv": "33620000-2",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-010273-a",
-   "counts": {
-    "signed": 0,
-    "progress": 1,
-    "failed": 0
-   },
-   "items": [
-    {
-     "name": "Еноксапарин натрію, розчин для ін'єкцій, 10000 анти-Ха МО/мл, по 5,0 мл",
-     "qty": 6000,
      "unit": "штука",
-     "status": "В процесі",
-     "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unitPrice": 209.56
     }
-   ]
-  },
-  {
-   "id": "UA-2026-12-11-021940-a",
-   "tenderID": "UA-2026-12-11-021940-a",
-   "title": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл; Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
-   "date": "2026-12-28T15:15:04.363708+02:00",
-   "dateModified": "2026-12-28T15:15:04.363708+02:00",
+   ],
    "method": "priceQuotation",
    "status": "complete",
-   "contractEnd": null,
-   "amount": 1023134,
-   "group": "Ліки",
-   "cpv": "33660000-4",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021940-a",
-   "counts": {
-    "signed": 2,
-    "progress": 0,
-    "failed": 0
-   },
-   "items": [
-    {
-     "name": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл",
-     "qty": 29360,
-     "unit": "штука",
-     "status": "Підписано",
-     "supplier": " ТОВ \"ТД\" НОВОФАРМ-БІОСИНТЕЗ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
-    },
-    {
-     "name": "Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
-     "qty": 3000,
-     "unit": "штука",
-     "status": "Підписано",
-     "supplier": " ТОВ \"ТД\" НОВОФАРМ-БІОСИНТЕЗ\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
-    }
-   ]
+   "tenderID": "UA-2026-12-11-021302-a",
+   "title": "Кліндаміцин розчин для ін'єкцій 150 мг/мл в ампулах по 4 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021302-a"
   },
   {
-   "id": "UA-2026-12-28-006411-a",
-   "tenderID": "UA-2026-12-28-006411-a",
-   "title": "Комплекти операційного покриття",
-   "date": "2026-12-31T09:00:00+02:00",
-   "dateModified": "2026-12-28T14:13:19.991053+02:00",
-   "method": "priceQuotation",
-   "status": "active.tendering",
+   "amount": 7920000,
    "contractEnd": null,
-   "amount": 235000,
-   "group": "Матеріали",
-   "cpv": "33141000-0",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-006411-a",
    "counts": {
-    "signed": 0,
+    "failed": 0,
     "progress": 1,
-    "failed": 0
+    "signed": 0
    },
+   "cpv": "33620000-2",
+   "date": "2027-01-04T09:00:00+02:00",
+   "dateModified": "2026-12-28T15:15:58.210342+02:00",
+   "group": "Ліки",
+   "id": "UA-2026-12-28-010273-a",
    "items": [
     {
-     "name": "Комплекти операційного покриття",
-     "qty": 100,
-     "unit": "штука",
+     "amount": null,
+     "lot": null,
+     "name": "Еноксапарин натрію, розчин для ін'єкцій, 10000 анти-Ха МО/мл, по 5,0 мл",
+     "qty": 6000,
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-28-010273-a",
+   "title": "Еноксапарин натрію, розчин для ін'єкцій, 10000 анти-Ха МО/мл, по 5,0 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-010273-a"
+  },
+  {
+   "amount": 1023134,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 0,
+    "signed": 2
+   },
+   "cpv": "33660000-4",
+   "date": "2026-12-28T15:15:04.363708+02:00",
+   "dateModified": "2026-12-28T15:15:04.363708+02:00",
+   "group": "Ліки",
+   "id": "UA-2026-12-11-021940-a",
+   "items": [
+    {
+     "amount": null,
+     "lot": null,
+     "name": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл",
+     "qty": 29360,
+     "status": "Підписано",
+     "supplier": " ТОВ \"ТД\" НОВОФАРМ-БІОСИНТЕЗ\"",
+     "unit": "штука",
+     "unitPrice": null
+    },
+    {
+     "amount": null,
+     "lot": null,
+     "name": "Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
+     "qty": 3000,
+     "status": "Підписано",
+     "supplier": " ТОВ \"ТД\" НОВОФАРМ-БІОСИНТЕЗ\"",
+     "unit": "штука",
+     "unitPrice": null
+    }
+   ],
+   "method": "priceQuotation",
+   "status": "complete",
+   "tenderID": "UA-2026-12-11-021940-a",
+   "title": "Бупівакаїн, розчин для ін'єкцій, 5 мг/мл, по 5 мл; Бупівакаїн, розчин для ін'єкцій, 2,5 мг/мл по 200 мл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-11-021940-a"
+  },
+  {
+   "amount": 235000,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 1,
+    "signed": 0
+   },
+   "cpv": "33141000-0",
+   "date": "2026-12-31T09:00:00+02:00",
+   "dateModified": "2026-12-28T14:13:19.991053+02:00",
+   "group": "Матеріали",
+   "id": "UA-2026-12-28-006411-a",
+   "items": [
+    {
+     "amount": null,
+     "lot": null,
+     "name": "Комплекти операційного покриття",
+     "qty": 100,
+     "status": "В процесі",
+     "supplier": null,
+     "unit": "штука",
+     "unitPrice": null
+    }
+   ],
+   "method": "priceQuotation",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-28-006411-a",
+   "title": "Комплекти операційного покриття",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-28-006411-a"
   },
   {
    "amount": 128747.75,
@@ -9494,48 +9494,6 @@
    "tenderID": "UA-2026-11-17-007655-a",
    "title": "Повідон-йод",
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-17-007655-a"
-  },
-  {
-   "amount": 105600,
-   "contractEnd": null,
-   "counts": {
-    "failed": 1,
-    "progress": 0,
-    "signed": 0
-   },
-   "cpv": "33140000-3",
-   "date": "2026-11-29T00:00:15.304178+02:00",
-   "dateModified": "2026-11-29T00:00:15.304178+02:00",
-   "group": "Матеріали",
-   "id": "UA-2026-10-28-005410-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": "1c3befe00d4fc26b3c018dad6f4b3bc4",
-     "name": "Катетер урологічний",
-     "qty": 720,
-     "resolved": {
-      "d": "2026-11-30",
-      "t": "UA-2026-11-30-015643-a",
-      "k": "done"
-     },
-     "status": "Не відбулось",
-     "supplier": null,
-     "unit": "штука",
-     "unitPrice": 146.67
-    }
-   ],
-   "method": "aboveThreshold",
-   "resolved": {
-    "count": 1,
-    "of": 1,
-    "d": "2026-11-30",
-    "t": "UA-2026-11-30-015643-a"
-   },
-   "status": "unsuccessful",
-   "tenderID": "UA-2026-10-28-005410-a",
-   "title": "Катетер урологічний. Код за ДК 021:2015: 33140000-3 — Медичні матеріали (Код за НК 024:2023: 45603 — Уретральний катетер для дренування одноразового використання, за НК 031:2024: U01010502 — Катетери Нелатона)",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-10-28-005410-a"
   }
  ]
 }
