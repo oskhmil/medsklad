@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T15:19:14.356373+00:00",
+ "generated": "2026-12-30T21:35:32.617081+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-30T15:19:14.356373+00:00",
+  "checked": "2026-12-30T21:35:32.617081+00:00",
   "expected": 1669,
   "seen": 1669,
   "tenders": 656,
@@ -14,96 +14,96 @@
  },
  "tenders": [
   {
-   "id": "UA-2026-12-30-007119-a",
-   "tenderID": "UA-2026-12-30-007119-a",
-   "title": "Діагностичні набори \n(Повні діагностичні набори для виявлення антиспермальних антитіл, тести для оцінки фрагментації ДНК)",
+   "amount": 141086,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 3,
+    "signed": 0
+   },
+   "cpv": "33140000-3",
    "date": "2027-01-15T09:00:00+02:00",
    "dateModified": "2026-12-30T15:13:50.868967+02:00",
-   "method": "aboveThreshold",
-   "status": "active.tendering",
-   "contractEnd": null,
-   "amount": 141086,
    "group": "Матеріали",
-   "cpv": "33140000-3",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-30-007119-a",
-   "counts": {
-    "signed": 0,
-    "progress": 3,
-    "failed": 0
-   },
+   "id": "UA-2026-12-30-007119-a",
    "items": [
     {
+     "amount": null,
+     "lot": "9828d9f2ab274a66bb3687ae4ab6f723",
      "name": "Тест для оцінки фрагментації ДНК за допомогою тесту ДХС",
      "qty": 2,
-     "unit": "набір",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "9828d9f2ab274a66bb3687ae4ab6f723"
+     "unit": "набір",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "9828d9f2ab274a66bb3687ae4ab6f723",
      "name": "Повний діагностичний набір для виявлення антиспермальних антитіл класу IgA",
      "qty": 2,
-     "unit": "набір",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "9828d9f2ab274a66bb3687ae4ab6f723"
+     "unit": "набір",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": "9828d9f2ab274a66bb3687ae4ab6f723",
      "name": "Повний діагностичний набір для виявлення антиспермальних антитіл класу IgG",
      "qty": 2,
-     "unit": "набір",
      "status": "В процесі",
      "supplier": null,
-     "amount": null,
-     "unitPrice": null,
-     "lot": "9828d9f2ab274a66bb3687ae4ab6f723"
+     "unit": "набір",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "aboveThreshold",
+   "status": "active.tendering",
+   "tenderID": "UA-2026-12-30-007119-a",
+   "title": "Діагностичні набори \n(Повні діагностичні набори для виявлення антиспермальних антитіл, тести для оцінки фрагментації ДНК)",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-30-007119-a"
   },
   {
-   "id": "UA-2026-12-04-001576-a",
-   "tenderID": "UA-2026-12-04-001576-a",
-   "title": "Суфентаніл",
+   "amount": 248790,
+   "contractEnd": null,
+   "counts": {
+    "failed": 0,
+    "progress": 2,
+    "signed": 0
+   },
+   "cpv": "33660000-4",
    "date": "2026-12-09T09:27:00+02:00",
    "dateModified": "2026-12-30T10:58:42.517594+02:00",
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "contractEnd": null,
-   "amount": 248790,
    "group": "Ліки",
-   "cpv": "33660000-4",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-001576-a",
-   "counts": {
-    "signed": 0,
-    "progress": 2,
-    "failed": 0
-   },
+   "id": "UA-2026-12-04-001576-a",
    "items": [
     {
+     "amount": null,
+     "lot": null,
      "name": "Суфентаніл розчин для ін'єкцій 5 мкг/мл",
      "qty": 300,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Приватне підприємство виробничо-комерційна фірма \"Скайінвест\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     },
     {
+     "amount": null,
+     "lot": null,
      "name": "Суфентаніл розчин для ін'єкцій 50 мкг/мл",
      "qty": 400,
-     "unit": "штука",
      "status": "Переможець",
      "supplier": "Приватне підприємство виробничо-комерційна фірма \"Скайінвест\"",
-     "amount": null,
-     "unitPrice": null,
-     "lot": null
+     "unit": "штука",
+     "unitPrice": null
     }
-   ]
+   ],
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "tenderID": "UA-2026-12-04-001576-a",
+   "title": "Суфентаніл",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-001576-a"
   },
   {
    "amount": 7202862.15,
@@ -2296,45 +2296,45 @@
      "lot": "62d79763718d41da9ec9ed47da08a517",
      "name": "Тест для оцінки фрагментації ДНК за допомогою тесту ДХС",
      "qty": 2,
-     "status": "Не відбулось",
-     "supplier": null,
-     "unit": "набір",
-     "unitPrice": null,
      "resolved": {
       "d": "2026-12-30",
       "t": "UA-2026-12-30-007119-a",
       "k": "pending"
-     }
+     },
+     "status": "Не відбулось",
+     "supplier": null,
+     "unit": "набір",
+     "unitPrice": null
     },
     {
      "amount": null,
      "lot": "62d79763718d41da9ec9ed47da08a517",
      "name": "Повний діагностичний набір для виявлення антиспермальних антитіл класу IgA",
      "qty": 2,
-     "status": "Не відбулось",
-     "supplier": null,
-     "unit": "набір",
-     "unitPrice": null,
      "resolved": {
       "d": "2026-12-30",
       "t": "UA-2026-12-30-007119-a",
       "k": "pending"
-     }
+     },
+     "status": "Не відбулось",
+     "supplier": null,
+     "unit": "набір",
+     "unitPrice": null
     },
     {
      "amount": null,
      "lot": "62d79763718d41da9ec9ed47da08a517",
      "name": "Повний діагностичний набір для виявлення антиспермальних антитіл класу IgG",
      "qty": 2,
-     "status": "Не відбулось",
-     "supplier": null,
-     "unit": "набір",
-     "unitPrice": null,
      "resolved": {
       "d": "2026-12-30",
       "t": "UA-2026-12-30-007119-a",
       "k": "pending"
-     }
+     },
+     "status": "Не відбулось",
+     "supplier": null,
+     "unit": "набір",
+     "unitPrice": null
     }
    ],
    "method": "aboveThreshold",
@@ -10553,47 +10553,6 @@
    "tenderID": "UA-2026-11-20-015551-a",
    "title": "Рінгера Лактат розчин для інфузій по 200 мл; Рінгера Лактат розчин для інфузій по 400 мл; Електроліти та комбінації розчин для інфузій, по 500 мл; Рінгера розчин для інфузій по 200 мл; Рінгера розчин для інфузій по 400 мл",
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-20-015551-a"
-  },
-  {
-   "amount": 1486005.3,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 0,
-    "signed": 2
-   },
-   "cpv": "33630000-5",
-   "date": "2026-11-30T16:26:01.696784+02:00",
-   "dateModified": "2026-11-30T16:26:01.696784+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-11-17-007655-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Повідон-йод, розчин для зовнішнього застосування, 10 %, по 1000 мл",
-     "qty": 2500,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АМЕТРІН ФК\"",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Повідон-йод, розчин для зовнішнього застосування, 10 %, по 100 мл",
-     "qty": 6130,
-     "status": "Підписано",
-     "supplier": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АМЕТРІН ФК\"",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "complete",
-   "tenderID": "UA-2026-11-17-007655-a",
-   "title": "Повідон-йод",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-11-17-007655-a"
   }
  ]
 }
