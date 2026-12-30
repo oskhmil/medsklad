@@ -1,18 +1,110 @@
 {
- "generated": "2026-12-30T07:25:11.541528+00:00",
+ "generated": "2026-12-30T15:19:14.356373+00:00",
  "edrpou": "44496574",
  "source": "prozorro.gov.ua",
  "health": {
-  "checked": "2026-12-30T07:25:11.541528+00:00",
-  "expected": 1668,
-  "seen": 1668,
-  "tenders": 655,
+  "checked": "2026-12-30T15:19:14.356373+00:00",
+  "expected": 1669,
+  "seen": 1669,
+  "tenders": 656,
   "errors": 0,
   "dropped": 0,
   "status": "ok",
   "problems": []
  },
  "tenders": [
+  {
+   "id": "UA-2026-12-30-007119-a",
+   "tenderID": "UA-2026-12-30-007119-a",
+   "title": "Діагностичні набори \n(Повні діагностичні набори для виявлення антиспермальних антитіл, тести для оцінки фрагментації ДНК)",
+   "date": "2027-01-15T09:00:00+02:00",
+   "dateModified": "2026-12-30T15:13:50.868967+02:00",
+   "method": "aboveThreshold",
+   "status": "active.tendering",
+   "contractEnd": null,
+   "amount": 141086,
+   "group": "Матеріали",
+   "cpv": "33140000-3",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-30-007119-a",
+   "counts": {
+    "signed": 0,
+    "progress": 3,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Тест для оцінки фрагментації ДНК за допомогою тесту ДХС",
+     "qty": 2,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "9828d9f2ab274a66bb3687ae4ab6f723"
+    },
+    {
+     "name": "Повний діагностичний набір для виявлення антиспермальних антитіл класу IgA",
+     "qty": 2,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "9828d9f2ab274a66bb3687ae4ab6f723"
+    },
+    {
+     "name": "Повний діагностичний набір для виявлення антиспермальних антитіл класу IgG",
+     "qty": 2,
+     "unit": "набір",
+     "status": "В процесі",
+     "supplier": null,
+     "amount": null,
+     "unitPrice": null,
+     "lot": "9828d9f2ab274a66bb3687ae4ab6f723"
+    }
+   ]
+  },
+  {
+   "id": "UA-2026-12-04-001576-a",
+   "tenderID": "UA-2026-12-04-001576-a",
+   "title": "Суфентаніл",
+   "date": "2026-12-09T09:27:00+02:00",
+   "dateModified": "2026-12-30T10:58:42.517594+02:00",
+   "method": "priceQuotation",
+   "status": "active.awarded",
+   "contractEnd": null,
+   "amount": 248790,
+   "group": "Ліки",
+   "cpv": "33660000-4",
+   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-001576-a",
+   "counts": {
+    "signed": 0,
+    "progress": 2,
+    "failed": 0
+   },
+   "items": [
+    {
+     "name": "Суфентаніл розчин для ін'єкцій 5 мкг/мл",
+     "qty": 300,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Приватне підприємство виробничо-комерційна фірма \"Скайінвест\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    },
+    {
+     "name": "Суфентаніл розчин для ін'єкцій 50 мкг/мл",
+     "qty": 400,
+     "unit": "штука",
+     "status": "Переможець",
+     "supplier": "Приватне підприємство виробничо-комерційна фірма \"Скайінвест\"",
+     "amount": null,
+     "unitPrice": null,
+     "lot": null
+    }
+   ]
+  },
   {
    "amount": 7202862.15,
    "contractEnd": null,
@@ -2207,7 +2299,12 @@
      "status": "Не відбулось",
      "supplier": null,
      "unit": "набір",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-30",
+      "t": "UA-2026-12-30-007119-a",
+      "k": "pending"
+     }
     },
     {
      "amount": null,
@@ -2217,7 +2314,12 @@
      "status": "Не відбулось",
      "supplier": null,
      "unit": "набір",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-30",
+      "t": "UA-2026-12-30-007119-a",
+      "k": "pending"
+     }
     },
     {
      "amount": null,
@@ -2227,7 +2329,12 @@
      "status": "Не відбулось",
      "supplier": null,
      "unit": "набір",
-     "unitPrice": null
+     "unitPrice": null,
+     "resolved": {
+      "d": "2026-12-30",
+      "t": "UA-2026-12-30-007119-a",
+      "k": "pending"
+     }
     }
    ],
    "method": "aboveThreshold",
@@ -9377,47 +9484,6 @@
    "tenderID": "UA-2026-11-25-000406-a",
    "title": "Медичні матеріали нехімічні та гематологічні одноразового застосування",
    "url": "https://prozorro.gov.ua/tender/UA-2026-11-25-000406-a"
-  },
-  {
-   "amount": 248500,
-   "contractEnd": null,
-   "counts": {
-    "failed": 0,
-    "progress": 2,
-    "signed": 0
-   },
-   "cpv": "33660000-4",
-   "date": "2026-12-09T09:27:00+02:00",
-   "dateModified": "2026-12-09T09:29:46.626360+02:00",
-   "group": "Ліки",
-   "id": "UA-2026-12-04-001576-a",
-   "items": [
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Суфентаніл розчин для ін'єкцій 5 мкг/мл",
-     "qty": 300,
-     "status": "Переможець",
-     "supplier": "ТОВ Аптека №44",
-     "unit": "штука",
-     "unitPrice": null
-    },
-    {
-     "amount": null,
-     "lot": null,
-     "name": "Суфентаніл розчин для ін'єкцій 50 мкг/мл",
-     "qty": 400,
-     "status": "Переможець",
-     "supplier": "ТОВ Аптека №44",
-     "unit": "штука",
-     "unitPrice": null
-    }
-   ],
-   "method": "priceQuotation",
-   "status": "active.awarded",
-   "tenderID": "UA-2026-12-04-001576-a",
-   "title": "Суфентаніл",
-   "url": "https://prozorro.gov.ua/tender/UA-2026-12-04-001576-a"
   },
   {
    "amount": 4871496,
